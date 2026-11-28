@@ -62,6 +62,8 @@ Matriz de confusión en *validation* (filas: clase real; columnas: predicción):
 
 Se confirma que **el neutro es la clase más difícil**: el modelo lo confunde hacia los dos lados.
 
+Esta medición se tomó **antes** de agregar la normalización `http → url`. Con esa normalización, la misma configuración y la misma semilla dan **F1 macro 0,704** (mejor época: la 4). Esa diferencia está dentro de la variación esperable entre corridas.
+
 Es una sola corrida en *validation* y no es un resultado final. Los resultados con varias semillas y en *test* están en [Evaluación](06_evaluacion.md).
 
 ## Costo computacional
