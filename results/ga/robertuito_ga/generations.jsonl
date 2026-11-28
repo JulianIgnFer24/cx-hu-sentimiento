@@ -1,0 +1,7 @@
+{"generation": 0, "best": 0.718905566507372, "mean": 0.6938011486850497, "worst": 0.6539647959196786, "diversity": 0.27274952511754935, "unique_evaluations": 12}
+{"generation": 1, "best": 0.718905566507372, "mean": 0.7065060599587464, "worst": 0.6882188737626429, "diversity": 0.2188451158677598, "unique_evaluations": 22}
+{"generation": 2, "best": 0.7202763298489847, "mean": 0.7147014439027207, "worst": 0.7070032727124037, "diversity": 0.1676039924813621, "unique_evaluations": 31}
+{"generation": 3, "best": 0.7350850018966162, "mean": 0.7147441852251234, "worst": 0.7011597334069798, "diversity": 0.1329397010622838, "unique_evaluations": 41}
+{"generation": 4, "best": 0.7350850018966162, "mean": 0.7157926194268945, "worst": 0.6985550152098612, "diversity": 0.1746449116069825, "unique_evaluations": 51}
+{"generation": 5, "best": 0.7350850018966162, "mean": 0.7159019051393622, "worst": 0.7034783880302933, "diversity": 0.13800194662644577, "unique_evaluations": 61}
+{"generation": 6, "best": 0.7350850018966162, "mean": 0.7182057315585232, "worst": 0.7001071255183774, "diversity": 0.11476141097242078, "unique_evaluations": 70}

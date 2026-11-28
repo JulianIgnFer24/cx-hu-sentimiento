@@ -89,9 +89,47 @@ Si se evalúan unas 80 configuraciones sobre los mismos 324 ejemplos, la mejor p
 - **Corridas de entrenamiento:** cada evaluación son 2 corridas, unas 184. Se suman 9 de la re-selección y 5 del modelo final.
 - **Duración estimada:** alrededor de **1 hora** en la RTX 5060 Ti, a partir de los 18 s medidos por corrida.
 
-> PENDIENTE: completar con los resultados de la búsqueda.
-> - Mejor genoma y su *fitness* (`results/ga/robertuito_ga/best.json`).
-> - Resultado de la re-selección: media ± desvío de los 3 candidatos.
-> - Figuras: `figs/fitness_por_generacion.png`, `figs/diversidad.png` y `figs/fitness_por_evaluacion.png`.
-> - Análisis: qué genes convergieron (por ejemplo, el rango del *learning rate* elegido) y cuáles no influyeron.
-> - Tiempo total real.
+## Resultados de la búsqueda (experimento `robertuito_ga`, 2026-11-28)
+Fuentes: `results/ga/robertuito_ga/` (`best.json`, `history.jsonl`, `generations.jsonl` y `run.log`).
+
+- **Duración real: 45,6 minutos** para **70 evaluaciones** distintas (140 *fine-tunings*), incluida la re-selección.
+- **Parada temprana** en la generación 6, tras 3 generaciones sin mejorar el mejor *fitness*.
+
+| Generación | Mejor | Media | Peor | Diversidad |
+|---|---|---|---|---|
+| 0 | 0,7189 | 0,6938 | 0,6540 | 0,273 |
+| 1 | 0,7189 | 0,7065 | 0,6882 | 0,219 |
+| 2 | 0,7203 | 0,7147 | 0,7070 | 0,168 |
+| 3 | **0,7351** | 0,7147 | 0,7012 | 0,133 |
+| 4 | 0,7351 | 0,7158 | 0,6986 | 0,175 |
+| 5 | 0,7351 | 0,7159 | 0,7035 | 0,138 |
+| 6 | 0,7351 | 0,7182 | 0,7001 | 0,115 |
+
+Figuras: `figs/fitness_por_generacion.png`, `figs/fitness_por_evaluacion.png` y `figs/diversidad.png`.
+
+**Qué hizo bien el algoritmo:** la población pasó de una media de 0,694 con un peor caso de 0,654 a una media de 0,718 con un peor caso de 0,700. **Eliminó rápido las regiones malas del espacio.** Las peores configuraciones tenían lote de 32, *learning rate* bajo (1,3e-5 a 1,7e-5) y pocas épocas o muchas capas congeladas. La diversidad bajó de 0,27 a 0,12, lo que muestra que la población convergió.
+
+**Hacia dónde convergió:** los 6 mejores genomas comparten:
+- `batch_size` = 8 y `num_epochs` = 5.
+- `freeze_layers` = 3, con un caso de 4.
+- `learning_rate` entre 5e-5 y 8e-5.
+- `label_smoothing` entre 0,10 y 0,14 y `dropout` alrededor de 0,12.
+
+Es una región coherente: lotes chicos con más pasos de actualización, *learning rate* más alto compensado por congelar la parte inferior del encoder, y *label smoothing* como regularización.
+
+**Re-selección (3 semillas nuevas: 100, 101 y 102):**
+
+| Candidato | *Fitness* en la búsqueda (semillas 42 y 43) | Re-selección (media ± desvío) |
+|---|---|---|
+| 1.º de la búsqueda (lr 7,9e-5) | 0,7351 | 0,7109 ± 0,0045 |
+| **2.º de la búsqueda (elegido)** | 0,7304 | **0,7185 ± 0,0066** |
+| 3.º de la búsqueda | 0,7274 | 0,7141 ± 0,0196 |
+
+El mejor de la búsqueda **perdió 2,4 puntos** con semillas nuevas: una parte de su *fitness* venía de la suerte de las semillas 42 y 43 (el sesgo del ganador). Por eso se eligió el segundo.
+
+**Configuración elegida:**
+- `learning_rate` = 5,17e-5, `batch_size` = 8, `num_epochs` = 5.
+- `warmup_ratio` = 0,148, `weight_decay` = 0,064, `dropout` = 0,119.
+- `label_smoothing` = 0,106, `freeze_layers` = 3.
+
+Cómo rinde en *test* y la comparación con la configuración de referencia están en [Evaluación](06_evaluacion.md). **Conclusión adelantada:** en *test* no supera a la referencia.

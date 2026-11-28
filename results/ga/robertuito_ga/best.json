@@ -1,0 +1,107 @@
+{
+ "search_best": {
+  "genome": {
+   "learning_rate": 7.932345197413866e-05,
+   "batch_size": 8,
+   "num_epochs": 5,
+   "warmup_ratio": 0.2,
+   "weight_decay": 0.05792745884488283,
+   "dropout": 0.12092618879540575,
+   "label_smoothing": 0.129320573805514,
+   "freeze_layers": 3
+  },
+  "fitness": 0.7350850018966162,
+  "generation": 3,
+  "n_evaluations_total": 70
+ },
+ "ga_config": {
+  "population_size": 12,
+  "generations": 8,
+  "tournament_k": 3,
+  "elitism": 2,
+  "crossover_prob": 0.8,
+  "blx_alpha": 0.5,
+  "mutation_prob": 0.2,
+  "mutation_sigma": 0.1,
+  "patience": 3,
+  "seed": 2026
+ },
+ "fitness_seeds": [
+  42,
+  43
+ ],
+ "max_epochs_cap": null,
+ "reselection": [
+  {
+   "genome": {
+    "learning_rate": 5.168853482730777e-05,
+    "batch_size": 8,
+    "num_epochs": 5,
+    "warmup_ratio": 0.14807938668248022,
+    "weight_decay": 0.06358723485172614,
+    "dropout": 0.11942174028541933,
+    "label_smoothing": 0.10563717967071375,
+    "freeze_layers": 3
+   },
+   "search_fitness": 0.7304147087563799,
+   "reselection_f1": [
+    0.7253744128744128,
+    0.7122090495222029,
+    0.7179698480690716
+   ],
+   "reselection_mean": 0.7185177701552291,
+   "reselection_std": 0.006599762269074752
+  },
+  {
+   "genome": {
+    "learning_rate": 5.168853482730777e-05,
+    "batch_size": 8,
+    "num_epochs": 5,
+    "warmup_ratio": 0.14807938668248022,
+    "weight_decay": 0.06124264019146369,
+    "dropout": 0.1272102107941733,
+    "label_smoothing": 0.10563717967071375,
+    "freeze_layers": 4
+   },
+   "search_fitness": 0.7274355886946073,
+   "reselection_f1": [
+    0.7366445049465856,
+    0.7040573671641632,
+    0.7015979592829688
+   ],
+   "reselection_mean": 0.7140999437979059,
+   "reselection_std": 0.019562849992305335
+  },
+  {
+   "genome": {
+    "learning_rate": 7.932345197413866e-05,
+    "batch_size": 8,
+    "num_epochs": 5,
+    "warmup_ratio": 0.2,
+    "weight_decay": 0.05792745884488283,
+    "dropout": 0.12092618879540575,
+    "label_smoothing": 0.129320573805514,
+    "freeze_layers": 3
+   },
+   "search_fitness": 0.7350850018966162,
+   "reselection_f1": [
+    0.708470972509374,
+    0.7160988208051237,
+    0.708247907667172
+   ],
+   "reselection_mean": 0.7109392336605566,
+   "reselection_std": 0.004469725283252117
+  }
+ ],
+ "selected": {
+  "learning_rate": 5.168853482730777e-05,
+  "batch_size": 8,
+  "num_epochs": 5,
+  "warmup_ratio": 0.14807938668248022,
+  "weight_decay": 0.06358723485172614,
+  "dropout": 0.11942174028541933,
+  "label_smoothing": 0.10563717967071375,
+  "freeze_layers": 3
+ },
+ "minutes_total": 45.6
+}

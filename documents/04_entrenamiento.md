@@ -70,4 +70,5 @@ Es una sola corrida en *validation* y no es un resultado final. Los resultados c
 - **Una corrida:** unos 18 s con lote de 16 y 4 épocas, más o menos 4 s por época. Con lote de 8 tarda más y con capas congeladas, menos.
 - **Una evaluación del algoritmo genético:** son 2 semillas, así que unos 30 a 60 s.
 
-> PENDIENTE: completar con el tiempo real total de la búsqueda (`results/ga/robertuito_ga/best.json`, campo `minutes_total`).
+- **Tiempo real de la búsqueda completa: 45,6 minutos**, para 70 evaluaciones (140 *fine-tunings*) más la re-selección.
+- **Entrenamiento final con 5 semillas:** 1,4 minutos con la referencia y 2,1 minutos con la configuración del algoritmo genético. Esta última tarda más porque usa lote de 8.
