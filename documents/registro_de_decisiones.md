@@ -1,0 +1,25 @@
+# Registro de decisiones
+
+Cada decisión de diseño con su fecha, las alternativas consideradas y el motivo. Las más recientes van al final.
+
+| # | Fecha | Decisión | Alternativas consideradas | Motivo |
+|---|---|---|---|---|
+| 1 | 2026-11 | Usar el proyecto **CX-HU** del plan del Hospital como proyecto final de IA2 | Tablero económico-financiero con LSTM; Endoscopía con CNN; proyectos con LLM por API (Planillas, SIA-HU, SIVP) | Es un problema de clasificación de texto con entrenamiento, métricas y línea base claros, y cubre NLP y LLMs. Los proyectos de LLM por API no tienen entrenamiento propio. Endoscopía y CUMID tienen riesgo clínico alto |
+| 2 | 2026-11 | **Sentimiento en tres clases** (negativo, neutro, positivo) | Tema y gravedad de cada comentario; sentimiento binario | Hay datos públicos etiquetados en español, las clases se definen con claridad y el comentario negativo es la señal que el Hospital necesita primero. Tema y gravedad quedan como trabajo futuro (análisis por aspecto) |
+| 3 | 2026-11 | **Ajustar (*fine-tuning*) un modelo preentrenado chico** como modelo propuesto | LSTM o Transformer desde cero; LLM por API | Con pocos datos etiquetados, un modelo preentrenado rinde mucho más. Corre en servidores propios, así que los datos de pacientes no salen del Hospital |
+| 4 | 2026-11 | Modelo: **RoBERTuito `base-uncased`** | BETO; RoBERTa-BNE; XLM-RoBERTa; RoBERTuito `cased` o `deacc` | Está preentrenado con texto informal en español (lo más parecido a comentarios de encuestas) y es el mejor publicado en sentimiento en español. `uncased` tiene el mejor promedio en su artículo y es robusto a las mayúsculas inconsistentes |
+| 5 | 2026-11 | No usar `robertuito-sentiment-analysis` (ya ajustado) como modelo propio | Usarlo directamente | El aporte del proyecto sería nulo. Queda como referencia para la etapa de comparación |
+| 6 | 2026-11 | *Dataset*: **Cardiff NLP `tweet_sentiment_multilingual`, solo español** | TASS (requiere registro); COPOS (743 opiniones de pacientes); MuchoCine; Rest-Mex | Es de libre descarga, tiene tres clases y particiones oficiales, y es el mismo tipo de texto del preentrenamiento. COPOS queda para medir el cambio de dominio |
+| 7 | 2026-11-28 | Entrenar en la **PC local** (RTX 5060 Ti, 16 GB) con **uv** | Google Colab | Tiene GPU suficiente, el entorno es reproducible con `uv.lock` y no depende de sesiones que se cortan |
+| 8 | 2026-11-28 | **Repositorio Git privado en GitHub** desde el inicio | Solo Git local | La cátedra exige un repositorio accesible. Privado, porque más adelante puede tener resultados con datos del Hospital |
+| 9 | 2026-11-28 | **Scripts `.py` más notebooks** | Solo notebooks; solo scripts | Los scripts dan reproducibilidad y los notebooks sirven para el EDA y las figuras del informe |
+| 10 | 2026-11-28 | Hiperparámetros elegidos con un **algoritmo genético implementado desde cero** | Grilla; búsqueda aleatoria; Optuna (bayesiana); DEAP | Pedido del autor. Desde cero, para poder explicar cada operador en la defensa. Maneja genes mixtos y un *fitness* ruidoso |
+| 11 | 2026-11-28 | **Alcance de esta etapa: solo el modelo propuesto** | Implementar también las líneas base | Pedido del autor: primero el modelo propuesto y después las comparaciones |
+| 12 | 2026-11-28 | Usar los **Parquet de `refs/convert/parquet`** | `datasets.load_dataset` desde `main` | En `main` se carga con un script, obsoleto en `datasets` ≥ 4 |
+| 13 | 2026-11-28 | **Eliminar el gen `class_weights`** | Mantenerlo | El EDA mostró las tres particiones perfectamente balanceadas (613/613/613), así que los pesos serían todos 1. Se reevalúa con datos del Hospital |
+| 14 | 2026-11-28 | **Normalizar `http` suelto → `url`** antes de `preprocess_tweet` | Dejarlo como está | En el *dataset* las URLs ya vienen como la palabra `http` y pysentimiento no las detecta (2,1 % de *train*). Se usa el mismo token del preentrenamiento |
+| 15 | 2026-11-28 | **Mantener `max_length = 128`** | Bajarlo a 64 para acelerar | Ningún tweet supera los 69 tokens, y con *padding* dinámico el largo máximo no cambia el costo. Se deja el límite del modelo para los comentarios del Hospital, que pueden ser más largos |
+| 16 | 2026-11-28 | ***Fitness* = promedio de 2 semillas** | Una semilla | Una corrida tarda 18 s, así que duplicar el costo es aceptable. Reduce el ruido del *fitness* con un conjunto de validación de 324 ejemplos |
+| 17 | 2026-11-28 | **Mejor época guardada en memoria** y *early stopping* propio (paciencia 2) | `load_best_model_at_end` con *checkpoints* en disco | Evita escribir 435 MB por época en unas 180 corridas |
+| 18 | 2026-11-28 | **Re-selección de los 3 mejores con 3 semillas nuevas** y **test una sola vez** (bloqueado en el script) | Tomar directamente el mejor de la búsqueda | Reduce el sobreajuste a *validation* que provoca evaluar unas 90 configuraciones sobre los mismos 324 ejemplos |
+| 19 | 2026-11-28 | **bfloat16 mixto** | fp32; fp16 | La RTX 5060 Ti lo soporta. Es más rápido, con el mismo rango numérico que fp32, y no necesita *loss scaling* |

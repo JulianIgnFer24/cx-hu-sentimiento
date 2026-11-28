@@ -1,0 +1,49 @@
+# Configuración del fine-tuning de RoBERTuito y de la búsqueda genética de hiperparámetros.
+# Justificación de cada valor: documents/04_entrenamiento.md y documents/05_algoritmo_genetico.md
+
+# Espacio de búsqueda (genoma). kind: float | int | cat
+# log: true -> se muestrea, cruza y muta en escala logarítmica (base 10)
+search_space:
+  learning_rate:   {kind: float, low: 1.0e-5, high: 1.0e-4, log: true}
+  batch_size:      {kind: cat,   choices: [8, 16, 32]}
+  num_epochs:      {kind: int,   low: 2, high: 6}
+  warmup_ratio:    {kind: float, low: 0.0, high: 0.2}
+  weight_decay:    {kind: float, low: 0.0, high: 0.1}
+  dropout:         {kind: float, low: 0.05, high: 0.3}
+  label_smoothing: {kind: float, low: 0.0, high: 0.15}
+  freeze_layers:   {kind: int,   low: 0, high: 6}
+
+# Parámetros del algoritmo genético
+ga:
+  population_size: 12
+  generations: 8
+  tournament_k: 3
+  elitism: 2
+  crossover_prob: 0.8
+  blx_alpha: 0.5
+  mutation_prob: 0.2       # probabilidad de mutar cada gen
+  mutation_sigma: 0.1      # desvío de la mutación gaussiana, como fracción del rango
+  patience: 3              # generaciones sin mejora antes de cortar
+  seed: 2026               # semilla del propio algoritmo genético
+
+# Evaluación del fitness: F1 macro en validation, promedio de estas semillas
+fitness_seeds: [42, 43]
+
+# Selección final para controlar el sobreajuste a validation
+reselection:
+  top_k: 3
+  seeds: [100, 101, 102]
+
+# Entrenamiento final con la mejor configuración (evaluado una sola vez en test)
+final_seeds: [1, 2, 3, 4, 5]
+
+# Configuración de referencia (valores habituales para fine-tuning de modelos tipo BERT)
+reference_hparams:
+  learning_rate: 3.0e-5
+  batch_size: 16
+  num_epochs: 4
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  dropout: 0.1
+  label_smoothing: 0.0
+  freeze_layers: 0

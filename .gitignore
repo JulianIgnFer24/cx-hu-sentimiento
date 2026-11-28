@@ -1,0 +1,17 @@
+# Entorno
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Datos y pesos: se descargan con scripts/download.py (no se versionan)
+data/
+models/
+checkpoints/
+outputs/
+
+# Pesos entrenados
+*.safetensors
+*.bin
+*.pt

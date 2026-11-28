@@ -1,0 +1,107 @@
+{
+ "filas": {
+  "train": 1839,
+  "validation": 324,
+  "test": 870
+ },
+ "clases": {
+  "train": {
+   "negativo": 613,
+   "neutro": 613,
+   "positivo": 613
+  },
+  "validation": {
+   "negativo": 108,
+   "neutro": 108,
+   "positivo": 108
+  },
+  "test": {
+   "negativo": 290,
+   "neutro": 290,
+   "positivo": 290
+  }
+ },
+ "largos": {
+  "train": {
+   "chars_media": 83.39,
+   "palabras_media": 15.51,
+   "tokens_media": 20.91,
+   "tokens_p95": 33.0,
+   "tokens_max": 53,
+   "pct_mayor_128": 0.0
+  },
+  "validation": {
+   "chars_media": 84.73,
+   "palabras_media": 15.61,
+   "tokens_media": 21.51,
+   "tokens_p95": 34.0,
+   "tokens_max": 58,
+   "pct_mayor_128": 0.0
+  },
+  "test": {
+   "chars_media": 84.49,
+   "palabras_media": 15.78,
+   "tokens_media": 21.37,
+   "tokens_p95": 34.0,
+   "tokens_max": 69,
+   "pct_mayor_128": 0.0
+  }
+ },
+ "preprocesamiento_pct_train": {
+  "menciones (@usuario)": 56.0,
+  "urls": 2.1,
+  "emojis": 2.0,
+  "hashtags": 7.7,
+  "textos modificados": 64.2
+ },
+ "duplicados": {
+  "dup_dentro_train": 0,
+  "train∩validation": 0,
+  "train∩test": 0,
+  "validation∩test": 0
+ },
+ "palabras_frecuentes": {
+  "negativo": [
+   "tengo",
+   "soy",
+   "ahora",
+   "tan",
+   "ver",
+   "quiero",
+   "triste",
+   "solo",
+   "puedo",
+   "vida",
+   "día",
+   "bien"
+  ],
+  "neutro": [
+   "tengo",
+   "solo",
+   "jaja",
+   "quiero",
+   "año",
+   "mañana",
+   "ver",
+   "bueno",
+   "ahora",
+   "hace",
+   "día",
+   "hacer"
+  ],
+  "positivo": [
+   "gracias",
+   "mejor",
+   "bueno",
+   "feliz",
+   "bien",
+   "día",
+   "ver",
+   "buena",
+   "jaja",
+   "tengo",
+   "siempre",
+   "quiero"
+  ]
+ }
+}
