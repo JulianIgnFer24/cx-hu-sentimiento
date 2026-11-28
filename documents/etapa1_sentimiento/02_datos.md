@@ -7,13 +7,13 @@
 - **Etiquetas:** `0 = negativo`, `1 = neutro`, `2 = positivo`.
 
 ## Descarga
-`scripts/download.py` baja los archivos con `huggingface_hub.snapshot_download`.
+`scripts/etapa1/download.py` baja los archivos con `huggingface_hub.snapshot_download`.
 - La rama `main` del repositorio carga los datos con un script de Python. Ese mecanismo está obsoleto desde `datasets` 4, así que se usan los **Parquet que convierte Hugging Face**: revisión `refs/convert/parquet`, ruta `spanish/{train,validation,test}/0000.parquet`.
 - Se descarga solo la carpeta `spanish/` (`allow_patterns="spanish/*"`).
 - Los archivos quedan en `data/raw/cardiff_es/{train,validation,test}.parquet`, con las columnas `text` y `label`.
 
 ## Particiones y distribución de clases
-Se usan las **particiones oficiales**, sin modificar. Todos los números salen de `results/eda/eda_summary.json`, que genera `notebooks/01_eda.ipynb`.
+Se usan las **particiones oficiales**, sin modificar. Todos los números salen de `results/etapa1/eda/eda_summary.json`, que genera `notebooks/etapa1_01_eda.ipynb`.
 
 | Partición | Filas | Negativo | Neutro | Positivo | Uso |
 |---|---|---|---|---|---|
@@ -46,7 +46,7 @@ Se usan las **particiones oficiales**, sin modificar. Todos los números salen d
 
 Hay mucho vocabulario compartido entre clases ("tengo", "ver", "día"), y el neutro se superpone con ambos extremos. Es un primer indicio de que **la clase neutra va a ser la más difícil**.
 
-**Figura:** `results/eda/largo_tokens.png`, con el histograma del largo en tokens total y por clase.
+**Figura:** `results/etapa1/eda/largo_tokens.png`, con el histograma del largo en tokens total y por clase.
 
 ## Preprocesamiento
 1. **Normalización de URLs (paso propio).** En el *dataset*, las URLs ya vienen anonimizadas como la palabra suelta `http` (sin `://`), y `pysentimiento` no las reconoce. Se reemplaza `http`/`https` suelto por `url`, el mismo token que usa RoBERTuito. Afecta al **2,1 %** de los tweets de *train*.

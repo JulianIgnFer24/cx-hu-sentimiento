@@ -1,6 +1,6 @@
 # 5. Algoritmo genético para la búsqueda de hiperparámetros
 
-Implementación **desde cero** en `src/cxhu/ga.py`, sin librerías como DEAP u Optuna, para poder explicar y justificar cada componente. Los parámetros están en `configs/robertuito.yaml` y el script es `scripts/search_ga.py`.
+Implementación **desde cero** en `src/cxhu/ga.py`, sin librerías como DEAP u Optuna, para poder explicar y justificar cada componente. Los parámetros están en `configs/robertuito.yaml` y el script es `scripts/etapa1/search_ga.py`.
 
 ## Por qué un algoritmo genético
 - El *fitness* (F1 de validación después de entrenar) **no es derivable** respecto de los hiperparámetros y tiene **ruido**: cambia con la semilla.
@@ -77,7 +77,7 @@ Si se evalúan unas 80 configuraciones sobre los mismos 324 ejemplos, la mejor p
 
 ## Detalles de implementación
 - **Caché:** cada genoma tiene una clave (los floats se redondean a 4 cifras significativas). Si un hijo es idéntico a un genoma ya evaluado (por ejemplo, un élite o una copia sin mutación), no se vuelve a entrenar.
-- **Historial:** cada evaluación se agrega a `results/ga/<exp>/history.jsonl` con el genoma, el *fitness*, el F1 por semilla, la mejor época y la duración. Cada generación se agrega a `generations.jsonl` con el mejor, la media, el peor y la diversidad.
+- **Historial:** cada evaluación se agrega a `results/etapa1/ga/<exp>/history.jsonl` con el genoma, el *fitness*, el F1 por semilla, la mejor época y la duración. Cada generación se agrega a `generations.jsonl` con el mejor, la media, el peor y la diversidad.
 - **Diversidad:** es el desvío estándar medio de los genes normalizados a [0, 1]. Si cae a 0, la población convergió (o colapsó).
 - **Reanudación:** `state.json` guarda la población, el mejor individuo, el contador de paciencia y el estado del generador aleatorio. Si la búsqueda se corta, se vuelve a correr el mismo comando y retoma desde ahí sin repetir evaluaciones.
 - **Reproducibilidad:** el algoritmo usa su propio `random.Random(seed=2026)`, independiente de las semillas de entrenamiento.
@@ -90,7 +90,7 @@ Si se evalúan unas 80 configuraciones sobre los mismos 324 ejemplos, la mejor p
 - **Duración estimada:** alrededor de **1 hora** en la RTX 5060 Ti, a partir de los 18 s medidos por corrida.
 
 ## Resultados de la búsqueda (experimento `robertuito_ga`, 2026-11-28)
-Fuentes: `results/ga/robertuito_ga/` (`best.json`, `history.jsonl`, `generations.jsonl` y `run.log`).
+Fuentes: `results/etapa1/ga/robertuito_ga/` (`best.json`, `history.jsonl`, `generations.jsonl` y `run.log`).
 
 - **Duración real: 45,6 minutos** para **70 evaluaciones** distintas (140 *fine-tunings*), incluida la re-selección.
 - **Parada temprana** en la generación 6, tras 3 generaciones sin mejorar el mejor *fitness*.

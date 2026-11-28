@@ -2,7 +2,7 @@
 fitness de cada evaluación.
 
 Uso:
-    uv run python scripts/plot_ga.py --exp robertuito_ga
+    uv run python scripts/etapa1/plot_ga.py --exp robertuito_ga
 """
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--exp", default="robertuito_ga")
     args = ap.parse_args()
-    d = ROOT / "results" / "ga" / args.exp
+    d = ROOT / "results" / "etapa1" / "ga" / args.exp
     gens = read_jsonl(d / "generations.jsonl")
     hist = read_jsonl(d / "history.jsonl")
     figs = d / "figs"

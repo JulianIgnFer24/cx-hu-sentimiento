@@ -22,26 +22,26 @@ PyTorch se instala desde el índice oficial de CUDA 12.8, configurado en `pyproj
 uv sync
 
 # 2. Datos y modelo base (≈ 440 MB)
-uv run python scripts/download.py
+uv run python scripts/etapa1/download.py
 
 # 3. Tests del algoritmo genético
 uv run pytest tests/
 
-# 4. Análisis exploratorio (genera results/eda/)
-uv run jupyter nbconvert --to notebook --execute --inplace notebooks/01_eda.ipynb
+# 4. Análisis exploratorio (genera results/etapa1/eda/)
+uv run jupyter nbconvert --to notebook --execute --inplace notebooks/etapa1_01_eda.ipynb
 
 # 5. Búsqueda de hiperparámetros (≈ 1 h; reanudable)
-uv run python scripts/search_ga.py --exp robertuito_ga
-uv run python scripts/plot_ga.py --exp robertuito_ga
+uv run python scripts/etapa1/search_ga.py --exp robertuito_ga
+uv run python scripts/etapa1/plot_ga.py --exp robertuito_ga
 
 # 6. Entrenamiento final y evaluación en test (una sola vez)
-uv run python scripts/train_final.py --reference
-uv run python scripts/train_final.py --exp robertuito_ga --save-model
+uv run python scripts/etapa1/train_final.py --reference
+uv run python scripts/etapa1/train_final.py --exp robertuito_ga --save-model
 ```
 
 Prueba rápida del pipeline completo (alrededor de 1 minuto):
 ```bash
-uv run python scripts/search_ga.py --exp humo --pop 4 --generations 2 --max-epochs 1
+uv run python scripts/etapa1/search_ga.py --exp humo --pop 4 --generations 2 --max-epochs 1
 ```
 
 ## Semillas
@@ -62,9 +62,9 @@ Cada corrida fija las semillas de Python, NumPy y PyTorch, además de `seed` y `
 | `data/raw/cardiff_es/` | Parquet del *dataset* | No (se descarga con `download.py`) |
 | `models/robertuito-base-uncased/` | Modelo base | No (se descarga con `download.py`) |
 | `models/final/<exp>/` | Modelo ajustado final | No (se publica aparte, ver abajo) |
-| `results/eda/` | Resumen y figuras del EDA | Sí |
-| `results/ga/<exp>/` | Historial, generaciones, estado, `best.json` y figuras | Sí |
-| `results/final/<exp>.json` | Métricas por semilla y media ± desvío | Sí |
+| `results/etapa1/eda/` | Resumen y figuras del EDA | Sí |
+| `results/etapa1/ga/<exp>/` | Historial, generaciones, estado, `best.json` y figuras | Sí |
+| `results/etapa1/final/<exp>.json` | Métricas por semilla y media ± desvío | Sí |
 
 ## Publicación de los pesos (sección 1.2 de la cátedra)
 Los pesos ajustados (unos 435 MB) no van al repositorio Git. Para la entrega se suben a un repositorio **privado** de Hugging Face (o a Drive) y el enlace se agrega al informe y al README.
@@ -72,4 +72,4 @@ Los pesos ajustados (unos 435 MB) no van al repositorio Git. Para la entrega se 
 > PENDIENTE: enlace a los pesos del modelo final.
 
 ## Datos
-El *dataset* no se redistribuye. Se obtiene con `scripts/download.py` desde Hugging Face (`cardiffnlp/tweet_sentiment_multilingual`, revisión `refs/convert/parquet`, carpeta `spanish/`).
+El *dataset* no se redistribuye. Se obtiene con `scripts/etapa1/download.py` desde Hugging Face (`cardiffnlp/tweet_sentiment_multilingual`, revisión `refs/convert/parquet`, carpeta `spanish/`).

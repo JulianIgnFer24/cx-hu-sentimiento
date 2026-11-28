@@ -1,0 +1,91 @@
+# polaridad_ref	temas_ref (separados por |)	texto
+neg	informacion	Nadie nos explicaba qué tenía mi papá, cada médico decía otra cosa
+neg	informacion	Estuvimos dos días sin saber nada del diagnóstico
+neg	informacion	Los médicos hablan en difícil y no te explican nada
+neg	informacion	No nos avisaron que lo pasaban a terapia, nos enteramos por otro paciente
+neg	informacion	Pregunté varias veces por los resultados y nadie me supo decir
+neg	informacion	Falta de información total sobre el estado de mi mamá
+neg	informacion	El parte médico lo dan a cualquier hora y si no estás te lo perdés
+neg	informacion	No me explicaron cómo tomar la medicación al darme el alta
+neg	informacion	La información en la guardia es nula, no sabés si te van a atender
+neg	informacion	Me dieron el alta sin indicaciones claras
+neg	informacion	Nos dieron información contradictoria sobre la cirugía
+pos	informacion	El médico nos explicó todo con dibujos para que entendiéramos
+pos	informacion	Muy clara la información sobre el tratamiento y los riesgos
+pos	informacion	Nos mantenían informados todos los días del estado de mi papá
+pos	informacion	Me explicaron con paciencia cada paso de la cirugía
+pos	informacion	Excelente comunicación del equipo médico con la familia
+pos	informacion	Al darme el alta me dieron todas las indicaciones por escrito
+pos	informacion	Respondieron todas mis dudas sin apuro
+pos	informacion	El parte médico era claro y a horario fijo
+neu	informacion	¿A qué hora dan el parte médico en terapia?
+neu	informacion	¿Me pueden dar información sobre el estado de un paciente por teléfono?
+neu	informacion	Me dijeron que el diagnóstico lo dan el lunes
+neu	informacion	¿Con quién hablo para saber cómo sigue mi familiar internado?
+neu	informacion	El médico explicó que la cirugía dura dos horas
+neu	informacion	¿Dónde consulto las indicaciones del alta?
+neu	informacion	Nos informaron que lo pasan a sala común mañana
+neg	cobertura	No me quisieron atender porque la obra social no tenía convenio
+neg	cobertura	Me cobraron un plus que la obra social ya cubría
+neg	cobertura	OSEP no cubre nada acá, tuve que pagar todo de mi bolsillo
+neg	cobertura	La autorización de PAMI tardó un mes y mientras tanto nada
+neg	cobertura	Carísimos los estudios para los que no tienen obra social
+neg	cobertura	Me rechazaron la orden por un error de la obra social y nadie lo resolvió
+neg	cobertura	El copago es altísimo para jubilados
+neg	cobertura	Te cobran todo aparte, la consulta, el estudio y hasta los materiales
+neg	cobertura	Para autorizar una prótesis me hicieron esperar tres meses
+pos	cobertura	Me atendieron sin problema con PAMI, no pagué nada
+pos	cobertura	Aceptan casi todas las obras sociales
+pos	cobertura	Precios accesibles para los que no tienen cobertura
+pos	cobertura	La autorización de OSEP salió en el día, rapidísimo
+pos	cobertura	No me cobraron plus, todo cubierto por la obra social
+pos	cobertura	Muy bien que atiendan a personas sin obra social
+pos	cobertura	Te ayudan con los trámites de la obra social, un golazo
+neu	cobertura	¿Atienden por OSEP?
+neu	cobertura	¿Tienen convenio con PAMI para cirugías?
+neu	cobertura	¿Cuánto sale una consulta particular?
+neu	cobertura	¿Qué obras sociales aceptan en traumatología?
+neu	cobertura	¿La resonancia la cubre la obra social o hay que pagar?
+neu	cobertura	Necesito saber si mi prepaga tiene convenio con el hospital
+neu	cobertura	¿Atienden a personas sin cobertura médica?
+neg	farmacia	En la farmacia del hospital nunca hay los remedios que te recetan
+neg	farmacia	Me dieron mal la medicación en farmacia, casi tomo otra cosa
+neg	farmacia	Faltan medicamentos básicos, tuvimos que comprar todo afuera
+neg	farmacia	La fila de la farmacia es interminable
+neg	farmacia	En farmacia te tratan de mala manera
+neg	farmacia	No había insulina en la farmacia del hospital
+neg	farmacia	Tuvimos que comprar las gasas y los guantes para la cirugía
+pos	farmacia	La farmacia del hospital tiene de todo y te atienden rápido
+pos	farmacia	Me dieron los medicamentos gratis en farmacia
+pos	farmacia	El farmacéutico me explicó muy bien cómo tomar cada remedio
+pos	farmacia	Siempre hay stock de medicamentos para tratamientos crónicos
+pos	farmacia	Muy ágil la entrega de medicación en farmacia
+pos	farmacia	Muy amable la gente de la farmacia
+neu	farmacia	¿La farmacia del hospital abre las 24 horas?
+neu	farmacia	¿Puedo retirar la medicación con la receta electrónica?
+neu	farmacia	¿Dónde queda la farmacia?
+neu	farmacia	Retiré los remedios en la farmacia de planta baja
+neu	farmacia	¿Tienen el medicamento para la presión que me recetaron?
+neu	farmacia	¿Hay que llevar la receta impresa a farmacia?
+neg	estudios	Los resultados del laboratorio tardaron tres semanas
+neg	estudios	Me perdieron los análisis y tuve que volver a sacarme sangre
+neg	estudios	Para una resonancia me dieron fecha para dentro de cuatro meses
+neg	estudios	El tomógrafo estaba roto y me mandaron a otro lado
+neg	estudios	Los resultados de la ecografía nunca aparecieron en el sistema
+neg	estudios	En rayos me hicieron esperar dos horas con turno
+neg	estudios	El laboratorio solo atiende hasta las 9 de la mañana, imposible ir
+neg	estudios	Me hicieron mal la radiografía y tuve que repetirla
+pos	estudios	Los resultados del laboratorio estuvieron en dos días, rapidísimo
+pos	estudios	Muy rápido para hacer la tomografía, me la hicieron en el día
+pos	estudios	Excelente el servicio de diagnóstico por imágenes
+pos	estudios	Me llegaron los resultados de los análisis por mail, re práctico
+pos	estudios	El técnico de rayos muy amable y cuidadoso
+pos	estudios	La ecografista me explicó todo lo que iba viendo
+pos	estudios	En el laboratorio me sacaron sangre rápido y sin dolor
+neu	estudios	¿Los análisis de sangre se hacen en ayunas?
+neu	estudios	¿Dónde retiro los resultados de la resonancia?
+neu	estudios	¿Hay que sacar turno para hacerse una radiografía?
+neu	estudios	Me hice la ecografía en el sector de imágenes
+neu	estudios	¿En cuántos días están los resultados del laboratorio?
+neu	estudios	¿El laboratorio atiende sin turno?
+neu	estudios	Tengo que hacerme un electrocardiograma antes de la cirugía

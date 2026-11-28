@@ -1,7 +1,7 @@
 """Clasifica textos con un modelo ajustado (aplica el mismo preprocesamiento del entrenamiento).
 
 Uso:
-    uv run python scripts/predict.py --model models/final/robertuito_ga "texto 1" "texto 2"
+    uv run python scripts/etapa1/predict.py --model models/final/robertuito_ga "texto 1" "texto 2"
 """
 from __future__ import annotations
 

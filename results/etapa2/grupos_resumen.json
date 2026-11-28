@@ -1,0 +1,15 @@
+{
+ "total": 431,
+ "por_grupo": {
+  "NEU": 158,
+  "incierto": 102,
+  "NEG_confiable": 86,
+  "POS_confiable": 85
+ },
+ "por_prediccion": {
+  "NEG": 161,
+  "NEU": 158,
+  "POS": 112
+ },
+ "umbral_confianza": 0.8
+}

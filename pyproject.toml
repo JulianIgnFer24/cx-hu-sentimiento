@@ -16,6 +16,14 @@ dependencies = [
     "huggingface_hub>=0.25",
     "matplotlib>=3.9",
     "pyyaml>=6",
+    "captum>=0.9.0",
+    "bertopic>=0.17.4",
+    "sentence-transformers>=6.3.0",
+    "umap-learn>=0.6.0",
+    "hdbscan>=0.8.44",
+    "shap>=0.54.1",
+    "simplemma>=2.0.0",
+    "nltk>=3.10.4",
 ]
 
 [dependency-groups]

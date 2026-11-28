@@ -4,9 +4,9 @@ El test se evalúa UNA sola vez por configuración: si el archivo de resultados 
 el script se niega a correr salvo que se pase --force (y eso queda registrado).
 
 Uso:
-    uv run python scripts/train_final.py --exp robertuito_ga        # usa results/ga/<exp>/best.json
-    uv run python scripts/train_final.py --reference                # hiperparámetros de referencia
-    uv run python scripts/train_final.py --exp robertuito_ga --save-model
+    uv run python scripts/etapa1/train_final.py --exp robertuito_ga        # usa results/etapa1/ga/<exp>/best.json
+    uv run python scripts/etapa1/train_final.py --reference                # hiperparámetros de referencia
+    uv run python scripts/etapa1/train_final.py --exp robertuito_ga --save-model
 """
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ def summarize(runs: list[dict], split: str) -> dict:
 def main() -> None:
     ap = argparse.ArgumentParser()
     g = ap.add_mutually_exclusive_group(required=True)
-    g.add_argument("--exp", help="experimento del GA (lee results/ga/<exp>/best.json)")
+    g.add_argument("--exp", help="experimento del GA (lee results/etapa1/ga/<exp>/best.json)")
     g.add_argument("--reference", action="store_true", help="usar reference_hparams de la config")
     ap.add_argument("--save-model", action="store_true", help="guardar el modelo de la mejor semilla en models/final/")
     ap.add_argument("--force", action="store_true", help="permitir re-evaluar en test (queda registrado)")
@@ -44,9 +44,9 @@ def main() -> None:
         name, hparams = "referencia", cfg["reference_hparams"]
     else:
         name = args.exp
-        hparams = json.loads((ROOT / "results" / "ga" / args.exp / "best.json").read_text())["selected"]
+        hparams = json.loads((ROOT / "results" / "etapa1" / "ga" / args.exp / "best.json").read_text())["selected"]
 
-    out_file = ROOT / "results" / "final" / f"{name}.json"
+    out_file = ROOT / "results" / "etapa1" / "final" / f"{name}.json"
     if out_file.exists() and not args.force:
         sys.exit(f"{out_file.relative_to(ROOT)} ya existe: el test ya se evaluó con esta configuración. "
                  "Usá --force solo si es imprescindible.")

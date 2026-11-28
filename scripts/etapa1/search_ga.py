@@ -5,9 +5,9 @@ Al terminar, los `top_k` mejores genomas se re-evalúan con otras semillas y se 
 el de mejor media (control del sobreajuste a validation). Resultado: best.json.
 
 Uso:
-    uv run python scripts/search_ga.py                       # búsqueda completa (config)
-    uv run python scripts/search_ga.py --exp humo --pop 4 --generations 2 --max-epochs 1
-    (si se corta, volver a correr el mismo comando: reanuda desde results/ga/<exp>/)
+    uv run python scripts/etapa1/search_ga.py                       # búsqueda completa (config)
+    uv run python scripts/etapa1/search_ga.py --exp humo --pop 4 --generations 2 --max-epochs 1
+    (si se corta, volver a correr el mismo comando: reanuda desde results/etapa1/ga/<exp>/)
 """
 from __future__ import annotations
 
@@ -40,7 +40,7 @@ def main() -> None:
     if args.generations is not None:
         gcfg = replace(gcfg, generations=args.generations)
     seeds = cfg["fitness_seeds"]
-    out_dir = ROOT / "results" / "ga" / args.exp
+    out_dir = ROOT / "results" / "etapa1" / "ga" / args.exp
 
     def fitness(genome):
         runs = [train_and_eval(genome, seed=s, max_epochs=args.max_epochs) for s in seeds]

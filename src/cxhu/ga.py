@@ -9,7 +9,7 @@ Componentes:
   caché de evaluaciones, historial en JSONL y reanudación.
 
 El algoritmo es genérico: maximiza cualquier `fitness_fn(genome) -> (float, dict)`.
-Ver documents/05_algoritmo_genetico.md.
+Ver documents/etapa1_sentimiento/05_algoritmo_genetico.md.
 """
 from __future__ import annotations
 

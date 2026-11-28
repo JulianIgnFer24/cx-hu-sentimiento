@@ -1,0 +1,129 @@
+# polaridad_ref	temas_ref (separados por |)	texto
+neg	espera	Estuve 4 horas en la guardia esperando que me atendieran con fiebre
+neg	espera	Una vergüenza la demora en la guardia, llegué a las 10 y me atendieron a las 3 de la tarde
+neg	espera	Mi hijo con dolor de panza y nos tuvieron esperando más de tres horas
+neg	espera	La espera en guardia es eterna, nadie te dice cuánto falta
+neg	espera	Fui con mi abuela de 85 años y esperamos toda la noche sentados en una silla
+neg	espera	Demasiado tiempo de espera para una consulta que duró 5 minutos
+neg	espera	Te dan un número y después pasan horas sin que llamen a nadie
+neg	espera	Esperé dos horas y media para que me pusieran una inyección
+neg	espera	En la guardia pediátrica la demora es terrible, los chicos llorando y nadie aparece
+neg	espera	Llegué con turno a las 9 y me atendieron a las 11, así no se puede
+neg	espera	re lenta la atención en guardia, un garrón
+neg	espera	El tiempo de espera para que te vea un médico es inaceptable
+neg	espera	Me fui sin que me atendieran después de 5 horas en la sala de espera
+neg	espera	Tardaron muchísimo en llamarme aunque tenía turno programado
+pos	espera	Me atendieron rapidísimo en la guardia, en 15 minutos ya estaba adentro
+pos	espera	Casi no tuve que esperar, llegué y enseguida me llamaron
+pos	espera	La guardia funcionó muy bien, la espera fue cortísima para un domingo
+pos	espera	Me sorprendió lo rápido que me atendieron con turno
+pos	espera	Puntuales con los horarios de los turnos, me atendieron a la hora exacta
+pos	espera	Esperé menos de media hora en guardia, todo muy ágil
+pos	espera	Muy rápida la atención, no esperé nada
+pos	espera	Excelente que respeten el horario del turno, no perdí la mañana
+pos	espera	Me llamaron al toque, súper eficiente la guardia
+pos	espera	A pesar de la cantidad de gente la espera fue razonable
+neu	espera	¿Cuánto se demora normalmente la guardia a la noche?
+neu	espera	¿Hay que esperar mucho para que te atiendan en traumatología sin turno?
+neu	espera	En la guardia te dan un número y te llaman por pantalla
+neu	espera	¿La guardia atiende por orden de llegada o por gravedad?
+neu	espera	Estuve esperando en la sala del primer piso para la consulta
+neu	espera	¿A qué hora conviene ir a la guardia para esperar menos?
+neu	espera	La sala de espera de pediatría está en planta baja
+neu	espera	Hoy había bastante gente esperando en la guardia
+neg	turnos	Imposible conseguir turno, llamo todos los días y nunca atienden el teléfono
+neg	turnos	Para sacar un turno con cardiología me dieron para dentro de tres meses
+neg	turnos	La página de turnos online nunca funciona, siempre da error
+neg	turnos	Me cancelaron el turno el mismo día y no me avisaron
+neg	turnos	El turnero telefónico te tiene media hora en espera y después se corta
+neg	turnos	No hay turnos para dermatología hasta el año que viene, una locura
+neg	turnos	Tuve que ir a las 6 de la mañana a hacer fila para sacar turno
+neg	turnos	Me reprogramaron el turno tres veces, ya no sé qué hacer
+neg	turnos	Pedí turno por WhatsApp y nunca me respondieron
+neg	turnos	Es más fácil ganar la lotería que conseguir turno con el traumatólogo
+neg	turnos	re complicado sacar turno por la web, te pide mil datos y no anda
+neg	turnos	Me dieron un turno y cuando llegué no figuraba en el sistema
+neg	turnos	Los turnos para ginecología se agotan en minutos
+neg	turnos	No hay forma de cancelar un turno por internet
+pos	turnos	Saqué turno por la web en dos minutos, muy fácil
+pos	turnos	Me encantó poder pedir el turno por WhatsApp, me respondieron enseguida
+pos	turnos	Conseguí turno para la semana siguiente, rapidísimo
+pos	turnos	Muy práctico el sistema de turnos online
+pos	turnos	Me llegó un recordatorio del turno al celular, re útil
+pos	turnos	Me atendieron por teléfono enseguida y me dieron turno para el otro día
+pos	turnos	La app de turnos funciona perfecto
+pos	turnos	Me reprogramaron el turno con tiempo y avisándome, muy correcto
+pos	turnos	Fácil y rápido sacar turno para pediatría
+pos	turnos	Muy bien que se pueda cancelar el turno desde el celular
+neu	turnos	¿Cómo saco turno para oftalmología?
+neu	turnos	¿Se puede pedir turno por WhatsApp o solo por teléfono?
+neu	turnos	¿Cuál es el número para sacar turno con clínica médica?
+neu	turnos	Quisiera saber si hay turnos para cardiología este mes
+neu	turnos	¿Para pedir turno con el especialista necesito derivación?
+neu	turnos	Saqué turno por la web para el martes a las 10
+neu	turnos	¿Los turnos se pueden cancelar con 24 horas de anticipación?
+neu	turnos	¿Atienden con turno los sábados?
+neu	turnos	Necesito cambiar el turno que tengo para el jueves
+neg	trato_medico	El médico ni me miró, escribía en la compu mientras yo le hablaba
+neg	trato_medico	La doctora fue muy soberbia y no me dejó explicar lo que me pasaba
+neg	trato_medico	Me sentí maltratado por el médico de guardia, me habló de mala manera
+neg	trato_medico	El traumatólogo me atendió en dos minutos y sin revisarme
+neg	trato_medico	Muy mala onda el médico, contestaba todo cortante
+neg	trato_medico	El doctor se burló de mis síntomas, me sentí humillada
+neg	trato_medico	Ningún médico se tomó el tiempo de escucharme
+neg	trato_medico	El pediatra no tuvo ninguna paciencia con mi hija
+neg	trato_medico	Me trataron como si estuviera exagerando y terminé internado
+neg	trato_medico	El residente fue grosero y apurado
+neg	trato_medico	Pésimo trato del médico, no vuelvo más
+neg	trato_medico	La médica me retó por no haber ido antes, en vez de ayudarme
+neg	trato_medico	Nadie me revisó bien, me mandaron a casa con un ibuprofeno
+pos	trato_medico	El doctor fue súper atento y me explicó todo con paciencia
+pos	trato_medico	La médica de clínica es una genia, muy humana y profesional
+pos	trato_medico	Excelente el trato del cardiólogo, se tomó todo el tiempo necesario
+pos	trato_medico	Los médicos de guardia muy amables a pesar del cansancio
+pos	trato_medico	La pediatra fue un amor con mi hijo, lo tranquilizó enseguida
+pos	trato_medico	Me sentí muy contenida por la doctora durante todo el tratamiento
+pos	trato_medico	Un lujo el traumatólogo, muy claro y muy humano
+pos	trato_medico	Gracias al equipo médico por salvarle la vida a mi papá
+pos	trato_medico	El médico me revisó a fondo y me escuchó, se nota la vocación
+pos	trato_medico	Muy buena atención del residente, respetuoso y dedicado
+pos	trato_medico	Los doctores muy amables y profesionales
+pos	trato_medico	La ginecóloga es excelente, muy cálida y clara
+neu	trato_medico	¿Qué médicos atienden en clínica los lunes?
+neu	trato_medico	Me atendió el médico de guardia y me indicó reposo
+neu	trato_medico	¿El cardiólogo atiende también en el consultorio externo?
+neu	trato_medico	El doctor me pidió que vuelva en un mes para control
+neu	trato_medico	¿Puedo elegir con qué médico atenderme?
+neu	trato_medico	Me derivaron del médico de cabecera al especialista
+neu	trato_medico	La consulta con el neurólogo fue el viernes
+neu	trato_medico	¿Hay médicos de guardia de pediatría toda la noche?
+neg	enfermeria	Las enfermeras de la noche no venían aunque tocara el timbre
+neg	enfermeria	Muy mal trato de una enfermera, me gritó delante de todos
+neg	enfermeria	Me pincharon cuatro veces para sacarme sangre, un desastre la enfermería
+neg	enfermeria	Mi mamá estuvo horas sin que nadie le cambiara el suero
+neg	enfermeria	Los enfermeros estaban con el celular y no atendían a los pacientes
+neg	enfermeria	Pedí un calmante a la enfermera y tardó dos horas en traerlo
+neg	enfermeria	Poca paciencia del personal de enfermería con los adultos mayores
+neg	enfermeria	Nadie vino a ayudar a mi papá a ir al baño en toda la noche
+neg	enfermeria	La enfermera de turno fue muy brusca al sacarme la vía
+neg	enfermeria	Faltan enfermeros, una sola para todo el piso
+neg	enfermeria	Se olvidaron de darle la medicación a mi abuelo a horario
+neg	enfermeria	El personal de enfermería contestaba de mala gana
+pos	enfermeria	Las enfermeras son unos ángeles, siempre con una sonrisa
+pos	enfermeria	Excelente el equipo de enfermería del tercer piso
+pos	enfermeria	La enfermera de la noche fue súper dulce con mi mamá
+pos	enfermeria	Muy atentos los enfermeros, venían apenas tocaba el timbre
+pos	enfermeria	Me sacaron sangre sin que me doliera nada, una genia la enfermera
+pos	enfermeria	Gracias a los enfermeros de terapia por la contención
+pos	enfermeria	El personal de enfermería muy profesional y cariñoso
+pos	enfermeria	Los enfermeros siempre pendientes de la medicación y de cómo estábamos
+pos	enfermeria	Destaco la paciencia de las enfermeras con los chicos
+pos	enfermeria	Un equipo de enfermería de primera
+neu	enfermeria	¿Las enfermeras pueden poner inyecciones sin turno?
+neu	enfermeria	La enfermera me tomó la presión y la temperatura
+neu	enfermeria	¿En qué horario hacen las curaciones en enfermería?
+neu	enfermeria	Tengo que ir a enfermería para el control de la herida
+neu	enfermeria	¿Hay enfermería de guardia los fines de semana?
+neu	enfermeria	Me dijeron que pase por enfermería para la vacuna
+neu	enfermeria	La enfermera anotó los datos en la planilla
+neu	enfermeria	¿Dónde queda el sector de enfermería?

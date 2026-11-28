@@ -1,0 +1,46 @@
+Topic,Words,Frequency,Class
+-1,"sabanas, cobertura, personal limpieza, puede pedir, puede",22,NEU
+0,"guardia, atendieron, esperando, horas, atendieran",33,NEU
+1,"medico, medicos, indicaciones, alta, clinica",20,NEU
+2,"turno, saque, saque turno, web, turno web",16,NEU
+3,"internacion, comida, comer, llevar, tramite internacion",11,NEU
+4,"enfermeria, enfermera, enfermeras, enfermeros, vacuna enfermera",8,NEU
+5,"estacionamiento, entrada, cerca, auto, colectivo",11,NEU
+6,"resultados, resultados laboratorio, analisis, diagnostico, laboratorio",10,NEU
+7,"farmacia, medicacion, receta, abre, farmacia hospital",10,NEU
+8,"nadie explico, casi esperar, casi, nadie, esperar",2,NEU
+9,"remodelando ala, sola piso, remodelando, individuales compartidas, norte",3,NEU
+10,"hospital, terapia intensiva, bar hospital, hospital excelente, intensiva",8,NEU
+11,"papa, mama, abuela, sigue, sentados silla",7,NEU
+12,"banos, habitacion, limpiar, usadas, gasas usadas",3,NEU
+13,"social, obra social, obra, obras, sociales",7,NEU
+-1,"admision, veinte, mil, espera, comprar",28,NEG
+0,"guardia, horas, espera, esperando, dos",45,NEG
+1,"medico, medico guardia, medicos, doctor, alta",23,NEG
+2,"turno, sacar turno, sacar, turnos, telefono",11,NEG
+3,"comida, fria, internacion, llegaba, gusto",15,NEG
+4,"enfermeria, enfermera, enfermeras, enfermeros, personal enfermeria",13,NEG
+5,"estacionamiento, lugar, llegar, entrada, siempre",6,NEG
+6,"resultados, sangre, sacarme sangre, sacarme, veces",9,NEG
+7,"farmacia, farmacia hospital, medicacion, hospital, medicacion farmacia",8,NEG
+8,"nadie, vuelvo, vuelvo nadie, supo, sabe burocracia",17,NEG
+9,"aire, aire acondicionado, acondicionado, edificio, calefaccion",10,NEG
+10,"hospital, bar hospital, mucha suciedad, mucha, odisea",5,NEG
+11,"nadie, papa, mama, abuela, sabanas abuela",6,NEG
+12,"banos, habitacion, habitacion sucia, sucia, bano",8,NEG
+13,"social, obra social, obra, cubria, social cubria",4,NEG
+-1,"sala espera, siempre, sala, espera, espera television",11,POS
+0,"guardia, atendieron, espera, bien, rapido",20,POS
+1,"medico, doctor, amable, medicos, excelente",20,POS
+2,"turno, turnos, turno celular, celular, turno web",11,POS
+3,"comida, internacion, rica, comida rica, comida internacion",9,POS
+4,"enfermeras, enfermeria, enfermera, enfermeros, equipo enfermeria",12,POS
+5,"estacionamiento, facil llegar, buen, llegar, facil",7,POS
+6,"resultados, laboratorio, rapido, resultados laboratorio, analisis",5,POS
+7,"farmacia, farmacia hospital, agil entrega, amable gente, medicamentos gratis",4,POS
+8,"limpito, limpito impecable, perdi, perdi manana, limpio",3,POS
+9,"comodas, habitaciones, amplias, edificio, aire",7,POS
+10,"ordenado, ordenado sector, administrativo, sector, limpio",6,POS
+11,"vida papa, vida, salvarle, salvarle vida, medico salvarle",1,POS
+12,"habitaciones, banos, impecable limpieza, limpias, habitaciones banos",3,POS
+13,"social, obra social, obra, tramite obra, tramites obra",3,POS

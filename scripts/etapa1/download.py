@@ -1,7 +1,7 @@
 """Descarga RoBERTuito (base, uncased) y el dataset de sentimiento de Cardiff NLP (solo español).
 
 Uso:
-    uv run python scripts/download.py
+    uv run python scripts/etapa1/download.py
 """
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 from huggingface_hub import snapshot_download
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 MODEL_REPO = "pysentimiento/robertuito-base-uncased"
 DATASET_REPO = "cardiffnlp/tweet_sentiment_multilingual"
 # La rama main usa un script de carga (obsoleto en `datasets` >= 4); los Parquet

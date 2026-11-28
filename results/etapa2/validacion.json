@@ -1,0 +1,97 @@
+{
+ "convergencia_ig": {
+  "n": 171,
+  "pct_convergio": 1.0,
+  "pasos": {
+   "50": 105,
+   "150": 66
+  },
+  "ratio_delta_mediana": 0.010077704476256513,
+  "ratio_delta_max": 0.04965557492108907
+ },
+ "deletion": {
+  "NEG-POS": {
+   "n": 83,
+   "k": 3,
+   "caida_media_top": 2.8348450660705566,
+   "caida_media_azar": 1.5362125635147095,
+   "pct_top_mayor_que_azar": 0.7228915662650602,
+   "f_media_original": 4.355530738830566
+  },
+  "POS-NEG": {
+   "n": 81,
+   "k": 3,
+   "caida_media_top": 3.6857106685638428,
+   "caida_media_azar": 1.7285776138305664,
+   "pct_top_mayor_que_azar": 0.8641975308641975,
+   "f_media_original": 4.68596887588501
+  }
+ },
+ "shap": {
+  "NEG-POS": {
+   "n": 86,
+   "top": 3,
+   "coincidencia_media_topk": 0.5310077519379844,
+   "pct_top1_igual": 0.4883720930232558
+  },
+  "POS-NEG": {
+   "n": 85,
+   "top": 3,
+   "coincidencia_media_topk": 0.6666666666666667,
+   "pct_top1_igual": 0.6235294117647059
+  }
+ },
+ "temas": {
+  "pureza": 0.649746192893401,
+  "nmi": 0.6034626033527155,
+  "pct_comentarios_con_algun_tema_correcto": 0.6821345707656613,
+  "pct_muestra_correcta_auto": 0.7,
+  "mapeo_tema_a_referencia": {
+   "Administración y espacios comunes": "limpieza",
+   "Atención médica": "trato_medico",
+   "Comentario genérico": "generico",
+   "Cuidado de familiares": "informacion",
+   "Elogio genérico": "generico",
+   "Enfermería": "enfermeria",
+   "Estacionamiento y accesos": "estacionamiento",
+   "Estudios y resultados": "estudios",
+   "Farmacia y medicación": "farmacia",
+   "Fragmentos sin tema claro": "espera",
+   "Instalaciones y comodidad": "infraestructura",
+   "Internación y comida": "comida",
+   "Limpieza": "limpieza",
+   "Obras sociales y cobertura": "cobertura",
+   "Queja genérica": "generico",
+   "Tiempos de espera": "espera",
+   "Turnos": "turnos"
+  }
+ },
+ "sentimiento_vs_referencia": {
+  "n": 421,
+  "accuracy": 0.8574821852731591,
+  "f1_macro": 0.8522784116494951,
+  "recall_neg": 0.864406779661017,
+  "matriz_confusion": [
+   [
+    153,
+    22,
+    2
+   ],
+   [
+    3,
+    103,
+    0
+   ],
+   [
+    2,
+    31,
+    105
+   ]
+  ],
+  "etiquetas": [
+   "NEG",
+   "NEU",
+   "POS"
+  ]
+ }
+}

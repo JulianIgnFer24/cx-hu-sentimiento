@@ -19,7 +19,7 @@ Se calculan en `src/cxhu/metrics.py`.
 1. **Búsqueda:** el algoritmo genético solo ve *train* y *validation* (ver [Algoritmo genético](05_algoritmo_genetico.md)).
 2. **Re-selección:** los 3 mejores genomas se evalúan con 3 semillas nuevas en *validation*, y se elige el de mejor media.
 3. **Entrenamiento final:** la configuración elegida se entrena con **5 semillas** (1 a 5). En cada corrida se elige la mejor época por *validation*.
-4. **Evaluación en *test*:** se hace **una sola vez** y se reporta **media ± desvío** de las 5 semillas. `scripts/train_final.py` se niega a volver a evaluar en *test* si el resultado ya existe, salvo con `--force`, y eso queda registrado en el JSON.
+4. **Evaluación en *test*:** se hace **una sola vez** y se reporta **media ± desvío** de las 5 semillas. `scripts/etapa1/train_final.py` se niega a volver a evaluar en *test* si el resultado ya existe, salvo con `--force`, y eso queda registrado en el JSON.
 5. **Modelo publicado:** se guarda el de la semilla con mejor F1 en *validation*, no en *test*, para no usar el *test* al elegir.
 6. **Referencia sin búsqueda:** la misma evaluación con `reference_hparams`, para medir cuánto aporta el algoritmo genético.
 
@@ -27,7 +27,7 @@ Se calculan en `src/cxhu/metrics.py`.
 Con 1.839 ejemplos de entrenamiento, el resultado del ajuste depende de la inicialización de la cabeza, del orden de los lotes y del *dropout*. Una sola corrida puede variar varios puntos de F1. Reportar media ± desvío de 5 semillas muestra el rendimiento esperado y no un resultado afortunado.
 
 ## Resultados (2026-11-28)
-Fuentes: `results/final/referencia.json` y `results/final/robertuito_ga.json`. Son 5 semillas por configuración, con media ± desvío. Cada configuración se evaluó **una sola vez** en *test*.
+Fuentes: `results/etapa1/final/referencia.json` y `results/etapa1/final/robertuito_ga.json`. Son 5 semillas por configuración, con media ± desvío. Cada configuración se evaluó **una sola vez** en *test*.
 
 | Configuración | F1 macro (*validation*) | F1 macro (*test*) | *Accuracy* (*test*) | *Recall* negativo (*test*) |
 |---|---|---|---|---|

@@ -1,5 +1,5 @@
 # Configuración del fine-tuning de RoBERTuito y de la búsqueda genética de hiperparámetros.
-# Justificación de cada valor: documents/04_entrenamiento.md y documents/05_algoritmo_genetico.md
+# Justificación de cada valor: documents/etapa1_sentimiento/04_entrenamiento.md y documents/etapa1_sentimiento/05_algoritmo_genetico.md
 
 # Espacio de búsqueda (genoma). kind: float | int | cat
 # log: true -> se muestrea, cruza y muta en escala logarítmica (base 10)

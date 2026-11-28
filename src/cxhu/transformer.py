@@ -29,7 +29,7 @@ from .utils import free_gpu, set_seed
 
 hf_logging.set_verbosity_error()
 
-# Parámetros fijos (no los busca el algoritmo genético). Ver documents/04_entrenamiento.md
+# Parámetros fijos (no los busca el algoritmo genético). Ver documents/etapa1_sentimiento/04_entrenamiento.md
 FIXED = {
     "max_length": 128,          # límite del modelo: max_position_embeddings = 130
     "eval_batch_size": 64,
