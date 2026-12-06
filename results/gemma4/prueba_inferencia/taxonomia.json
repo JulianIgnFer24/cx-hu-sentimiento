@@ -1,0 +1,44 @@
+[
+ {
+  "id": "atencion_personal",
+  "nombre": "Atencion personal",
+  "definicion": "Aspecto relacionado con la calidad y el trato recibido por parte del personal de atención.",
+  "ejemplos": [
+   "La enfermera de la noche es un amor",
+   "Me atendieron rapidísimo en la guardia, excelente el trato del médico",
+   "nadie me explicaba nada"
+  ],
+  "frecuencia": 3,
+  "alias": []
+ },
+ {
+  "id": "limpieza_instalaciones",
+  "nombre": "Limpieza instalaciones",
+  "definicion": "Aspecto relacionado con el estado de limpieza de las instalaciones proporcionadas al cliente.",
+  "ejemplos": [
+   "el baño de la habitación estaba sucio"
+  ],
+  "frecuencia": 1,
+  "alias": []
+ },
+ {
+  "id": "gestion_cita",
+  "nombre": "Gestion cita",
+  "definicion": "Aspecto relacionado con la facilidad o el proceso de obtener o gestionar una cita.",
+  "ejemplos": [
+   "Turno para el martes a las 10 en traumatología"
+  ],
+  "frecuencia": 1,
+  "alias": []
+ },
+ {
+  "id": "tiempo_espera",
+  "nombre": "Tiempo espera",
+  "definicion": "Aspecto relacionado con la duración que el cliente tuvo que aguardar por el servicio o atención.",
+  "ejemplos": [
+   "Esperé cuatro horas para que me atiendan"
+  ],
+  "frecuencia": 1,
+  "alias": []
+ }
+]

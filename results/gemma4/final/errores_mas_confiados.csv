@@ -1,0 +1,51 @@
+texto,real,prediccion,confianza,p_NEG,p_NEU,p_POS
+He confundido 'concreto' por 'contrato' y 'espacial' por 'especial' en menos de una semana. ¿Qué mierda me pasa?,NEU,NEG,0.99907434,0.99907434,0.00092310354,2.5501065e-06
+cada vez que cito un tweet se va la ubicación sin tampoco poder ponerla en el momento a uds les pasa? TE VEO Y ME PICA VICICONTE,NEU,NEG,0.99716216,0.99716216,0.00281471,2.3024159e-05
+Voy a echarme una siesta que me duele la cabeza que está que me explota😞. Pasad una buena tarde,NEU,NEG,0.99652916,0.99652916,0.0034313726,3.9423394e-05
+"Por cierto, @user, este año estoy en el grupo 2 de Interpretación, así que no te veo tampoco en las dos horas esas",NEG,NEU,0.99640214,0.0009237496,0.99640214,0.0026740544
+"[INFO] IGOT7, no hemos comprartido nada sobre los ISAC porque no esta permitido hacerlo hasta la emisión, haced lo mismo hasta entonces",NEG,NEU,0.9962746,0.0015321452,0.9962746,0.0021931985
+"Todo estaba bien con esta idea de salir a correr, hasta que me puse el polo que usaba hace 5 meses, la última vez que entrené y adiós",NEU,NEG,0.98888713,0.98888713,0.011072697,4.021429e-05
+@user @user si para ti que le vaticina al club 2 o 3 años no son malas palabras vale,POS,NEU,0.9883034,0.0019705857,0.9883034,0.009726035
+@user ke paso????? Xq yano saldran dspues del noticiero 24 horas xqqqqqqqq!!!!!!!!!! Nadie nos da una elicacion,NEU,NEG,0.98814744,0.98814744,0.011846409,6.1435762e-06
+"@user @user Boateng el único jugador que ha recibido tarjetas en liga, premier, bundesliga y calcio",NEG,NEU,0.9877456,0.00066789635,0.9877456,0.0115865795
+Todo fue una noche fugaz,NEG,NEU,0.98769206,0.0037619101,0.98769206,0.008546058
+@user Tanto como nosotros de que la impartas,POS,NEU,0.9874484,0.0017139082,0.9874484,0.010837668
+Cuando llevas todo el día solo,NEG,NEU,0.98739314,0.009424152,0.98739314,0.0031827162
+Por que soy tan romántico es lo que más quiero cambiar de mi,NEU,NEG,0.9871569,0.9871569,0.012815283,2.7797021e-05
+@user @user más bien parece que le han puesto la batseñal justo en la nariz,NEU,NEG,0.98699796,0.98699796,0.012883724,0.00011836544
+"@user @user Metáfora=Comparación, que es lo que dije. Un poquito de teoría literaria",NEG,NEU,0.98570514,0.00035900983,0.98570514,0.013935884
+@user Por lo visto se ha quedado solo en tormentas aisladas,NEG,NEU,0.9824979,0.004855657,0.9824979,0.012646467
+@user hey sii sí queres me pasas tus datos por DM,POS,NEU,0.98223406,0.00034032634,0.98223406,0.017425505
+"@user @user yo también tuve los libros de AMP y no me convecieron :/, yo pasé los exámenes pero gracias a los exámenes viejos",NEU,NEG,0.9805126,0.9805126,0.01940382,8.360846e-05
+"Pues mi cuerpo por dinero no he ofrecido, pero mi tiempo sí. En plan, si tienes la absurda idea de quedar conmigo, pagas tú TODO.",NEG,NEU,0.98001134,0.007327363,0.98001134,0.012661273
+"recuerdo que hace 20 kilos decía ""csm, quiero engordar"" 20 kilos después me quedé sin shorts + pantalones quiero ser flaco otra vez",NEU,NEG,0.97941965,0.97941965,0.020491207,8.9100315e-05
+"@user definitivamente haberla fastidiado, es un tio super agradable y que transmite un buen rollo increible",NEU,POS,0.9791564,0.008129646,0.012713989,0.9791564
+@user que tiene de gracioso,NEG,NEU,0.97912973,0.010975556,0.97912973,0.00989475
+@user @user Ah. mucho más por supuesto! solo que lo incluyo. Me habías entendido mal,POS,NEU,0.9773965,0.008724629,0.9773965,0.013878878
+Mi mejor amigo me llamo que ya venía llegando a mi casa Tengo 25 minutos esperándolo,NEG,NEU,0.975781,0.015105309,0.975781,0.00911359
+"Hoy le dije a mi mamá: ""Para cerrar Noviembre solo falta un temblor"". Listo! Ahora digo q pa cerrar el 2016 solo falta pegarme el Gordo",POS,NEG,0.97566664,0.97566664,0.023785733,0.00054759195
+"Es asesinado el embajador ruso en Turquía y ahora en Berlín un camión arrolla una multitud en un mercado navideño. 9 muertos, 50 heridos",NEU,NEG,0.97561944,0.97561944,0.02436195,1.8607541e-05
+"Salsa de #TomateFeo de #Tudela. Simple, pero a otro nivel...  @ RuralSuite http",NEU,POS,0.9749221,0.0006727956,0.024405116,0.9749221
+@user @user no me he enfadado  solo he puesto voz de abuelo cebolleta,POS,NEU,0.97315526,0.005478908,0.97315526,0.021365877
+Para navidad voy a pedir que me suba el ponderado.,POS,NEU,0.97254986,0.0055974727,0.97254986,0.021852696
+"@user ahora si quiero llorar ya se terminó ahora sí la u, ya no hay tercera carrera",POS,NEG,0.9723219,0.9723219,0.027575653,0.000102485144
+@user @user gracias por apoyar al cine hecho en las regiones,NEU,POS,0.97176707,0.00070243876,0.02753055,0.97176707
+aunque sea una putaaa ajajajaja re desesperado,NEU,NEG,0.9706207,0.9706207,0.028902227,0.0004770086
+tercer día y ya voy en chándal,POS,NEU,0.9687863,0.025927523,0.9687863,0.0052862163
+@user @user pobre @user ...le habrá dejado la mano roja de agarrarle tan fuerte,NEU,NEG,0.96483207,0.96483207,0.03488029,0.00028770516
+Y si estoy loco vas a vivir en un manicomio conmigo,NEU,NEG,0.9647939,0.9647939,0.03507826,0.00012793954
+@user @user pero que mejor se dedique a salud pública ella es mi esperanza,NEU,POS,0.9621976,0.0009504658,0.036851995,0.9621976
+"#2añosdelegiónholk Un año antes no me imagine , que un grupo(El mejor) sea mas importante que muchas cosas en mi vida",NEU,POS,0.9612137,0.00043359125,0.038352672,0.9612137
+Tengo claro que nadie es para tanto,NEG,NEU,0.96090674,0.0155293,0.96090674,0.02356397
+"Entran a la oficina y dicen ""Sólo les voy a pagar a las que no vienen con escotes pronunciados"".",NEU,NEG,0.9594763,0.9594763,0.0404453,7.8479876e-05
+@user Ojalá personaje! Pero tengo examen el 12  De todas formas hablamos para la semana siguiente que ya se lo he dicho a Fernando!,NEG,NEU,0.9578671,0.029895162,0.9578671,0.012237702
+Empezamos con los 3 dias de festejos x mi cumple la noche promete..es q cumplir estos años bien vividos hay q celebrarlos como se debe,NEU,POS,0.9578513,0.00027789446,0.04187079,0.9578513
+@user me ofrecería pero gerald es demasiado lindo,NEU,POS,0.9571913,0.009639601,0.033169154,0.9571913
+Como apruebe (o si suspendo pero paso) voy a montar una fiesta y no pararé de beber hasta k mi hígado reviente,POS,NEG,0.9554603,0.9554603,0.04388353,0.0006562284
+Toda mi familia va a estar dormida en mi graduación,NEG,NEU,0.9549963,0.032045815,0.9549963,0.012957835
+Y si comemos crepas con una bebida de café O un smoothie Hoy habrá feria navideña y nuestra Esparza se pone d…,POS,NEU,0.95398134,0.000953858,0.95398134,0.04506476
+"Unos sufren por amor, otro por idiotas, otros(me incluyo) sufren porque se acerca fin de año y no hay dinero para viajar",NEU,NEG,0.95354486,0.95354486,0.046398353,5.67697e-05
+@user eres muy peque para eso,NEU,NEG,0.9533936,0.9533936,0.046481155,0.00012521846
+".@user dice que ""Llorar es una locura"" ¿Que opinás? Si decís ¡Sí! entonces a cantar",POS,NEU,0.95275503,0.040404,0.95275503,0.0068409974
+"@user tia, no estabas conectada",NEG,NEU,0.9508027,0.046993934,0.9508027,0.0022034217
+"@user que no es, la roja¡¡¡¡ la roja, es CHILE¡¡¡  Es la @user ...",NEG,NEU,0.9503221,0.0070320917,0.9503221,0.042645875

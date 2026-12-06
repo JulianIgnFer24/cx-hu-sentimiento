@@ -1,0 +1,17 @@
+{
+ "version": "0.0.1",
+ "configurations": [
+  {
+   "name": "cxhu-app",
+   "runtimeExecutable": "uv",
+   "runtimeArgs": [
+    "run",
+    "--directory",
+    "/home/julian/Documentos/juli/chamba/hu/CX-HU",
+    "python",
+    "app/servidor.py"
+   ],
+   "port": 8765
+  }
+ ]
+}

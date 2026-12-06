@@ -1,5 +1,45 @@
 # Etapa 2 · 5. Resultados y validación (Pasos 7 a 9)
 
+> **Corrección del 2026-12-01.** El Hospital es **ambulatorio**: no tiene internación con pernocte, sino sala de día para cirugías ambulatorias. Se reescribieron 123 de los 431 comentarios (fuentes: [área quirúrgica](https://hospital.uncuyo.edu.ar/area-quirurgica-e-internacion), [demanda espontánea](https://hospital.uncuyo.edu.ar/demanda-espontanea7481), [servicios](https://hospital.uncuyo.edu.ar/nuestros-servicios)). Se volvió a correr todo con los mismos hiperparámetros y nuevas fusiones y nombres.
+
+## Resultados vigentes (2026-12-01)
+| Tema | Comentarios | % NEG | % POS | % NEU | Balance | Lectura |
+|---|---|---|---|---|---|---|
+| Sin tema | 77 | 21 % | 12 % | 19 % | 0,72 | problema |
+| Fragmentos sin tema claro | 49 | 19 % | 5 % | 8 % | 0,83 | problema |
+| Demanda espontánea y espera | 45 | 9 % | 11 % | 11 % | 0,56 | opinión dividida |
+| Cirugía ambulatoria e información | 41 | 10 % | 11 % | 8 % | 0,57 | opinión dividida |
+| Atención profesional | 40 | 10 % | 15 % | 4 % | 0,48 | opinión dividida |
+| Turnos | 36 | 7 % | 10 % | 9 % | 0,50 | opinión dividida |
+| Estacionamiento y accesos | 27 | 6 % | 5 % | 7 % | 0,62 | opinión dividida |
+| Enfermería | 27 | 7 % | 10 % | 3 % | 0,50 | opinión dividida |
+| Estudios y resultados | 27 | 4 % | 5 % | 9 % | 0,54 | opinión dividida |
+| Farmacia y medicación | 23 | 4 % | 4 % | 8 % | 0,64 | opinión dividida |
+| Instalaciones y comodidad | 21 | 8 % | 4 % | 2 % | 0,72 | problema |
+| Consultorios y administración | 20 | 4 % | 6 % | 4 % | 0,46 | opinión dividida |
+| Acceso a especialistas | 16 | 6 % | 1 % | 4 % | 0,90 | problema |
+| Obras sociales y cobertura | 14 | 2 % | 3 % | 4 % | 0,57 | opinión dividida |
+| Vacunatorio y prácticas de enfermería | 13 | 3 % | 2 % | 4 % | 0,71 | problema |
+| Limpieza | 13 | 4 % | 4 % | 1 % | 0,58 | opinión dividida |
+| Queja genérica | 11 | 7 % | 0 % | 0 % | 1,00 | problema |
+| Elogio genérico | 11 | 0 % | 10 % | 0 % | 0,00 | fortaleza |
+| Comentario genérico | 6 | 0 % | 0 % | 4 % | — | sin opiniones |
+
+| Prueba | Antes | Ahora |
+|---|---|---|
+| Convergencia de IG | 100 % de 171 | 100 % de 175 |
+| *Deletion test* NEG: top-3 / azar | 2,83 / 1,54 | 2,75 / 1,43 |
+| *Deletion test* POS: top-3 / azar | 3,69 / 1,73 | 3,77 / 1,78 |
+| SHAP vs IG, top-3 (NEG / POS) | 53 % / 67 % | 54 % / 64 % |
+| Pureza / NMI | 0,65 / 0,60 | 0,60 / 0,55 |
+| Comentarios con algún tema correcto | 68 % | 60 % |
+| Muestra de 20 (acierto automático) | 70 % | 70 % |
+| *Accuracy* de sentimiento | 0,857 | 0,862 |
+
+La asignación de temas **bajó de 68 % a 60 %**. Los hiperparámetros se habían elegido mirando los datos anteriores y acá no se reajustaron: es una señal compatible con la circularidad advertida en [04](04_modelo_de_temas.md), aunque también cambió el conjunto de temas de referencia.
+
+# Historial: corrida del 2026-11-28 (reemplazada)
+
 > Datos **sintéticos**: los porcentajes muestran cómo funciona el pipeline, no la opinión real de los pacientes.
 
 ## Métricas por tema (Paso 7)

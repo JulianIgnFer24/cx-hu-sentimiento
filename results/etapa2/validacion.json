@@ -1,91 +1,92 @@
 {
  "convergencia_ig": {
-  "n": 171,
+  "n": 175,
   "pct_convergio": 1.0,
   "pasos": {
-   "50": 105,
-   "150": 66
+   "50": 106,
+   "150": 69
   },
-  "ratio_delta_mediana": 0.010077704476256513,
+  "ratio_delta_mediana": 0.008387656280183658,
   "ratio_delta_max": 0.04965557492108907
  },
  "deletion": {
   "NEG-POS": {
-   "n": 83,
+   "n": 86,
    "k": 3,
-   "caida_media_top": 2.8348450660705566,
-   "caida_media_azar": 1.5362125635147095,
-   "pct_top_mayor_que_azar": 0.7228915662650602,
-   "f_media_original": 4.355530738830566
+   "caida_media_top": 2.7468438148498535,
+   "caida_media_azar": 1.4252800941467285,
+   "pct_top_mayor_que_azar": 0.7558139534883721,
+   "f_media_original": 4.27946138381958
   },
   "POS-NEG": {
-   "n": 81,
+   "n": 82,
    "k": 3,
-   "caida_media_top": 3.6857106685638428,
-   "caida_media_azar": 1.7285776138305664,
-   "pct_top_mayor_que_azar": 0.8641975308641975,
-   "f_media_original": 4.68596887588501
+   "caida_media_top": 3.766040802001953,
+   "caida_media_azar": 1.7827519178390503,
+   "pct_top_mayor_que_azar": 0.9146341463414634,
+   "f_media_original": 4.6642231941223145
   }
  },
  "shap": {
   "NEG-POS": {
-   "n": 86,
+   "n": 89,
    "top": 3,
-   "coincidencia_media_topk": 0.5310077519379844,
-   "pct_top1_igual": 0.4883720930232558
+   "coincidencia_media_topk": 0.5393258426966292,
+   "pct_top1_igual": 0.5168539325842697
   },
   "POS-NEG": {
-   "n": 85,
+   "n": 86,
    "top": 3,
-   "coincidencia_media_topk": 0.6666666666666667,
-   "pct_top1_igual": 0.6235294117647059
+   "coincidencia_media_topk": 0.6434108527131782,
+   "pct_top1_igual": 0.5697674418604651
   }
  },
  "temas": {
-  "pureza": 0.649746192893401,
-  "nmi": 0.6034626033527155,
-  "pct_comentarios_con_algun_tema_correcto": 0.6821345707656613,
+  "pureza": 0.6,
+  "nmi": 0.545892710217541,
+  "pct_comentarios_con_algun_tema_correcto": 0.5986078886310905,
   "pct_muestra_correcta_auto": 0.7,
   "mapeo_tema_a_referencia": {
-   "Administración y espacios comunes": "limpieza",
-   "Atención médica": "trato_medico",
+   "Acceso a especialistas": "turnos",
+   "Atención profesional": "trato_medico",
+   "Cirugía ambulatoria e información": "informacion",
    "Comentario genérico": "generico",
-   "Cuidado de familiares": "informacion",
+   "Consultorios y administración": "limpieza",
+   "Demanda espontánea y espera": "espera",
    "Elogio genérico": "generico",
    "Enfermería": "enfermeria",
    "Estacionamiento y accesos": "estacionamiento",
    "Estudios y resultados": "estudios",
    "Farmacia y medicación": "farmacia",
-   "Fragmentos sin tema claro": "espera",
+   "Fragmentos sin tema claro": "trato_medico",
    "Instalaciones y comodidad": "infraestructura",
-   "Internación y comida": "comida",
    "Limpieza": "limpieza",
    "Obras sociales y cobertura": "cobertura",
    "Queja genérica": "generico",
-   "Tiempos de espera": "espera",
-   "Turnos": "turnos"
+   "Turnos": "turnos",
+   "Vacunatorio y prácticas de enfermería": "enfermeria"
   }
  },
  "sentimiento_vs_referencia": {
   "n": 421,
-  "accuracy": 0.8574821852731591,
-  "f1_macro": 0.8522784116494951,
-  "recall_neg": 0.864406779661017,
+  "accuracy": 0.8622327790973872,
+  "f1_macro": 0.8579020456049111,
+  "recall_neg": 0.8587570621468926,
   "matriz_confusion": [
    [
-    153,
-    22,
-    2
+    152,
+    24,
+    1
    ],
    [
-    3,
-    103,
+    2,
+    104,
     0
    ],
    [
     2,
-    31,
-    105
+    29,
+    107
    ]
   ],
   "etiquetas": [

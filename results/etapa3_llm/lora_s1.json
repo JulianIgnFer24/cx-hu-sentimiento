@@ -1,0 +1,443 @@
+{
+ "modelo": "lora_s1",
+ "hp": {
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "lr": 0.0002,
+  "epochs": 3,
+  "batch": 8,
+  "warmup": 0.1,
+  "weight_decay": 0.01
+ },
+ "epocas": [
+  {
+   "epoca": 1,
+   "loss": 0.11690952228943441,
+   "sel": 0.7528560171161969,
+   "val": {
+    "tipo_cardiff": {
+     "n": 324,
+     "f1_macro": 0.7115943871735704,
+     "accuracy": 0.7098765432098766,
+     "f1": {
+      "negativo": 0.777292576419214,
+      "neutro": 0.6140350877192983,
+      "positivo": 0.743455497382199
+     },
+     "recall": {
+      "negativo": 0.8240740740740741,
+      "neutro": 0.6481481481481481,
+      "positivo": 0.6574074074074074
+     },
+     "invalidos": 0
+    },
+    "tipo_sinteticos": {
+     "n": 62,
+     "f1_macro": 0.9652777777777778,
+     "accuracy": 0.967741935483871,
+     "f1": {
+      "negativo": 0.9583333333333334,
+      "neutro": 0.9375,
+      "positivo": 1.0
+     },
+     "recall": {
+      "negativo": 0.92,
+      "neutro": 1.0,
+      "positivo": 1.0
+     },
+     "invalidos": 0
+    },
+    "temas": {
+     "n": 64,
+     "f1_micro": 0.7941176470588235,
+     "f1_macro": 0.8270731837392054,
+     "exacto": 0.734375,
+     "al_menos_uno": 0.828125,
+     "por_comentario": 1.015625,
+     "por_comentario_ref": 1.109375,
+     "f1": {
+      "espera": 0.6666666666666666,
+      "trato_medico": 0.7368421052631579,
+      "turnos": 0.8235294117647058,
+      "enfermeria": 1.0,
+      "admision": 0.6666666666666666,
+      "limpieza": 0.8888888888888888,
+      "informacion": 0.5454545454545454,
+      "infraestructura": 1.0,
+      "cobertura": 0.75,
+      "estacionamiento": 0.8888888888888888,
+      "estudios": 0.5,
+      "farmacia": 0.9090909090909091,
+      "rehabilitacion": 1.0,
+      "vacunacion": 1.0,
+      "odontologia": 1.0,
+      "cirugia": 0.0,
+      "generico": 0.8571428571428571
+     },
+     "soporte": {
+      "espera": 7,
+      "trato_medico": 8,
+      "turnos": 8,
+      "enfermeria": 4,
+      "admision": 4,
+      "limpieza": 4,
+      "informacion": 7,
+      "infraestructura": 3,
+      "cobertura": 5,
+      "estacionamiento": 5,
+      "estudios": 3,
+      "farmacia": 6,
+      "rehabilitacion": 1,
+      "vacunacion": 1,
+      "odontologia": 1,
+      "cirugia": 0,
+      "generico": 4
+     },
+     "invalidos": 0
+    }
+   }
+  },
+  {
+   "epoca": 2,
+   "loss": 0.0500223867842528,
+   "sel": 0.8058159581382945,
+   "val": {
+    "tipo_cardiff": {
+     "n": 324,
+     "f1_macro": 0.7275739452620963,
+     "accuracy": 0.7253086419753086,
+     "f1": {
+      "negativo": 0.7813953488372093,
+      "neutro": 0.6403508771929824,
+      "positivo": 0.7609756097560976
+     },
+     "recall": {
+      "negativo": 0.7777777777777778,
+      "neutro": 0.6759259259259259,
+      "positivo": 0.7222222222222222
+     },
+     "invalidos": 0
+    },
+    "tipo_sinteticos": {
+     "n": 62,
+     "f1_macro": 0.9652777777777778,
+     "accuracy": 0.967741935483871,
+     "f1": {
+      "negativo": 0.9583333333333334,
+      "neutro": 0.9375,
+      "positivo": 1.0
+     },
+     "recall": {
+      "negativo": 0.92,
+      "neutro": 1.0,
+      "positivo": 1.0
+     },
+     "invalidos": 0
+    },
+    "temas": {
+     "n": 64,
+     "f1_micro": 0.8840579710144928,
+     "f1_macro": 0.9011709491488903,
+     "exacto": 0.84375,
+     "al_menos_uno": 0.90625,
+     "por_comentario": 1.046875,
+     "por_comentario_ref": 1.109375,
+     "f1": {
+      "espera": 0.9230769230769231,
+      "trato_medico": 0.9411764705882353,
+      "turnos": 0.8235294117647058,
+      "enfermeria": 1.0,
+      "admision": 0.75,
+      "limpieza": 0.8888888888888888,
+      "informacion": 0.8571428571428571,
+      "infraestructura": 1.0,
+      "cobertura": 0.8888888888888888,
+      "estacionamiento": 0.8888888888888888,
+      "estudios": 0.8,
+      "farmacia": 0.8,
+      "rehabilitacion": 1.0,
+      "vacunacion": 1.0,
+      "odontologia": 1.0,
+      "cirugia": 0.0,
+      "generico": 0.8571428571428571
+     },
+     "soporte": {
+      "espera": 7,
+      "trato_medico": 8,
+      "turnos": 8,
+      "enfermeria": 4,
+      "admision": 4,
+      "limpieza": 4,
+      "informacion": 7,
+      "infraestructura": 3,
+      "cobertura": 5,
+      "estacionamiento": 5,
+      "estudios": 3,
+      "farmacia": 6,
+      "rehabilitacion": 1,
+      "vacunacion": 1,
+      "odontologia": 1,
+      "cirugia": 0,
+      "generico": 4
+     },
+     "invalidos": 0
+    }
+   }
+  },
+  {
+   "epoca": 3,
+   "loss": 0.0169889175449498,
+   "sel": 0.8094207123858379,
+   "val": {
+    "tipo_cardiff": {
+     "n": 324,
+     "f1_macro": 0.7411435830450572,
+     "accuracy": 0.7376543209876543,
+     "f1": {
+      "negativo": 0.7884615384615384,
+      "neutro": 0.6523605150214592,
+      "positivo": 0.782608695652174
+     },
+     "recall": {
+      "negativo": 0.7592592592592593,
+      "neutro": 0.7037037037037037,
+      "positivo": 0.75
+     },
+     "invalidos": 0
+    },
+    "tipo_sinteticos": {
+     "n": 62,
+     "f1_macro": 0.9296493301812451,
+     "accuracy": 0.9354838709677419,
+     "f1": {
+      "negativo": 0.9361702127659575,
+      "neutro": 0.875,
+      "positivo": 0.9777777777777777
+     },
+     "recall": {
+      "negativo": 0.88,
+      "neutro": 0.9333333333333333,
+      "positivo": 1.0
+     },
+     "invalidos": 0
+    },
+    "temas": {
+     "n": 64,
+     "f1_micro": 0.8776978417266187,
+     "f1_macro": 0.9086309523809524,
+     "exacto": 0.828125,
+     "al_menos_uno": 0.921875,
+     "por_comentario": 1.0625,
+     "por_comentario_ref": 1.109375,
+     "f1": {
+      "espera": 0.8571428571428571,
+      "trato_medico": 0.875,
+      "turnos": 0.875,
+      "enfermeria": 1.0,
+      "admision": 0.75,
+      "limpieza": 0.8888888888888888,
+      "informacion": 0.8571428571428571,
+      "infraestructura": 1.0,
+      "cobertura": 0.8888888888888888,
+      "estacionamiento": 0.8888888888888888,
+      "estudios": 1.0,
+      "farmacia": 0.8,
+      "rehabilitacion": 1.0,
+      "vacunacion": 1.0,
+      "odontologia": 1.0,
+      "cirugia": 0.0,
+      "generico": 0.8571428571428571
+     },
+     "soporte": {
+      "espera": 7,
+      "trato_medico": 8,
+      "turnos": 8,
+      "enfermeria": 4,
+      "admision": 4,
+      "limpieza": 4,
+      "informacion": 7,
+      "infraestructura": 3,
+      "cobertura": 5,
+      "estacionamiento": 5,
+      "estudios": 3,
+      "farmacia": 6,
+      "rehabilitacion": 1,
+      "vacunacion": 1,
+      "odontologia": 1,
+      "cirugia": 0,
+      "generico": 4
+     },
+     "invalidos": 0
+    }
+   }
+  }
+ ],
+ "mejor_epoca": 3,
+ "pico_gb": 13.483101696,
+ "val": {
+  "tipo_cardiff": {
+   "n": 324,
+   "f1_macro": 0.7411435830450572,
+   "accuracy": 0.7376543209876543,
+   "f1": {
+    "negativo": 0.7884615384615384,
+    "neutro": 0.6523605150214592,
+    "positivo": 0.782608695652174
+   },
+   "recall": {
+    "negativo": 0.7592592592592593,
+    "neutro": 0.7037037037037037,
+    "positivo": 0.75
+   },
+   "invalidos": 0
+  },
+  "tipo_sinteticos": {
+   "n": 62,
+   "f1_macro": 0.9296493301812451,
+   "accuracy": 0.9354838709677419,
+   "f1": {
+    "negativo": 0.9361702127659575,
+    "neutro": 0.875,
+    "positivo": 0.9777777777777777
+   },
+   "recall": {
+    "negativo": 0.88,
+    "neutro": 0.9333333333333333,
+    "positivo": 1.0
+   },
+   "invalidos": 0
+  },
+  "temas": {
+   "n": 64,
+   "f1_micro": 0.8776978417266187,
+   "f1_macro": 0.9086309523809524,
+   "exacto": 0.828125,
+   "al_menos_uno": 0.921875,
+   "por_comentario": 1.0625,
+   "por_comentario_ref": 1.109375,
+   "f1": {
+    "espera": 0.8571428571428571,
+    "trato_medico": 0.875,
+    "turnos": 0.875,
+    "enfermeria": 1.0,
+    "admision": 0.75,
+    "limpieza": 0.8888888888888888,
+    "informacion": 0.8571428571428571,
+    "infraestructura": 1.0,
+    "cobertura": 0.8888888888888888,
+    "estacionamiento": 0.8888888888888888,
+    "estudios": 1.0,
+    "farmacia": 0.8,
+    "rehabilitacion": 1.0,
+    "vacunacion": 1.0,
+    "odontologia": 1.0,
+    "cirugia": 0.0,
+    "generico": 0.8571428571428571
+   },
+   "soporte": {
+    "espera": 7,
+    "trato_medico": 8,
+    "turnos": 8,
+    "enfermeria": 4,
+    "admision": 4,
+    "limpieza": 4,
+    "informacion": 7,
+    "infraestructura": 3,
+    "cobertura": 5,
+    "estacionamiento": 5,
+    "estudios": 3,
+    "farmacia": 6,
+    "rehabilitacion": 1,
+    "vacunacion": 1,
+    "odontologia": 1,
+    "cirugia": 0,
+    "generico": 4
+   },
+   "invalidos": 0
+  }
+ },
+ "test": {
+  "tipo_cardiff": {
+   "n": 870,
+   "f1_macro": 0.7188974391860117,
+   "accuracy": 0.7172413793103448,
+   "f1": {
+    "negativo": 0.7652173913043478,
+    "neutro": 0.6233333333333333,
+    "positivo": 0.768141592920354
+   },
+   "recall": {
+    "negativo": 0.7586206896551724,
+    "neutro": 0.6448275862068965,
+    "positivo": 0.7482758620689656
+   },
+   "invalidos": 0
+  },
+  "tipo_sinteticos": {
+   "n": 127,
+   "f1_macro": 0.9655203582155968,
+   "accuracy": 0.968503937007874,
+   "f1": {
+    "negativo": 0.9702970297029703,
+    "neutro": 0.9375,
+    "positivo": 0.9887640449438202
+   },
+   "recall": {
+    "negativo": 0.9423076923076923,
+    "neutro": 1.0,
+    "positivo": 0.9777777777777777
+   },
+   "invalidos": 0
+  },
+  "temas": {
+   "n": 130,
+   "f1_micro": 0.9469964664310954,
+   "f1_macro": 0.9607830191973413,
+   "exacto": 0.9307692307692308,
+   "al_menos_uno": 0.9692307692307692,
+   "por_comentario": 1.0846153846153845,
+   "por_comentario_ref": 1.0923076923076922,
+   "f1": {
+    "espera": 0.8695652173913043,
+    "trato_medico": 0.8461538461538461,
+    "turnos": 0.96,
+    "enfermeria": 0.9565217391304348,
+    "admision": 0.9523809523809523,
+    "limpieza": 0.9565217391304348,
+    "informacion": 0.9090909090909091,
+    "infraestructura": 1.0,
+    "cobertura": 1.0,
+    "estacionamiento": 0.96,
+    "estudios": 1.0,
+    "farmacia": 1.0,
+    "rehabilitacion": 1.0,
+    "vacunacion": 1.0,
+    "odontologia": 1.0,
+    "cirugia": 1.0,
+    "generico": 0.9230769230769231
+   },
+   "soporte": {
+    "espera": 11,
+    "trato_medico": 14,
+    "turnos": 12,
+    "enfermeria": 11,
+    "admision": 11,
+    "limpieza": 12,
+    "informacion": 10,
+    "infraestructura": 11,
+    "cobertura": 8,
+    "estacionamiento": 13,
+    "estudios": 9,
+    "farmacia": 4,
+    "rehabilitacion": 2,
+    "vacunacion": 2,
+    "odontologia": 3,
+    "cirugia": 2,
+    "generico": 7
+   },
+   "invalidos": 0
+  }
+ },
+ "segundos": 2000.997190952301
+}

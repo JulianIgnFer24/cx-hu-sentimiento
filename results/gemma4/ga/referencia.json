@@ -1,0 +1,25 @@
+{
+ "genome": {
+  "learning_rate": 0.0002,
+  "r": 16,
+  "alpha_ratio": 2.0,
+  "lora_dropout": 0.05,
+  "modulos": "ambos",
+  "warmup_ratio": 0.05,
+  "weight_decay": 0.0,
+  "batch_efectivo": 32
+ },
+ "fitness": 0.7150671141473104,
+ "info": {
+  "f1_por_semilla": [
+   0.721556119487154,
+   0.7085781088074666
+  ],
+  "mejor_epoca": [
+   2,
+   2
+  ],
+  "pico_vram_gb": 10.38,
+  "segundos": 700.2
+ }
+}

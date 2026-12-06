@@ -1,0 +1,134 @@
+La enfermera de la noche es un amor, pero el baño de la habitación estaba sucio → NEU {'NEG': 0.203, 'NEU': 0.793, 'POS': 0.004}
+Me atendieron rapidísimo en la guardia, excelente el trato del médico → POS {'NEG': 0.0, 'NEU': 0.001, 'POS': 0.999}
+Turno para el martes a las 10 en traumatología → NEU {'NEG': 0.0, 'NEU': 0.996, 'POS': 0.004}
+Esperé cuatro horas para que me atiendan y nadie me explicaba nada → NEG {'NEG': 0.999, 'NEU': 0.001, 'POS': 0.0}
+La comida llegó fría y tardaron mucho en traerla → NEG {'NEG': 1.0, 'NEU': 0.0, 'POS': 0.0}
+{
+ "comentario": "La enfermera de la noche es un amor, pero el baño de la habitación estaba sucio",
+ "sentimiento": {
+  "label": "NEU",
+  "probs": {
+   "NEG": 0.20018500089645386,
+   "NEU": 0.7961158156394958,
+   "POS": 0.0036991869565099478
+  }
+ },
+ "sentimiento_llm": "NEU",
+ "menciones": [
+  {
+   "causa": "atencion_personal",
+   "polaridad": "POS",
+   "evidencia": "La enfermera de la noche es un amor",
+   "origen": "nueva",
+   "similitud": 0.0,
+   "confianza": "alta"
+  },
+  {
+   "causa": "limpieza_instalaciones",
+   "polaridad": "NEG",
+   "evidencia": "el baño de la habitación estaba sucio",
+   "origen": "nueva",
+   "similitud": 0.8838595151901245,
+   "confianza": "alta"
+  }
+ ],
+ "revision": [],
+ "intentos": 1
+}
+{
+ "comentario": "Me atendieron rapidísimo en la guardia, excelente el trato del médico",
+ "sentimiento": {
+  "label": "POS",
+  "probs": {
+   "NEG": 0.0003888568317051977,
+   "NEU": 0.0009515838464722037,
+   "POS": 0.9986594915390015
+  }
+ },
+ "sentimiento_llm": "POS",
+ "menciones": [
+  {
+   "causa": "atencion_personal",
+   "polaridad": "POS",
+   "evidencia": "Me atendieron rapidísimo en la guardia, excelente el trato del médico",
+   "origen": "existente",
+   "similitud": null,
+   "confianza": "alta"
+  }
+ ],
+ "revision": [],
+ "intentos": 1
+}
+{
+ "comentario": "Turno para el martes a las 10 en traumatología",
+ "sentimiento": {
+  "label": "NEU",
+  "probs": {
+   "NEG": 6.283749098656699e-05,
+   "NEU": 0.9959327578544617,
+   "POS": 0.00400442723184824
+  }
+ },
+ "sentimiento_llm": "NEU",
+ "menciones": [
+  {
+   "causa": "gestion_cita",
+   "polaridad": "NEU",
+   "evidencia": "Turno para el martes a las 10 en traumatología",
+   "origen": "nueva",
+   "similitud": 0.874981701374054,
+   "confianza": "alta"
+  }
+ ],
+ "revision": [],
+ "intentos": 1
+}
+{
+ "comentario": "Esperé cuatro horas para que me atiendan y nadie me explicaba nada",
+ "sentimiento": {
+  "label": "NEG",
+  "probs": {
+   "NEG": 0.9991896748542786,
+   "NEU": 0.0008093786891549826,
+   "POS": 9.37150787194696e-07
+  }
+ },
+ "sentimiento_llm": "NEG",
+ "menciones": [
+  {
+   "causa": "tiempo_espera",
+   "polaridad": "NEG",
+   "evidencia": "Esperé cuatro horas para que me atiendan",
+   "origen": "nueva",
+   "similitud": 0.8934453129768372,
+   "confianza": "alta"
+  },
+  {
+   "causa": "atencion_personal",
+   "polaridad": "NEG",
+   "evidencia": "nadie me explicaba nada",
+   "origen": "existente",
+   "similitud": null,
+   "confianza": "alta"
+  }
+ ],
+ "revision": [],
+ "intentos": 1
+}
+{
+ "comentario": "La comida llegó fría y tardaron mucho en traerla",
+ "sentimiento": {
+  "label": "NEG",
+  "probs": {
+   "NEG": 0.9996232986450195,
+   "NEU": 0.00037593289744108915,
+   "POS": 7.055974720060476e-07
+  }
+ },
+ "sentimiento_llm": "NEG",
+ "menciones": [],
+ "revision": [
+  "decisión 'existente' inconsistente: None"
+ ],
+ "intentos": 2
+}

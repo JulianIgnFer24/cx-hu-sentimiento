@@ -1,0 +1,141 @@
+<doc fuente='Claude Doc 285c382e-9cf0-49b6-b7cc-65c4d3296842' rev='16'>
+<paragraph heading='2'><text>Problema y motivación</text></paragraph>
+<paragraph><text>El proyecto va a construir un único modelo de lenguaje que, ante un comentario, diga si es positivo, negativo o neutro y qué aspectos del servicio lo explican. El destino es el Hospital Universitario (UNCuyo), que necesita leer las opiniones de sus pacientes sin revisarlas una por una.</text></paragraph>
+<paragraph><text>Saber que un comentario es negativo no alcanza para actuar: hace falta saber de qué se queja (la espera, el trato, la limpieza). Además, un mismo comentario puede elogiar un aspecto y criticar otro, como “la enfermera un amor, pero el baño sucio”. Por eso cada causa va a llevar su propia polaridad.</text></paragraph>
+<paragraph><text>Las causas no van a salir de una lista cerrada. El modelo va a proponer causas nuevas cuando ninguna existente aplique, y se van a fusionar con las parecidas para que la lista crezca sin duplicarse.</text></paragraph>
+<paragraph><text>Como la herramienta va a orientar decisiones sobre un servicio de salud, cada clasificación tiene que poder justificarse. Por eso el proyecto incluye explicabilidad: mostrar qué palabras del texto pesaron en la decisión.</text></paragraph>
+<paragraph heading='2'><text>Objetivos</text></paragraph>
+<paragraph><text><bold>General.</bold></text><text> Ajustar Gemma 4 E4B para clasificar el sentimiento de comentarios en español y, con el mismo modelo, detectar sus causas raíz con polaridad propia, de forma explicable y ejecutable en una sola GPU de 16 GB.</text></paragraph>
+<paragraph><text><bold>Específicos.</bold></text></paragraph>
+<list kind='ordered'>
+<listItem><paragraph><text>Medir el desempeño de Gemma 4 E4B sin ajuste en la clasificación de sentimiento, como punto de partida.</text></paragraph></listItem>
+<listItem><paragraph><text>Ajustar el modelo con QLoRA para que responda una etiqueta de sentimiento de un solo token.</text></paragraph></listItem>
+<listItem><paragraph><text>Implementar desde cero un algoritmo genético que elija los hiperparámetros de LoRA y del entrenamiento.</text></paragraph></listItem>
+<listItem><paragraph><text>Detectar causas raíz con el mismo modelo base y fusionar las causas nuevas con las existentes por similitud semántica.</text></paragraph></listItem>
+<listItem><paragraph><text>Explicar cada clasificación con Integrated Gradients y comprobar si esas explicaciones son fieles al modelo.</text></paragraph></listItem>
+</list>
+<paragraph heading='2'><text>Datos</text></paragraph>
+<paragraph><text>Se va a usar la parte en español de </text><text><link href='https://huggingface.co/datasets/cardiffnlp/tweet_sentiment_multilingual'>tweet_sentiment_multilingual</link></text><text> (Cardiff NLP), con sus particiones oficiales y tres clases balanceadas.</text></paragraph>
+<table>
+<row><cell><paragraph><text>Partición</text></paragraph></cell><cell><paragraph><text>Tweets</text></paragraph></cell><cell><paragraph><text>Por clase (NEG / NEU / POS)</text></paragraph></cell><cell><paragraph><text>Uso</text></paragraph></cell></row>
+<row><cell><paragraph><text>Entrenamiento</text></paragraph></cell><cell><paragraph><text>1.839</text></paragraph></cell><cell><paragraph><text>613 / 613 / 613</text></paragraph></cell><cell><paragraph><text>Ajustar el modelo</text></paragraph></cell></row>
+<row><cell><paragraph><text>Validación</text></paragraph></cell><cell><paragraph><text>324</text></paragraph></cell><cell><paragraph><text>108 / 108 / 108</text></paragraph></cell><cell><paragraph><text>Fitness del genético y elección de la época</text></paragraph></cell></row>
+<row><cell><paragraph><text>Test</text></paragraph></cell><cell><paragraph><text>870</text></paragraph></cell><cell><paragraph><text>290 / 290 / 290</text></paragraph></cell><cell><paragraph><text>Medición final, una sola vez por modelo</text></paragraph></cell></row>
+</table>
+<paragraph><text>Los tweets son cortos: el 99 % tiene 41 tokens o menos en el tokenizador de Gemma, así que el largo máximo se va a fijar en 128 tokens con la instrucción incluida. El orden de las clases va a ser 0 = NEG, 1 = NEU, 2 = POS, el mismo del dataset.</text></paragraph>
+<paragraph><text>Este dataset solo trae sentimiento. Las causas raíz no tienen etiquetas, así que no se van a entrenar: las va a detectar el modelo base y se van a evaluar revisando a mano una muestra. Cuando el Hospital provea comentarios reales, se van a usar solo para probar el sistema, nunca para elegir hiperparámetros.</text></paragraph>
+<paragraph heading='2'><text>Algoritmo propuesto</text></paragraph>
+<paragraph><text>Un solo modelo base, Gemma 4 E4B, va a cumplir dos funciones: con un adaptador LoRA clasificará el sentimiento, y sin el adaptador detectará las causas raíz.</text></paragraph>
+<paragraph heading='3'><text>Modelo base</text></paragraph>
+<paragraph><text><link href='https://huggingface.co/google/gemma-4-E4B-it'>Gemma 4 E4B</link></text><text> (Google DeepMind, licencia Apache 2.0) es un modelo multimodal con unos 4.000 millones de parámetros efectivos y 8.000 millones en total, por sus tablas de embeddings por capa. Se va a cargar solo el modelo de lenguaje, sin las torres de visión y audio, cuantizado a 4 bits (NF4) con cómputo en bf16.</text></paragraph>
+<paragraph heading='3'><text>Clasificación de sentimiento</text></paragraph>
+<paragraph><text>La versión instalada de transformers (5.24.1) no tiene una cabeza de clasificación para Gemma 4, así que se va a usar el enfoque generativo:</text></paragraph>
+<list kind='bullet'>
+<listItem><paragraph><text>El modelo va a recibir el texto con una instrucción breve y va a responder una palabra: </text><text><code>Negative</code></text><text>, </text><text><code>Neutral</code></text><text> o </text><text><code>Positive</code></text><text>. Se eligieron estas porque cada una es un único token distinto; NEU, en cambio, se parte en dos.</text></paragraph></listItem>
+<listItem><paragraph><text>Para clasificar no va a generar texto: con un solo paso hacia adelante se van a leer los logits de esos tres tokens y se van a normalizar con softmax.</text></paragraph></listItem>
+<listItem><paragraph><text>Esos tres logits son los que va a usar la explicabilidad.</text></paragraph></listItem>
+</list>
+<paragraph heading='3'><text>Ajuste con QLoRA</text></paragraph>
+<paragraph><text>LoRA congela los pesos originales y entrena dos matrices chicas por capa, cuyo producto se suma a cada proyección:</text></paragraph>
+<paragraph formula='1'><text>W = W₀ + (α / r) · B · A,    con B de d × r, A de r × k y r mucho menor que d y k</text></paragraph>
+<paragraph><text>Con QLoRA, W₀ queda en 4 bits y solo A y B se entrenan, en precisión completa. La pérdida va a ser la entropía cruzada sobre la respuesta únicamente (la etiqueta y el fin de turno), no sobre la instrucción ni el comentario. Se van a usar el optimizador AdamW paginado de 8 bits, recorte de gradiente en 1,0 y gradient checkpointing.</text></paragraph>
+<paragraph heading='3'><text>Algoritmo genético para los hiperparámetros</text></paragraph>
+<paragraph><text>Los hiperparámetros de LoRA y del entrenamiento se van a elegir con un algoritmo genético implementado desde cero.</text></paragraph>
+<table>
+<row><cell><paragraph><text>Gen</text></paragraph></cell><cell><paragraph><text>Tipo</text></paragraph></cell><cell><paragraph><text>Rango</text></paragraph></cell></row>
+<row><cell><paragraph><text>Learning rate</text></paragraph></cell><cell><paragraph><text>Continuo, escala log</text></paragraph></cell><cell><paragraph><text>2×10⁻⁵ a 5×10⁻⁴</text></paragraph></cell></row>
+<row><cell><paragraph><text>Rango r</text></paragraph></cell><cell><paragraph><text>Categórico</text></paragraph></cell><cell><paragraph><text>4, 8, 16, 32, 64</text></paragraph></cell></row>
+<row><cell><paragraph><text>Proporción α / r</text></paragraph></cell><cell><paragraph><text>Categórico</text></paragraph></cell><cell><paragraph><text>0,5; 1; 2; 4</text></paragraph></cell></row>
+<row><cell><paragraph><text>Dropout de LoRA</text></paragraph></cell><cell><paragraph><text>Continuo</text></paragraph></cell><cell><paragraph><text>0 a 0,15</text></paragraph></cell></row>
+<row><cell><paragraph><text>Módulos adaptados</text></paragraph></cell><cell><paragraph><text>Categórico</text></paragraph></cell><cell><paragraph><text>Atención, MLP o ambos</text></paragraph></cell></row>
+<row><cell><paragraph><text>Warmup</text></paragraph></cell><cell><paragraph><text>Continuo</text></paragraph></cell><cell><paragraph><text>0 a 0,15 del total de pasos</text></paragraph></cell></row>
+<row><cell><paragraph><text>Weight decay</text></paragraph></cell><cell><paragraph><text>Continuo</text></paragraph></cell><cell><paragraph><text>0 a 0,1</text></paragraph></cell></row>
+<row><cell><paragraph><text>Lote efectivo</text></paragraph></cell><cell><paragraph><text>Categórico</text></paragraph></cell><cell><paragraph><text>16, 32, 64</text></paragraph></cell></row>
+</table>
+<list kind='bullet'>
+<listItem><paragraph><text><bold>Fitness:</bold></text><text> F1 macro en validación, promedio de 2 semillas, tomando la mejor de 2 épocas. El test nunca va a intervenir.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Operadores:</bold></text><text> torneo con k = 3, elitismo de 2, cruce BLX-α (α = 0,5) para genes continuos y uniforme para el resto, y mutación gaussiana o re-muestreo con probabilidad 0,2 por gen.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Presupuesto:</bold></text><text> población de 8 durante 5 generaciones, con parada si pasan 3 sin mejora. Son unas 38 evaluaciones y alrededor de 12 horas.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Control:</bold></text><text> antes de la búsqueda se va a evaluar una configuración de referencia (r = 16, α = 32, learning rate 2×10⁻⁴). Al final, los 3 mejores se van a re-evaluar con 2 semillas nuevas, para no elegir uno que solo tuvo suerte en una validación de 324 tweets.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Fijos:</bold></text><text> cuantización, optimizador, scheduler coseno y largo máximo.</text></paragraph></listItem>
+</list>
+<paragraph heading='3'><text>Causas raíz</text></paragraph>
+<paragraph><text>Con el adaptador desactivado, el modelo base va a generar un JSON con las menciones del comentario. Cada mención va a tener una causa, su polaridad y la evidencia literal del texto. La causa va a ser un tema neutro, como </text><text><code>tiempo_espera</code></text><text> y no </text><text><code>demora</code></text><text>.</text></paragraph>
+<paragraph><text>El modelo va a recibir las causas existentes más parecidas al comentario y va a reutilizar una si aplica. Si propone una nueva, se va a comparar en código con las existentes usando embeddings (multilingual-e5-base): si la similitud supera un umbral, se fusiona con la más parecida; si no, se agrega a la taxonomía. El umbral se va a calibrar con ejemplos revisados a mano.</text></paragraph>
+<paragraph><text>Antes de aceptar cada respuesta, el código va a verificar que:</text></paragraph>
+<list kind='bullet'>
+<listItem><paragraph><text>la evidencia sea un fragmento literal del comentario;</text></paragraph></listItem>
+<listItem><paragraph><text>el JSON respete el esquema y las reglas de consistencia;</text></paragraph></listItem>
+<listItem><paragraph><text>el nombre de una causa nueva no contenga palabras con valoración.</text></paragraph></listItem>
+</list>
+<paragraph><text>Si falla, se va a reintentar una vez y después se va a marcar para revisión.</text></paragraph>
+<paragraph heading='3'><text>Explicabilidad</text></paragraph>
+<paragraph><text>El sistema va a dar dos explicaciones con funciones distintas:</text></paragraph>
+<list kind='bullet'>
+<listItem><paragraph><text><bold>Causas raíz, para el Hospital:</bold></text><text> dicen de qué habla el comentario y qué conviene revisar. Las genera Gemma sin adaptador, así que describen el comentario, pero no explican la decisión del clasificador.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Integrated Gradients, para auditar el clasificador:</bold></text><text> se va a aplicar con Captum sobre la capa de embeddings, con los tres logits de la etiqueta como salida. Va a estimar cuánto aportó cada palabra a la clase elegida, frente a una línea de base donde las palabras del comentario se reemplazan por relleno. Va a servir para revisar si el clasificador decide por las palabras que expresan una opinión, como «sucio» o «amable», y no por palabras que no deberían influir, como un nombre propio.</text></paragraph></listItem>
+</list>
+<paragraph heading='2'><text>Diagrama en bloques</text></paragraph>
+<embed/>
+<paragraph><text>Arriba, el genético elige los hiperparámetros con los que QLoRA entrena el adaptador. Abajo, cada comentario pasa por el mismo Gemma: con el adaptador da el sentimiento y su explicación; sin él, las causas que se validan y se fusionan con la taxonomía.</text></paragraph>
+<paragraph heading='2'><text>Evaluación</text></paragraph>
+<paragraph><text>La métrica principal va a ser el F1 macro de sentimiento en el test de Cardiff, porque pesa igual las tres clases. Cada modelo se va a medir en test una sola vez.</text></paragraph>
+<paragraph><text><bold>Sentimiento.</bold></text><text> El modelo final se va a entrenar con la configuración elegida, 3 semillas y hasta 3 épocas, y se va a reportar media ± desvío. Se va a comparar con:</text></paragraph>
+<list kind='bullet'>
+<listItem><paragraph><text>Gemma 4 sin ajuste, con la misma instrucción y la misma lectura de logits;</text></paragraph></listItem>
+<listItem><paragraph><text>la configuración de referencia sin algoritmo genético.</text></paragraph></listItem>
+</list>
+<paragraph><text>Las diferencias se van a acompañar de intervalos de confianza del 95 % por bootstrap pareado. También se van a reportar </text><text><italic>accuracy</italic></text><text>, F1 por clase, matriz de confusión, latencia por comentario y memoria pico. Los 50 errores en los que el modelo estuvo más seguro se van a guardar para analizarlos a mano.</text></paragraph>
+<paragraph><text><bold>Causas raíz.</bold></text><text> Como no hay etiquetas, se va a revisar a mano una muestra de comentarios. Por cada uno se va a registrar:</text></paragraph>
+<list kind='bullet'>
+<listItem><paragraph><text>si las causas detectadas son correctas y si falta alguna;</text></paragraph></listItem>
+<listItem><paragraph><text>si la polaridad de cada causa es correcta;</text></paragraph></listItem>
+<listItem><paragraph><text>si el nombre de cada causa nueva es neutro.</text></paragraph></listItem>
+</list>
+<paragraph><text>De forma automática se van a contar las respuestas que pasan las validaciones, las causas nuevas creadas y las fusiones. También se van a revisar los pares fusionados, para detectar fusiones erróneas y duplicados que quedaron sin fusionar.</text></paragraph>
+<paragraph><text><bold>Explicaciones.</bold></text><text> Se va a comprobar la fidelidad de Integrated Gradients borrando las palabras con mayor atribución y midiendo cuánto cae la probabilidad de la clase, frente a borrar palabras al azar. También se van a reportar el error de convergencia de cada atribución y la coherencia con las causas: el porcentaje de comentarios en que las palabras de más peso caen dentro de la evidencia de una causa con la misma polaridad que el sentimiento.</text></paragraph>
+<paragraph><text><bold>Criterios de éxito</bold></text></paragraph>
+<list kind='ordered'>
+<listItem><paragraph><text>El modelo ajustado supera a Gemma sin ajuste en F1 macro de test, con un intervalo de confianza que no incluye el cero.</text></paragraph></listItem>
+<listItem><paragraph><text>La configuración del genético iguala o supera a la de referencia en validación con semillas nuevas.</text></paragraph></listItem>
+<listItem><paragraph><text>Borrar las palabras de mayor atribución baja la probabilidad de la clase más que borrar palabras al azar.</text></paragraph></listItem>
+<listItem><paragraph><text>Toda evidencia aceptada es un fragmento literal del comentario.</text></paragraph></listItem>
+</list>
+<paragraph heading='2'><text>Plan de trabajo</text></paragraph>
+<paragraph><text>El trabajo va a avanzar en ocho etapas; cada una necesita la anterior.</text></paragraph>
+<list kind='ordered'>
+<listItem><paragraph><text><bold>Preparación.</bold></text><text> Cargar Gemma 4 solo con el modelo de lenguaje en 4 bits, verificar que las tres etiquetas sean un token cada una y medir el largo de los textos.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Línea de base.</bold></text><text> Medir Gemma sin ajuste en validación con la lectura de logits.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Prueba de humo.</bold></text><text> Entrenar 20 pasos con 200 ejemplos para confirmar que entra en memoria y que la pérdida baja.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Búsqueda genética.</bold></text><text> Evaluar la configuración de referencia, correr el algoritmo genético y re-evaluar los 3 mejores con semillas nuevas.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Modelo final.</bold></text><text> Entrenar la configuración elegida con 3 semillas y medir una sola vez en test, junto con Gemma sin ajuste.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Causas raíz.</bold></text><text> Implementar la detección sin adaptador, las validaciones y la fusión por similitud, y calibrar el umbral.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Explicabilidad.</bold></text><text> Calcular Integrated Gradients y la prueba de fidelidad por borrado.</text></paragraph></listItem>
+<listItem><paragraph><text><bold>Informe.</bold></text><text> Redactar resultados, limitaciones y conclusiones, y publicar el código y los adaptadores en el repositorio del proyecto.</text></paragraph></listItem>
+</list>
+<paragraph heading='2'><text>Riesgos, limitaciones, ética y uso de IA</text></paragraph>
+<table>
+<row><cell><paragraph><text>Riesgo</text></paragraph></cell><cell><paragraph><text>Consecuencia</text></paragraph></cell><cell><paragraph><text>Mitigación</text></paragraph></cell></row>
+<row><cell><paragraph><text>Cambio de dominio: se entrena con tweets y se aplica a pacientes</text></paragraph></cell><cell><paragraph><text>El desempeño en el Hospital puede ser menor que en el test</text></paragraph></cell><cell><paragraph><text>Probarlo con comentarios reales y no presentar las cifras de Cardiff como cifras del Hospital</text></paragraph></cell></row>
+<row><cell><paragraph><text>Sobreajuste a los 324 tweets de validación</text></paragraph></cell><cell><paragraph><text>El genético elige una configuración con suerte</text></paragraph></cell><cell><paragraph><text>Re-evaluar con semillas nuevas y comparar con la configuración de referencia</text></paragraph></cell></row>
+<row><cell><paragraph><text>Memoria de 16 GB</text></paragraph></cell><cell><paragraph><text>El entrenamiento no entra</text></paragraph></cell><cell><paragraph><text>QLoRA en 4 bits y prueba de humo antes de la búsqueda</text></paragraph></cell></row>
+<row><cell><paragraph><text>Causas sin etiquetas</text></paragraph></cell><cell><paragraph><text>Su calidad no se puede medir con una cifra</text></paragraph></cell><cell><paragraph><text>Revisión manual de una muestra con criterios fijados antes</text></paragraph></cell></row>
+<row><cell><paragraph><text>Umbral de fusión mal calibrado</text></paragraph></cell><cell><paragraph><text>Temas distintos fusionados o duplicados sin fusionar</text></paragraph></cell><cell><paragraph><text>Calibrarlo con pares revisados a mano</text></paragraph></cell></row>
+<row><cell><paragraph><text>Explicaciones infieles</text></paragraph></cell><cell><paragraph><text>Se muestran palabras que no causaron la decisión</text></paragraph></cell><cell><paragraph><text>Prueba de fidelidad por borrado y aviso cuando falla</text></paragraph></cell></row>
+<row><cell><paragraph><text>Contaminación: Gemma pudo ver tweets públicos al preentrenarse</text></paragraph></cell><cell><paragraph><text>El test sobrestima el desempeño</text></paragraph></cell><cell><paragraph><text>Reportarlo como limitación</text></paragraph></cell></row>
+</table>
+<paragraph><text><bold>Ética.</bold></text><text> Los comentarios de pacientes pueden contener datos personales o de salud. Todo el procesamiento va a ser local: ningún comentario va a salir de la computadora. El sistema va a ayudar a priorizar la lectura, no a reemplazarla, y no se va a usar para evaluar a personas individuales del equipo de salud.</text></paragraph>
+<paragraph><text><bold>Licencias.</bold></text><text> Gemma 4 E4B se distribuye bajo Apache 2.0. Se van a citar el dataset de Cardiff NLP y sus fuentes, y se van a revisar los términos de uso de los tweets.</text></paragraph>
+<paragraph><text><bold>Uso de IA.</bold></text><text> Se usó un asistente de IA generativa (Claude, de Anthropic) para redactar este anteproyecto y para escribir y revisar código. Las decisiones de diseño, la verificación de los resultados y la responsabilidad del trabajo son del autor.</text></paragraph>
+<paragraph heading='2'><text>Referencias</text></paragraph>
+<list kind='ordered'>
+<listItem><paragraph><text>Google DeepMind. </text><text><link href='https://huggingface.co/google/gemma-4-E4B-it'>Gemma 4 E4B, ficha del modelo</link></text><text>. Hugging Face, 2026.</text></paragraph></listItem>
+<listItem><paragraph><text>Hu, E. et al. </text><text><link href='https://arxiv.org/abs/2106.09685'>LoRA: Low-Rank Adaptation of Large Language Models</link></text><text>. ICLR 2022.</text></paragraph></listItem>
+<listItem><paragraph><text>Dettmers, T. et al. </text><text><link href='https://arxiv.org/abs/2305.14314'>QLoRA: Efficient Finetuning of Quantized LLMs</link></text><text>. NeurIPS 2023.</text></paragraph></listItem>
+<listItem><paragraph><text>Barbieri, F., Espinosa Anke, L. y Camacho-Collados, J. </text><text><link href='https://arxiv.org/abs/2104.12250'>XLM-T: Multilingual Language Models in Twitter for Sentiment Analysis and Beyond</link></text><text>. LREC 2022.</text></paragraph></listItem>
+<listItem><paragraph><text>Sundararajan, M., Taly, A. y Yan, Q. </text><text><link href='https://arxiv.org/abs/1703.01365'>Axiomatic Attribution for Deep Networks</link></text><text>. ICML 2017.</text></paragraph></listItem>
+<listItem><paragraph><text>Kokhlikyan, N. et al. </text><text><link href='https://arxiv.org/abs/2009.07896'>Captum: A unified and generic model interpretability library for PyTorch</link></text><text>. 2020.</text></paragraph></listItem>
+<listItem><paragraph><text>Wang, L. et al. </text><text><link href='https://arxiv.org/abs/2402.05672'>Multilingual E5 Text Embeddings: A Technical Report</link></text><text>. 2024.</text></paragraph></listItem>
+<listItem><paragraph><text>Eshelman, L. y Schaffer, J. Real-coded genetic algorithms and interval-schemata. </text><text><italic>Foundations of Genetic Algorithms 2</italic></text><text>, 1993.</text></paragraph></listItem>
+</list>
+</doc>

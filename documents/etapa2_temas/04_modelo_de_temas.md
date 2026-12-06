@@ -1,5 +1,27 @@
 # Etapa 2 · 4. Embeddings y modelo de temas (Pasos 5 y 6)
 
+> **Corrección del 2026-12-01.** El Hospital es **ambulatorio**: no tiene internación con pernocte, sino sala de día para cirugías ambulatorias. Se reescribieron 123 de los 431 comentarios (fuentes: [área quirúrgica](https://hospital.uncuyo.edu.ar/area-quirurgica-e-internacion), [demanda espontánea](https://hospital.uncuyo.edu.ar/demanda-espontanea7481), [servicios](https://hospital.uncuyo.edu.ar/nuestros-servicios)). Se volvió a correr todo con los mismos hiperparámetros y nuevas fusiones y nombres.
+
+**Corrida vigente:** 19 clusters, unidos en 15 temas con las fusiones `[6, 7]`, `[14, 17]`, `[10, 12]` y `[3, 11]`. Outliers: 159 → 79. Ids y nombres:
+
+- 0: Fragmentos sin tema claro
+- 1: Demanda espontánea y espera
+- 2: Cirugía ambulatoria e información
+- 3: Atención profesional
+- 4: Turnos
+- 5: Estacionamiento y accesos
+- 6: Enfermería
+- 7: Estudios y resultados
+- 8: Farmacia y medicación
+- 9: Instalaciones y comodidad
+- 10: Consultorios y administración
+- 11: Acceso a especialistas
+- 12: Obras sociales y cobertura
+- 13: Vacunatorio y prácticas de enfermería
+- 14: Limpieza
+
+Las fusiones, conteos y nombres que siguen son de la corrida del 2026-11-28 y explican cómo se eligieron los hiperparámetros.
+
 ## Configuración final
 
 | Componente | Valor | Plan original |

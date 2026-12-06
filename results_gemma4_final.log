@@ -1,0 +1,34 @@
+    época 1 · loss 0.4409 · val F1 0.7098 · 170s
+    época 2 · loss 0.1998 · val F1 0.7230 · 336s
+    época 3 · loss 0.0893 · val F1 0.7007 · 501s
+seed 42: val 0.7230 (época 2) · test 0.7534
+    época 1 · loss 0.4188 · val F1 0.7210 · 164s
+    época 2 · loss 0.2346 · val F1 0.7277 · 329s
+    época 3 · loss 0.1101 · val F1 0.7298 · 496s
+seed 43: val 0.7298 (época 3) · test 0.7451
+    época 1 · loss 0.4359 · val F1 0.7137 · 166s
+    época 2 · loss 0.1977 · val F1 0.7081 · 331s
+    época 3 · loss 0.0795 · val F1 0.7191 · 497s
+seed 44: val 0.7191 (época 3) · test 0.7407
+{
+ "val": {
+  "f1_macro": {
+   "media": 0.7239755132186705,
+   "desvio": 0.005420338155588962
+  },
+  "accuracy": {
+   "media": 0.7201646090534979,
+   "desvio": 0.004714584048308499
+  }
+ },
+ "test": {
+  "f1_macro": {
+   "media": 0.7463925659899221,
+   "desvio": 0.006449127715936931
+  },
+  "accuracy": {
+   "media": 0.7448275862068965,
+   "desvio": 0.0052673283850067235
+  }
+ }
+}

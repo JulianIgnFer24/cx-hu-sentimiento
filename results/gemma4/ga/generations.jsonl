@@ -1,0 +1,5 @@
+{"generation": 0, "best": 0.7236855583566514, "mean": 0.7152267453796791, "worst": 0.7051970516108863, "diversity": 0.3033255446952064, "unique_evaluations": 8}
+{"generation": 1, "best": 0.7263106717350383, "mean": 0.7218014755741969, "worst": 0.7124897925988101, "diversity": 0.2658250685144752, "unique_evaluations": 13}
+{"generation": 2, "best": 0.7263106717350383, "mean": 0.7244421887921039, "worst": 0.7184573867606678, "diversity": 0.21418578175573083, "unique_evaluations": 17}
+{"generation": 3, "best": 0.7340279595417674, "mean": 0.7224089869707729, "worst": 0.7076184802648595, "diversity": 0.2051978567889251, "unique_evaluations": 23}
+{"generation": 4, "best": 0.7340279595417674, "mean": 0.7207351179428022, "worst": 0.704466175213204, "diversity": 0.11569348308635401, "unique_evaluations": 29}

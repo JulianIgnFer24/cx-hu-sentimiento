@@ -1,0 +1,37 @@
+        metrica   base  lora_media  lora_desvio                   lora_semillas    dif
+0  tipo_cardiff  0.674       0.720        0.009  [0.718897, 0.712046, 0.729402]  0.047
+1     tipo_sint  0.940       0.963        0.005   [0.96552, 0.966819, 0.956882]  0.023
+2   temas_micro  0.845       0.937        0.013  [0.946996, 0.921986, 0.943262]  0.093
+3   temas_macro  0.858       0.947        0.020  [0.960783, 0.923948, 0.956027]  0.089
+épocas elegidas {'lora_s1': 3, 'lora_s2': 3, 'lora_s3': 2} pico GB {'lora_s1': 13.5, 'lora_s2': 13.5, 'lora_s3': 13.5} seg {'lora_s1': 2001, 'lora_s2': 1994, 'lora_s3': 1985}
+lora_s1 [(1, 0.117, 0.712, 0.794), (2, 0.05, 0.728, 0.884), (3, 0.017, 0.741, 0.878)]
+lora_s2 [(1, 0.125, 0.632, 0.879), (2, 0.057, 0.717, 0.884), (3, 0.019, 0.715, 0.913)]
+lora_s3 [(1, 0.119, 0.688, 0.857), (2, 0.053, 0.749, 0.863), (3, 0.018, 0.734, 0.878)]
+IC95 dif tipo_cardiff [0.021 0.072] tipo_sint [-0.014  0.066] temas_micro [0.04  0.148]
+base cardiff F1 por clase {'negativo': 0.715, 'neutro': 0.559, 'positivo': 0.747} invalidos 0 0 0 temas/com 1.04 ref 1.09 exacto 0.792
+lora_s1 cardiff F1 por clase {'negativo': 0.765, 'neutro': 0.623, 'positivo': 0.768} invalidos 0 0 0 temas/com 1.08 ref 1.09 exacto 0.931
+lora_s2 cardiff F1 por clase {'negativo': 0.757, 'neutro': 0.622, 'positivo': 0.756} invalidos 0 0 0 temas/com 1.08 ref 1.09 exacto 0.915
+lora_s3 cardiff F1 por clase {'negativo': 0.778, 'neutro': 0.633, 'positivo': 0.778} invalidos 0 0 0 temas/com 1.08 ref 1.09 exacto 0.931
+
+tipo: mejoran 5, empeoran 2
+ + ('En mesa de entradas nadie sabe nada, te tiran la pelota', 'negativo', 'neutro', 'negativo')
+ + ('El personal de limpieza pasa varias veces por día', 'positivo', 'neutro', 'positivo')
+ + ('Carísimos los estudios para los que no tienen obra social', 'negativo', 'neutro', 'negativo')
+ + ('Siempre hay stock de medicamentos para tratamientos crónicos', 'positivo', 'neutro', 'positivo')
+ + ('La ecografista me explicó todo lo que iba viendo', 'positivo', 'neutro', 'positivo')
+ - ('Es más fácil ganar la lotería que conseguir turno con el traumatólogo', 'negativo', 'negativo', 'neutro')
+ - ('Nunca más', 'negativo', 'negativo', 'neutro')
+
+temas: mejoran 23, empeoran 1
+ + ('Tardaron muchísimo en llamarme aunque tenía turno programado', ['espera'], ['turnos'], ['espera'])
+ + ('El turnero telefónico te tiene media hora en espera y después se corta', ['turnos'], ['espera', 'turnos'], ['turnos'])
+ + ('Mi mamá estuvo una hora en el procedimiento sin que nadie le controlara el suero', ['enfermeria'], ['trato_medico'], ['enfermeria'])
+ + ('En mesa de entradas nadie sabe nada, te tiran la pelota', ['admision'], ['informacion'], ['admision'])
+ + ('Para pedir un certificado tuve que ir cuatro veces', ['admision'], ['cobertura'], ['admision'])
+ + ('El sistema de admisión estaba caído y no podían registrarme', ['admision'], [], ['admision'])
+ + ('La gente de admisión muy amable y resolutiva', ['admision'], [], ['admision'])
+ + ('Me hicieron el certificado en el momento, impecable', ['admision'], ['informacion'], ['admision'])
+ - ('Imposible estacionar, pero la atención de los médicos impecable', ['estacionamiento', 'trato_medico'], ['estacionamiento', 'trato_medico'], ['espera', 'trato_medico'])
+
+F1 por tema (base, lora, soporte): {'espera': (0.86, np.float64(0.87), 11), 'trato_medico': (0.9, np.float64(0.88), 14), 'turnos': (0.96, np.float64(0.97), 12), 'enfermeria': (0.95, np.float64(0.99), 11), 'admision': (0.0, np.float64(0.94), 11), 'limpieza': (1.0, np.float64(0.99), 12), 'informacion': (0.78, np.float64(0.9), 10), 'infraestructura': (0.73, np.float64(0.93), 11), 'cobertura': (0.94, np.float64(0.95), 8), 'estacionamiento': (0.63, np.float64(0.91), 13), 'estudios': (0.82, np.float64(0.92), 9), 'farmacia': (1.0, np.float64(1.0), 4), 'rehabilitacion': (1.0, np.float64(1.0), 2), 'vacunacion': (1.0, np.float64(1.0), 2), 'odontologia': (1.0, np.float64(1.0), 3), 'cirugia': (1.0, np.float64(0.89), 2), 'generico': (1.0, np.float64(0.95), 7)}
+cardiff: solo base acierta 54 solo lora acierta 96

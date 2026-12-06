@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CX-HU · Comentarios de pacientes</title><link rel="icon" href="data:,"><link rel="stylesheet" href="app.css"></head>
+<body>
+<header><h1>CX-HU <span>Comentarios de pacientes</span></h1>
+  <nav role="tablist"><button role="tab" id="t-modelo" aria-controls="modelo">Probar el modelo</button><button role="tab" id="t-tablero" aria-controls="tablero">Tablero</button></nav>
+  <p id="estado" role="status"></p></header>
+
+<main id="modelo" role="tabpanel" aria-labelledby="t-modelo">
+  <form id="form"><label for="texto">Escribí un comentario</label>
+    <textarea id="texto" rows="4" maxlength="1000" placeholder="Por ejemplo: la enfermera fue un amor, pero esperé dos horas"></textarea>
+    <div class="fila"><button class="primario" id="analizar" disabled>Analizar</button><span class="tenue">Ctrl + Enter</span></div>
+    <p id="error" class="error" role="alert"></p>
+    <div class="ejemplos" id="ejemplos"><span class="tenue">Ejemplos:</span></div></form>
+  <section id="resultado" aria-live="polite"></section>
+</main>
+
+<main id="tablero" role="tabpanel" aria-labelledby="t-tablero" hidden>
+  <p class="aviso" id="aviso" hidden><b>Datos sintéticos.</b> Son 431 comentarios inventados para probar el sistema, no opiniones reales de pacientes. El tema asignado coincide con la referencia en cerca del 60 % de los comentarios.</p>
+  <div class="filtros" id="filtros">
+    <input type="search" id="buscar" placeholder="Buscar en el texto" aria-label="Buscar en el texto">
+    <div class="grupo" role="group" aria-label="Tipo de comentario" id="f-tipo"></div>
+    <label>Confianza <select id="f-conf"><option value="">Toda</option><option value="alta">Alta (80 % o más)</option><option value="baja">Baja (menos de 80 %)</option></select></label>
+    <label id="l-modo" hidden>Con <select id="f-modo"><option value="o">alguno de los temas</option><option value="y">todos los temas</option></select></label>
+    <button id="limpiar">Limpiar filtros</button></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="dos"><section class="panel"><h2>Temas por tipo</h2><p class="tenue">Elegí uno o más temas para filtrar. Un comentario puede tener varios.</p>
+      <div class="leyenda"><span class="NEG">Negativo</span><span class="NEU">Neutro</span><span class="POS">Positivo</span></div><div id="temas"></div></section>
+    <section class="panel"><div class="fila entre"><h2 id="n-lista"></h2><button id="csv">Descargar CSV</button></div>
+      <div class="chips" id="activos"></div><ul id="lista"></ul><button id="mas" hidden>Mostrar más</button></section></div>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<script src="app.js"></script></body></html>

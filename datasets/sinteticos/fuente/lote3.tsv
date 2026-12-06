@@ -1,30 +1,30 @@
 # polaridad_ref	temas_ref (separados por |)	texto
 neg	informacion	Nadie nos explicaba qué tenía mi papá, cada médico decía otra cosa
-neg	informacion	Estuvimos dos días sin saber nada del diagnóstico
+neg	informacion	Pasaron dos semanas y sigo sin saber nada del diagnóstico
 neg	informacion	Los médicos hablan en difícil y no te explican nada
-neg	informacion	No nos avisaron que lo pasaban a terapia, nos enteramos por otro paciente
+neg	informacion	No nos avisaron que el médico no atendía ese día, nos enteramos por otro paciente
 neg	informacion	Pregunté varias veces por los resultados y nadie me supo decir
-neg	informacion	Falta de información total sobre el estado de mi mamá
-neg	informacion	El parte médico lo dan a cualquier hora y si no estás te lo perdés
+neg	informacion	Falta de información total sobre el tratamiento de mi mamá
+neg	informacion	Los informes los dan a cualquier hora y si no estás te lo perdés
 neg	informacion	No me explicaron cómo tomar la medicación al darme el alta
-neg	informacion	La información en la guardia es nula, no sabés si te van a atender
+neg	informacion	La información en demanda espontánea es nula, no sabés si te van a atender
 neg	informacion	Me dieron el alta sin indicaciones claras
 neg	informacion	Nos dieron información contradictoria sobre la cirugía
 pos	informacion	El médico nos explicó todo con dibujos para que entendiéramos
 pos	informacion	Muy clara la información sobre el tratamiento y los riesgos
-pos	informacion	Nos mantenían informados todos los días del estado de mi papá
+pos	informacion	Nos mantuvieron informados durante toda la cirugía de mi papá
 pos	informacion	Me explicaron con paciencia cada paso de la cirugía
 pos	informacion	Excelente comunicación del equipo médico con la familia
 pos	informacion	Al darme el alta me dieron todas las indicaciones por escrito
 pos	informacion	Respondieron todas mis dudas sin apuro
-pos	informacion	El parte médico era claro y a horario fijo
-neu	informacion	¿A qué hora dan el parte médico en terapia?
+pos	informacion	El informe del médico fue claro y completo
+neu	informacion	¿A qué hora informan cómo salió la cirugía?
 neu	informacion	¿Me pueden dar información sobre el estado de un paciente por teléfono?
 neu	informacion	Me dijeron que el diagnóstico lo dan el lunes
-neu	informacion	¿Con quién hablo para saber cómo sigue mi familiar internado?
+neu	informacion	¿Con quién hablo para saber cómo salió la cirugía de mi familiar?
 neu	informacion	El médico explicó que la cirugía dura dos horas
 neu	informacion	¿Dónde consulto las indicaciones del alta?
-neu	informacion	Nos informaron que lo pasan a sala común mañana
+neu	informacion	Nos informaron que el alta es esta misma tarde
 neg	cobertura	No me quisieron atender porque la obra social no tenía convenio
 neg	cobertura	Me cobraron un plus que la obra social ya cubría
 neg	cobertura	OSEP no cubre nada acá, tuve que pagar todo de mi bolsillo
@@ -50,7 +50,7 @@ neu	cobertura	Necesito saber si mi prepaga tiene convenio con el hospital
 neu	cobertura	¿Atienden a personas sin cobertura médica?
 neg	farmacia	En la farmacia del hospital nunca hay los remedios que te recetan
 neg	farmacia	Me dieron mal la medicación en farmacia, casi tomo otra cosa
-neg	farmacia	Faltan medicamentos básicos, tuvimos que comprar todo afuera
+neg	farmacia	Faltan medicamentos básicos en la farmacia, tuvimos que comprar todo afuera
 neg	farmacia	La fila de la farmacia es interminable
 neg	farmacia	En farmacia te tratan de mala manera
 neg	farmacia	No había insulina en la farmacia del hospital
@@ -61,7 +61,7 @@ pos	farmacia	El farmacéutico me explicó muy bien cómo tomar cada remedio
 pos	farmacia	Siempre hay stock de medicamentos para tratamientos crónicos
 pos	farmacia	Muy ágil la entrega de medicación en farmacia
 pos	farmacia	Muy amable la gente de la farmacia
-neu	farmacia	¿La farmacia del hospital abre las 24 horas?
+neu	farmacia	¿La farmacia del hospital abre a la tarde?
 neu	farmacia	¿Puedo retirar la medicación con la receta electrónica?
 neu	farmacia	¿Dónde queda la farmacia?
 neu	farmacia	Retiré los remedios en la farmacia de planta baja

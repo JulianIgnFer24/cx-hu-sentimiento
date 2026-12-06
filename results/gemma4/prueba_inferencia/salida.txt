@@ -1,0 +1,185 @@
+La enfermera de la noche es un amor, pero el baño de la habitación estaba sucio → NEU {'NEG': 0.2, 'NEU': 0.796, 'POS': 0.004}
+Me atendieron rapidísimo en la guardia, excelente el trato del médico → POS {'NEG': 0.0, 'NEU': 0.001, 'POS': 0.999}
+Turno para el martes a las 10 en traumatología → NEU {'NEG': 0.0, 'NEU': 0.996, 'POS': 0.004}
+Esperé cuatro horas para que me atiendan y nadie me explicaba nada → NEG {'NEG': 0.999, 'NEU': 0.001, 'POS': 0.0}
+
+IG · La enfermera de la noche es un amor, pero el baño de la habitación estaba sucio · objetivo NEU · delta 3.417
+               La -0.311
+           ▁enfer -0.328
+             mera -0.243
+              ▁de -0.093
+              ▁la +0.071
+           ▁noche +0.361
+              ▁es -0.036
+              ▁un +0.076
+            ▁amor -0.030
+                , +0.104
+            ▁pero -0.562
+              ▁el -0.184
+            ▁baño -0.243
+              ▁de -0.093
+              ▁la -0.045
+      ▁habitación -0.529
+          ▁estaba -0.372
+             ▁suc -1.006
+               io -1.611
+
+IG · Me atendieron rapidísimo en la guardia, excelente el trato del médico · objetivo POS · delta 14.304
+               Me +1.025
+           ▁atend +1.690
+            ieron +1.262
+           ▁rapid -0.021
+            ísimo +0.421
+              ▁en +0.789
+              ▁la +0.146
+         ▁guardia +0.524
+                , +0.778
+       ▁excelente +3.101
+              ▁el +0.944
+           ▁trato +4.026
+             ▁del +2.887
+          ▁médico -0.175
+
+IG · Turno para el martes a las 10 en traumatología · objetivo NEU · delta 0.458
+             Turn -0.290
+                o -0.010
+            ▁para -0.112
+              ▁el -0.192
+          ▁martes -0.161
+               ▁a -0.033
+             ▁las -0.003
+                ▁ -0.025
+                1 -0.027
+                0 -0.021
+              ▁en +0.028
+         ▁traumat -0.119
+           ología +0.060
+
+IG · Esperé cuatro horas para que me atiendan y nadie me explicaba nada · objetivo NEG · delta 4.773
+            Esper +1.599
+                é +0.810
+          ▁cuatro +0.419
+           ▁horas +0.577
+            ▁para +1.230
+             ▁que +0.372
+              ▁me +0.497
+             ▁ati +0.243
+            endan +0.467
+               ▁y +0.073
+           ▁nadie -0.064
+              ▁me +0.173
+          ▁explic -0.342
+              aba +0.027
+            ▁nada +0.055
+{
+ "comentario": "La enfermera de la noche es un amor, pero el baño de la habitación estaba sucio",
+ "sentimiento": {
+  "label": "NEU",
+  "probs": {
+   "NEG": 0.20018500089645386,
+   "NEU": 0.7961158156394958,
+   "POS": 0.0036991869565099478
+  }
+ },
+ "sentimiento_llm": "NEU",
+ "menciones": [
+  {
+   "causa": "atencion_personal",
+   "polaridad": "POS",
+   "evidencia": "La enfermera de la noche es un amor",
+   "origen": "nueva",
+   "similitud": 0.0,
+   "confianza": "alta"
+  },
+  {
+   "causa": "atencion_personal",
+   "polaridad": "NEG",
+   "evidencia": "el baño de la habitación estaba sucio",
+   "origen": "fusionada",
+   "similitud": 0.8838595151901245,
+   "confianza": "alta"
+  }
+ ],
+ "revision": [],
+ "intentos": 1
+}
+{
+ "comentario": "Me atendieron rapidísimo en la guardia, excelente el trato del médico",
+ "sentimiento": {
+  "label": "POS",
+  "probs": {
+   "NEG": 0.0003888568317051977,
+   "NEU": 0.0009515838464722037,
+   "POS": 0.9986594915390015
+  }
+ },
+ "sentimiento_llm": "POS",
+ "menciones": [
+  {
+   "causa": "atencion_personal",
+   "polaridad": "POS",
+   "evidencia": "Me atendieron rapidísimo en la guardia, excelente el trato del médico",
+   "origen": "existente",
+   "similitud": null,
+   "confianza": "alta"
+  }
+ ],
+ "revision": [],
+ "intentos": 1
+}
+{
+ "comentario": "Turno para el martes a las 10 en traumatología",
+ "sentimiento": {
+  "label": "NEU",
+  "probs": {
+   "NEG": 6.283749098656699e-05,
+   "NEU": 0.9959327578544617,
+   "POS": 0.00400442723184824
+  }
+ },
+ "sentimiento_llm": "NEU",
+ "menciones": [
+  {
+   "causa": "gestion_cita",
+   "polaridad": "NEU",
+   "evidencia": "Turno para el martes a las 10 en traumatología",
+   "origen": "nueva",
+   "similitud": 0.8632569313049316,
+   "confianza": "alta"
+  }
+ ],
+ "revision": [],
+ "intentos": 1
+}
+{
+ "comentario": "Esperé cuatro horas para que me atiendan y nadie me explicaba nada",
+ "sentimiento": {
+  "label": "NEG",
+  "probs": {
+   "NEG": 0.9991896748542786,
+   "NEU": 0.0008093786891549826,
+   "POS": 9.37150787194696e-07
+  }
+ },
+ "sentimiento_llm": "NEG",
+ "menciones": [
+  {
+   "causa": "atencion_personal",
+   "polaridad": "NEG",
+   "evidencia": "Esperé cuatro horas para que me atiendan",
+   "origen": "fusionada",
+   "similitud": 0.8934453129768372,
+   "confianza": "alta"
+  },
+  {
+   "causa": "atencion_personal",
+   "polaridad": "NEG",
+   "evidencia": "nadie me explicaba nada",
+   "origen": "existente",
+   "similitud": null,
+   "confianza": "alta"
+  }
+ ],
+ "revision": [],
+ "intentos": 1
+}

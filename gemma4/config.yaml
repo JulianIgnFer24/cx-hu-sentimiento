@@ -1,0 +1,45 @@
+# Gemma 4 E4B · sentimiento con QLoRA. Lo que no está en `search_space` queda fijo.
+
+fijos:
+  epocas_busqueda: 2          # durante el genético; se toma la mejor época (prueba de humo: ~3,5 min/época)
+  seeds_busqueda: [42, 43]    # fitness = media de F1 en validación de estas semillas
+  seeds_reseleccion: [44, 45] # los 3 mejores se re-evalúan con estas (control del sobreajuste a validación)
+  epocas_final: 3             # modelo final; la época se elige en validación
+  scheduler: cosine
+  optimizador: paged_adamw_8bit
+  grad_clip: 1.0
+  micro_batch: 16             # se ajusta tras la prueba de humo; no cambia el resultado, solo memoria/velocidad
+  seeds_final: [42, 43, 44]
+
+# Configuración inicial del documento de la tarea (se evalúa como referencia)
+referencia:
+  learning_rate: 2.0e-4
+  r: 16
+  alpha_ratio: 2.0
+  lora_dropout: 0.05
+  modulos: ambos
+  warmup_ratio: 0.05
+  weight_decay: 0.0
+  batch_efectivo: 32
+
+search_space:
+  learning_rate: {kind: float, low: 2.0e-5, high: 5.0e-4, log: true}
+  r:             {kind: cat, choices: [4, 8, 16, 32, 64]}
+  alpha_ratio:   {kind: cat, choices: [0.5, 1.0, 2.0, 4.0]}
+  lora_dropout:  {kind: float, low: 0.0, high: 0.15}
+  modulos:       {kind: cat, choices: [atencion, mlp, ambos]}
+  warmup_ratio:  {kind: float, low: 0.0, high: 0.15}
+  weight_decay:  {kind: float, low: 0.0, high: 0.1}
+  batch_efectivo: {kind: cat, choices: [16, 32, 64]}
+
+ga:
+  population_size: 8
+  generations: 4              # generación inicial + 4 = 5 generaciones
+  tournament_k: 3
+  elitism: 2
+  crossover_prob: 0.8
+  blx_alpha: 0.5
+  mutation_prob: 0.2
+  mutation_sigma: 0.1
+  patience: 3
+  seed: 2026

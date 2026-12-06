@@ -1,45 +1,45 @@
 # polaridad_ref	temas_ref (separados por |)	texto
 # --- comentarios con varios temas (mixtos o con más de un aspecto) ---
 neg	trato_medico|espera	Los médicos excelentes, pero estuve esperando 3 horas para que me atendieran
-neg	espera|enfermeria	La espera en guardia fue eterna y encima la enfermera me trató mal
+neg	espera|enfermeria	La espera en demanda espontánea fue eterna y encima la enfermera me trató mal
 neg	turnos|admision	Imposible sacar turno por teléfono y cuando fui en persona en admisión no sabían nada
-neg	limpieza|infraestructura	Los baños sucios y el aire acondicionado roto, una internación horrible
-neg	comida|enfermeria	La comida llegaba fría y las enfermeras no venían cuando las llamábamos
+neg	limpieza|infraestructura	Los baños sucios y el aire acondicionado roto, una tarde horrible
+neg	rehabilitacion|turnos	Las sesiones de kinesiología son cortísimas y conseguir turno es imposible
 neg	cobertura|admision	Me cobraron un plus indebido y en administración no me dieron ninguna solución
 neg	informacion|trato_medico	El médico fue muy frío y no nos explicó nada del diagnóstico
-neg	estacionamiento|espera	No hay dónde estacionar y después esperé dos horas en la guardia
+neg	estacionamiento|espera	No hay dónde estacionar y después esperé dos horas en demanda espontánea
 neg	estudios|turnos	Para hacerme una resonancia no había turnos y los resultados del laboratorio tardaron un mes
 neg	farmacia|cobertura	En farmacia no había el remedio y la obra social no me lo cubría afuera
-neg	limpieza|comida	La habitación sucia y la comida incomible
+neg	limpieza|infraestructura	El consultorio sucio y las sillas rotas
 neg	trato_medico|informacion	El doctor ni me revisó y me dio el alta sin indicaciones
 neg	infraestructura|espera	Esperé horas parado porque no había sillas en la sala de espera
-neg	enfermeria|limpieza	Nadie le cambió las sábanas a mi abuela y las enfermeras no aparecían
+neg	enfermeria|limpieza	Nadie cambió el papel de la camilla y las enfermeras no aparecían
 neg	admision|espera	Una hora de fila en admisión y otra hora esperando al médico
 neg	turnos|trato_medico	Me costó un mes conseguir el turno y el médico me atendió en dos minutos
-neg	espera|informacion	Cinco horas en guardia sin que nadie nos dijera nada
-neg	comida|infraestructura	La comida fea y la habitación un horno porque no andaba el aire
+neg	espera|informacion	Cinco horas en demanda espontánea sin que nadie nos dijera nada
+neg	cirugia|infraestructura	Me suspendieron la operación y la sala era un horno porque no andaba el aire
 pos	trato_medico|enfermeria	Los médicos y las enfermeras fueron excelentes con mi mamá
 pos	espera|trato_medico	Me atendieron rápido y el doctor fue muy amable
-pos	limpieza|infraestructura	Habitaciones limpias, amplias y cómodas
+pos	limpieza|infraestructura	Consultorios limpios, amplios y cómodos
 pos	turnos|espera	Saqué turno por la web y me atendieron puntual
-pos	enfermeria|comida	Las enfermeras un amor y la comida muy rica
+pos	enfermeria|vacunacion	Las enfermeras un amor y el vacunatorio muy rápido
 pos	informacion|trato_medico	El médico fue muy humano y nos explicó todo con claridad
 pos	cobertura|admision	El trámite con la obra social fue rápido y en admisión me ayudaron con todo
 pos	estudios|espera	Me hicieron los análisis rápido y tuve los resultados al otro día
 pos	estacionamiento|infraestructura	Fácil de llegar, buen estacionamiento y un edificio moderno
 pos	farmacia|informacion	En farmacia me dieron la medicación y me explicaron cómo tomarla
 mix	trato_medico|espera	El hospital es excelente, pero estuve esperando 3 horas para que me atendieran
-mix	enfermeria|comida	Las enfermeras divinas, la comida un desastre
+mix	enfermeria|espera	Las enfermeras divinas, la espera un desastre
 mix	trato_medico|infraestructura	Muy buenos médicos pero el edificio está muy venido abajo
 mix	limpieza|espera	Todo muy limpio, aunque la espera fue larguísima
 mix	turnos|trato_medico	Cuesta mucho conseguir turno, pero el doctor es un genio
-mix	comida|limpieza	La comida riquísima pero los baños daban asco
+mix	odontologia|limpieza	La odontóloga genial pero los baños daban asco
 mix	espera|informacion	Me atendieron rápido pero nadie me explicó qué tenía
-mix	enfermeria|trato_medico	El médico de guardia un maleducado, las enfermeras en cambio un amor
+mix	enfermeria|trato_medico	El médico de demanda espontánea un maleducado, las enfermeras en cambio un amor
 mix	estacionamiento|trato_medico	Imposible estacionar, pero la atención de los médicos impecable
 mix	cobertura|estudios	Los estudios salieron rápido, aunque me cobraron un plus
 neu	turnos|espera	Saqué turno para el jueves y me dijeron que llegue media hora antes
-neu	admision|cobertura	¿Para la internación tengo que llevar la autorización de la obra social a admisión?
+neu	admision|cobertura	¿Para la cirugía ambulatoria tengo que llevar la autorización de la obra social a admisión?
 neu	estudios|turnos	¿El turno para la tomografía se pide en imágenes o por teléfono?
 neu	farmacia|cobertura	¿La farmacia acepta recetas de PAMI?
 neu	informacion|trato_medico	El médico dijo que mañana nos informa el resultado de la biopsia
@@ -71,21 +71,21 @@ neu	generico	Normal
 neu	generico	Regular
 neu	generico	Ni bien ni mal
 # --- variantes con jerga, errores de escritura y emojis ---
-neg	espera	re mil horas esperando en la guardia 😡😡
+neg	espera	re mil horas esperando en demanda espontánea 😡😡
 neg	turnos	nunca atienden el telefono para los turnos, un garron
 neg	limpieza	los baños un asco!!! 🤢
-neg	trato_medico	el medico de guardia re mala onda, ni te mira
-neg	enfermeria	la enfermera de la noche re borde con mi vieja
-neg	comida	la comida es cualquiera, fria y sin gusto
+neg	trato_medico	el medico de demanda espontanea re mala onda, ni te mira
+neg	enfermeria	la enfermera de la mañana re borde con mi vieja
+neg	odontologia	el arreglo de la muela es cualquiera, se me salio a los dos dias
 neg	cobertura	re caro todo si no tenes obra social
 neg	estacionamiento	cero lugar para estacionar, te volves loco
 pos	trato_medico	la doc una genia 🙌 re atenta
 pos	enfermeria	las enfermeras unas divinas ❤️
-pos	espera	me atendieron al toque en la guardia 👏
+pos	espera	me atendieron al toque en demanda espontanea 👏
 pos	limpieza	todo re limpito, impecable 👌
 pos	turnos	saque turno x whatsapp re facil
-pos	comida	la comida de internacion re rica posta
+pos	rehabilitacion	la kinesio re buena posta
 neu	turnos	alguien sabe como sacar turno x la web?
 neu	cobertura	atienden x pami?
 neu	estacionamiento	hay estacionamiento o tengo q dejar el auto en la calle?
-neu	farmacia	la farmacia abre los domingos?
+neu	farmacia	la farmacia atiende a la tarde?

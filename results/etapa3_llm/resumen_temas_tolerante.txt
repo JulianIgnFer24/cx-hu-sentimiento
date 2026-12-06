@@ -1,0 +1,5 @@
+base micro 0.873 macro 0.903 exacto 0.846 admision F1 0.78
+lora_s1 micro 0.947 macro 0.961 exacto 0.931 admision F1 0.95
+lora_s2 micro 0.919 macro 0.921 exacto 0.915 admision F1 0.87
+lora_s3 micro 0.943 macro 0.956 exacto 0.931 admision F1 1.00
+dif micro media 0.064 IC95 [0.015 0.116]

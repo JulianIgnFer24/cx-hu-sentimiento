@@ -1,5 +1,8 @@
 # Etapa 2 · 6. Uso, reproducibilidad y limitaciones
 
+> **Corrección del 2026-12-01.** El Hospital es **ambulatorio**: no tiene internación con pernocte, sino sala de día para cirugías ambulatorias. Se reescribieron 123 de los 431 comentarios (fuentes: [área quirúrgica](https://hospital.uncuyo.edu.ar/area-quirurgica-e-internacion), [demanda espontánea](https://hospital.uncuyo.edu.ar/demanda-espontanea7481), [servicios](https://hospital.uncuyo.edu.ar/nuestros-servicios)). Se volvió a correr todo con los mismos hiperparámetros y nuevas fusiones y nombres.
+> Los conteos y ejemplos de este documento son de la corrida del 2026-11-28; los vigentes están en [05](05_resultados_y_validacion.md).
+
 ## Cómo correrlo
 
 ```bash

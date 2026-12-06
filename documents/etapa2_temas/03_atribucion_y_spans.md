@@ -1,5 +1,8 @@
 # Etapa 2 · 3. Clasificación, grupos, atribución y spans (Pasos 1 a 4)
 
+> **Corrección del 2026-12-01.** El Hospital es **ambulatorio**: no tiene internación con pernocte, sino sala de día para cirugías ambulatorias. Se reescribieron 123 de los 431 comentarios (fuentes: [área quirúrgica](https://hospital.uncuyo.edu.ar/area-quirurgica-e-internacion), [demanda espontánea](https://hospital.uncuyo.edu.ar/demanda-espontanea7481), [servicios](https://hospital.uncuyo.edu.ar/nuestros-servicios)). Se volvió a correr todo con los mismos hiperparámetros y nuevas fusiones y nombres.
+> Los conteos y ejemplos de este documento son de la corrida del 2026-11-28; los vigentes están en [05](05_resultados_y_validacion.md).
+
 ## Paso 1 · Clasificar
 - **Implementación:** `src/cxhu/temas/clasificar.py`.
 - **Proceso:** cada comentario pasa por el mismo preprocesamiento de la etapa 1 y por el modelo de referencia. Se guardan `pred`, `p_neg`, `p_neu`, `p_pos`, `logit_neg`, `logit_neu` y `logit_pos` en `data/etapa2/clasificados.parquet`.

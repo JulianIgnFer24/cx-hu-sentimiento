@@ -3,8 +3,8 @@
 Generado automáticamente por `scripts/etapa2/pipeline.py --desde 9`. Datos: comentarios **sintéticos** (ver `datasets/sinteticos/`); los números no describen comentarios reales.
 
 ## 0. Convergencia de Integrated Gradients
-- 171 comentarios explicados (NEG y POS confiables); convergieron **100 %**.
-- Pasos usados: {50: 105, 150: 66}. |delta| / |f(x) − f(baseline)|: mediana 0.010, máximo 0.050 (tolerancia 0.05).
+- 175 comentarios explicados (NEG y POS confiables); convergieron **100 %**.
+- Pasos usados: {50: 106, 150: 69}. |delta| / |f(x) − f(baseline)|: mediana 0.008, máximo 0.050 (tolerancia 0.05).
 
 ## 1. Deletion test
 
@@ -12,15 +12,15 @@ Borrar las k palabras con mayor atribución debería bajar la diferencia de logi
 
 | Objetivo | n | k | Caída media (top-k) | Caída media (azar) | % comentarios con caída top-k > azar |
 |---|---|---|---|---|---|
-| NEG-POS | 83 | 3 | 2.83 | 1.54 | 72 % |
-| POS-NEG | 81 | 3 | 3.69 | 1.73 | 86 % |
+| NEG-POS | 86 | 3 | 2.75 | 1.43 | 76 % |
+| POS-NEG | 82 | 3 | 3.77 | 1.78 | 91 % |
 
 ## 2. Comparación con SHAP
 
 | Objetivo | n | Coincidencia media del top-3 (IG vs SHAP) | % con la misma palabra top-1 |
 |---|---|---|---|
-| NEG-POS | 86 | 53 % | 49 % |
-| POS-NEG | 85 | 67 % | 62 % |
+| NEG-POS | 89 | 54 % | 52 % |
+| POS-NEG | 86 | 64 % | 57 % |
 
 ## 3. Revisión de atajos
 
@@ -28,69 +28,69 @@ Palabras con mayor atribución media (frecuencia ≥ 3). La columna `posible_ata
 
 | Objetivo | Palabra | Atribución media | Frecuencia | Posible atajo |
 |---|---|---|---|---|
-| NEG-POS | mala | 2.83 | 5 | — |
-| NEG-POS | nunca | 1.47 | 3 | — |
+| NEG-POS | mala | 2.71 | 5 | — |
+| NEG-POS | imposible | 2.00 | 4 | — |
 | NEG-POS | mal | 1.47 | 4 | — |
-| NEG-POS | imposible | 1.35 | 3 | — |
-| NEG-POS | nadie | 1.14 | 3 | — |
-| NEG-POS | sin | 1.03 | 5 | — |
-| NEG-POS | no | 0.86 | 28 | — |
+| NEG-POS | nunca | 1.47 | 3 | — |
+| NEG-POS | ni | 1.23 | 3 | — |
+| NEG-POS | no | 0.86 | 30 | — |
 | NEG-POS | nada | 0.80 | 4 | — |
-| NEG-POS | todo | 0.77 | 7 | — |
-| NEG-POS | baños | 0.65 | 4 | — |
-| POS-NEG | limpio | 3.70 | 3 | — |
-| POS-NEG | excelente | 3.35 | 7 | — |
-| POS-NEG | bien | 3.01 | 5 | — |
-| POS-NEG | gracias | 2.67 | 3 | — |
-| POS-NEG | buena | 2.34 | 6 | — |
-| POS-NEG | sorprendió | 2.33 | 3 | — |
-| POS-NEG | rica | 2.21 | 3 | — |
-| POS-NEG | impecable | 2.02 | 4 | — |
+| NEG-POS | todo | 0.71 | 6 | — |
+| NEG-POS | enfermera | 0.68 | 3 | — |
+| NEG-POS | cara | 0.63 | 3 | — |
+| POS-NEG | excelente | 3.10 | 8 | — |
+| POS-NEG | limpio | 2.94 | 3 | — |
+| POS-NEG | bien | 2.55 | 4 | — |
+| POS-NEG | gracias | 2.39 | 3 | — |
+| POS-NEG | buena | 2.27 | 7 | — |
+| POS-NEG | impecable | 2.12 | 4 | — |
 | POS-NEG | siempre | 1.94 | 3 | — |
-| POS-NEG | muy | 1.93 | 35 | — |
+| POS-NEG | muy | 1.88 | 34 | — |
+| POS-NEG | amable | 1.86 | 4 | — |
+| POS-NEG | súper | 1.47 | 3 | — |
 
 ## 4. Revisión de temas
 
 Comparación con los temas de referencia del dataset sintético (puestos por quien redactó los comentarios). Cada tema descubierto se mapea al tema de referencia mayoritario.
 
-- Pureza: **0.65** · NMI: **0.60** (sobre comentarios de un solo tema).
-- Comentarios con al menos un tema correcto: **68 %**.
+- Pureza: **0.60** · NMI: **0.55** (sobre comentarios de un solo tema).
+- Comentarios con al menos un tema correcto: **60 %**.
 - Muestra de 20 comentarios al azar, acierto automático: **70 %**. La columna de revisión humana queda para completar en `validacion_muestra_temas.csv`.
 
 | Texto | Temas asignados | Temas de referencia | ¿Coincide? |
 |---|---|---|---|
-| Sin alcohol en gel en ningún lado, con todo lo que pasó | Fragmentos sin tema claro | limpieza | no |
-| Nadie me revisó bien, me mandaron a casa con un ibuprofeno | Fragmentos sin tema claro / Farmacia y medicación | trato_medico | no |
-| ¿Por qué calle se entra a la guardia? | Tiempos de espera | estacionamiento | no |
+| Sin alcohol en gel en ningún lado, con todo lo que pasó | Limpieza | limpieza | sí |
+| Nadie me revisó bien, me mandaron a casa con un ibuprofeno | Fragmentos sin tema claro / Farmacia y medicación | trato_medico | sí |
+| ¿Por qué calle se entra a demanda espontánea? | Demanda espontánea y espera | estacionamiento | no |
 | Me llegaron los resultados de los análisis por mail, re práctico | Estudios y resultados / Sin tema | estudios | sí |
-| ¿Cuánto se demora normalmente la guardia a la noche? | Tiempos de espera | espera | sí |
-| No hay turnos para dermatología hasta el año que viene, una locura | Sin tema | turnos | no |
+| ¿Cuánto se demora normalmente la demanda espontánea a la tarde? | Demanda espontánea y espera | espera | sí |
+| No hay turnos para dermatología hasta el año que viene, una locura | Acceso a especialistas / Enfermería | turnos | sí |
 | cero lugar para estacionar, te volves loco | Estacionamiento y accesos | estacionamiento | sí |
-| ¿Me pueden dar información sobre el estado de un paciente por teléfono? | Cuidado de familiares | informacion | sí |
+| ¿Me pueden dar información sobre el estado de un paciente por teléfono? | Sin tema | informacion | no |
 | Conseguí turno para la semana siguiente, rapidísimo | Turnos | turnos | sí |
-| La entrada para ambulancias siempre está tapada por autos | Estacionamiento y accesos | estacionamiento | sí |
-| ¿Cuánto sale una consulta particular? | Sin tema | cobertura | no |
-| ¿A qué hora conviene ir a la guardia para esperar menos? | Tiempos de espera | espera | sí |
-| Falta de información total sobre el estado de mi mamá | Cuidado de familiares | informacion | sí |
+| La entrada para bajar pacientes siempre está tapada por autos | Sin tema | estacionamiento | no |
+| ¿Cuánto sale una consulta particular? | Consultorios y administración | cobertura | no |
+| ¿A qué hora conviene ir a demanda espontánea para esperar menos? | Demanda espontánea y espera | espera | sí |
+| Falta de información total sobre el tratamiento de mi mamá | Cirugía ambulatoria e información | informacion | sí |
 | El personal de enfermería contestaba de mala gana | Enfermería | enfermeria | sí |
-| Esperé menos de media hora en guardia, todo muy ágil | Tiempos de espera | espera | sí |
-| Los turnos para ginecología se agotan en minutos | Tiempos de espera | turnos | no |
-| Me sorprendió la calidad de la comida | Internación y comida | comida | sí |
-| Comida fría y desabrida todos los días | Internación y comida | comida | sí |
+| Esperé menos de media hora en demanda espontánea, todo muy ágil | Demanda espontánea y espera | espera | sí |
+| Los turnos para ginecología se agotan en minutos | Acceso a especialistas | turnos | sí |
+| La cirugía ambulatoria salió perfecta y a la tarde ya estaba en casa | Cirugía ambulatoria e información | cirugia | no |
+| Me suspendieron la cirugía ambulatoria el mismo día y sin explicación | Cirugía ambulatoria e información | cirugia | no |
 | Me cancelaron el turno el mismo día y no me avisaron | Turnos | turnos | sí |
-| Tengo que ir a enfermería para el control de la herida | Enfermería | enfermeria | sí |
+| Tengo que ir a enfermería para el control de la herida | Vacunatorio y prácticas de enfermería | enfermeria | sí |
 
-Mapeo tema descubierto → referencia: Administración y espacios comunes → limpieza; Atención médica → trato_medico; Comentario genérico → generico; Cuidado de familiares → informacion; Elogio genérico → generico; Enfermería → enfermeria; Estacionamiento y accesos → estacionamiento; Estudios y resultados → estudios; Farmacia y medicación → farmacia; Fragmentos sin tema claro → espera; Instalaciones y comodidad → infraestructura; Internación y comida → comida; Limpieza → limpieza; Obras sociales y cobertura → cobertura; Queja genérica → generico; Tiempos de espera → espera; Turnos → turnos
+Mapeo tema descubierto → referencia: Acceso a especialistas → turnos; Atención profesional → trato_medico; Cirugía ambulatoria e información → informacion; Comentario genérico → generico; Consultorios y administración → limpieza; Demanda espontánea y espera → espera; Elogio genérico → generico; Enfermería → enfermeria; Estacionamiento y accesos → estacionamiento; Estudios y resultados → estudios; Farmacia y medicación → farmacia; Fragmentos sin tema claro → trato_medico; Instalaciones y comodidad → infraestructura; Limpieza → limpieza; Obras sociales y cobertura → cobertura; Queja genérica → generico; Turnos → turnos; Vacunatorio y prácticas de enfermería → enfermeria
 
 ## 5. (Extra) Sentimiento en comentarios de hospital
 
-Modelo de sentimiento de la etapa 1 sobre 421 comentarios sintéticos (sin los mixtos): accuracy **0.857**, F1 macro **0.852**, recall NEG **0.864**.
+Modelo de sentimiento de la etapa 1 sobre 421 comentarios sintéticos (sin los mixtos): accuracy **0.862**, F1 macro **0.858**, recall NEG **0.859**.
 
 | real \ predicción | NEG | NEU | POS |
 |---|---|---|---|
-| NEG | 153 | 22 | 2 |
-| NEU | 3 | 103 | 0 |
-| POS | 2 | 31 | 105 |
+| NEG | 152 | 24 | 1 |
+| NEU | 2 | 104 | 0 |
+| POS | 2 | 29 | 107 |
 
 Ojo: los comentarios sintéticos son más claros que los reales; este número es optimista.
 

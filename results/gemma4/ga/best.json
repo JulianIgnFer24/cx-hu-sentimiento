@@ -1,0 +1,124 @@
+{
+ "genome": {
+  "learning_rate": 8.08898033913862e-05,
+  "r": 64,
+  "alpha_ratio": 4.0,
+  "lora_dropout": 0.06065683087870162,
+  "modulos": "mlp",
+  "warmup_ratio": 0.05263004221932932,
+  "weight_decay": 0.08673482747504586,
+  "batch_efectivo": 64
+ },
+ "elegido": {
+  "genome": {
+   "learning_rate": 8.08898033913862e-05,
+   "r": 64,
+   "alpha_ratio": 4.0,
+   "lora_dropout": 0.06065683087870162,
+   "modulos": "mlp",
+   "warmup_ratio": 0.05263004221932932,
+   "weight_decay": 0.08673482747504586,
+   "batch_efectivo": 64
+  },
+  "fitness_busqueda": 0.7340279595417674,
+  "f1_4_semillas": [
+   0.7238692016408019,
+   0.7441867174427327,
+   0.725120099622491,
+   0.7146679289222294
+  ],
+  "media": 0.7269609869070638,
+  "desvio": 0.01239345350353903
+ },
+ "finalistas": [
+  {
+   "genome": {
+    "learning_rate": 8.08898033913862e-05,
+    "r": 64,
+    "alpha_ratio": 4.0,
+    "lora_dropout": 0.06065683087870162,
+    "modulos": "mlp",
+    "warmup_ratio": 0.05263004221932932,
+    "weight_decay": 0.08673482747504586,
+    "batch_efectivo": 64
+   },
+   "fitness_busqueda": 0.7340279595417674,
+   "f1_4_semillas": [
+    0.7238692016408019,
+    0.7441867174427327,
+    0.725120099622491,
+    0.7146679289222294
+   ],
+   "media": 0.7269609869070638,
+   "desvio": 0.01239345350353903
+  },
+  {
+   "genome": {
+    "learning_rate": 8.08898033913862e-05,
+    "r": 64,
+    "alpha_ratio": 2.0,
+    "lora_dropout": 0.07149870525955451,
+    "modulos": "mlp",
+    "warmup_ratio": 0.05263004221932932,
+    "weight_decay": 0.08327190500780499,
+    "batch_efectivo": 64
+   },
+   "fitness_busqueda": 0.7292493079423041,
+   "f1_4_semillas": [
+    0.7246554248255191,
+    0.7338431910590891,
+    0.7112903948724845,
+    0.7149006977992486
+   ],
+   "media": 0.7211724271390854,
+   "desvio": 0.010159866827055084
+  },
+  {
+   "genome": {
+    "learning_rate": 8.08898033913862e-05,
+    "r": 64,
+    "alpha_ratio": 2.0,
+    "lora_dropout": 0.0787426485175173,
+    "modulos": "mlp",
+    "warmup_ratio": 0.05263004221932932,
+    "weight_decay": 0.09790598410118583,
+    "batch_efectivo": 64
+   },
+   "fitness_busqueda": 0.7277330358756993,
+   "f1_4_semillas": [
+    0.7244593426524119,
+    0.7310067290989867,
+    0.7112903948724845,
+    0.7118422447492215
+   ],
+   "media": 0.7196496778432762,
+   "desvio": 0.009711661582945551
+  }
+ ],
+ "referencia": {
+  "genome": {
+   "learning_rate": 0.0002,
+   "r": 16,
+   "alpha_ratio": 2.0,
+   "lora_dropout": 0.05,
+   "modulos": "ambos",
+   "warmup_ratio": 0.05,
+   "weight_decay": 0.0,
+   "batch_efectivo": 32
+  },
+  "fitness": 0.7150671141473104,
+  "info": {
+   "f1_por_semilla": [
+    0.721556119487154,
+    0.7085781088074666
+   ],
+   "mejor_epoca": [
+    2,
+    2
+   ],
+   "pico_vram_gb": 10.38,
+   "segundos": 700.2
+  }
+ },
+ "evaluaciones": 29
+}

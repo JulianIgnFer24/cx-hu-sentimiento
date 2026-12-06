@@ -1,46 +1,49 @@
 Topic,Words,Frequency,Class
--1,"sabanas, cobertura, personal limpieza, puede pedir, puede",22,NEU
-0,"guardia, atendieron, esperando, horas, atendieran",33,NEU
-1,"medico, medicos, indicaciones, alta, clinica",20,NEU
-2,"turno, saque, saque turno, web, turno web",16,NEU
-3,"internacion, comida, comer, llevar, tramite internacion",11,NEU
-4,"enfermeria, enfermera, enfermeras, enfermeros, vacuna enfermera",8,NEU
-5,"estacionamiento, entrada, cerca, auto, colectivo",11,NEU
-6,"resultados, resultados laboratorio, analisis, diagnostico, laboratorio",10,NEU
-7,"farmacia, medicacion, receta, abre, farmacia hospital",10,NEU
-8,"nadie explico, casi esperar, casi, nadie, esperar",2,NEU
-9,"remodelando ala, sola piso, remodelando, individuales compartidas, norte",3,NEU
-10,"hospital, terapia intensiva, bar hospital, hospital excelente, intensiva",8,NEU
-11,"papa, mama, abuela, sigue, sentados silla",7,NEU
-12,"banos, habitacion, limpiar, usadas, gasas usadas",3,NEU
-13,"social, obra social, obra, obras, sociales",7,NEU
--1,"admision, veinte, mil, espera, comprar",28,NEG
-0,"guardia, horas, espera, esperando, dos",45,NEG
-1,"medico, medico guardia, medicos, doctor, alta",23,NEG
-2,"turno, sacar turno, sacar, turnos, telefono",11,NEG
-3,"comida, fria, internacion, llegaba, gusto",15,NEG
-4,"enfermeria, enfermera, enfermeras, enfermeros, personal enfermeria",13,NEG
-5,"estacionamiento, lugar, llegar, entrada, siempre",6,NEG
-6,"resultados, sangre, sacarme sangre, sacarme, veces",9,NEG
-7,"farmacia, farmacia hospital, medicacion, hospital, medicacion farmacia",8,NEG
-8,"nadie, vuelvo, vuelvo nadie, supo, sabe burocracia",17,NEG
-9,"aire, aire acondicionado, acondicionado, edificio, calefaccion",10,NEG
-10,"hospital, bar hospital, mucha suciedad, mucha, odisea",5,NEG
-11,"nadie, papa, mama, abuela, sabanas abuela",6,NEG
-12,"banos, habitacion, habitacion sucia, sucia, bano",8,NEG
-13,"social, obra social, obra, cubria, social cubria",4,NEG
--1,"sala espera, siempre, sala, espera, espera television",11,POS
-0,"guardia, atendieron, espera, bien, rapido",20,POS
-1,"medico, doctor, amable, medicos, excelente",20,POS
-2,"turno, turnos, turno celular, celular, turno web",11,POS
-3,"comida, internacion, rica, comida rica, comida internacion",9,POS
-4,"enfermeras, enfermeria, enfermera, enfermeros, equipo enfermeria",12,POS
+-1,"camilla, limpieza, paciente, atiende, llevar",32,NEU
+0,"atendieron, nadie, atender, atendieron rapido, respondieron",14,NEU
+1,"espontanea, demanda espontanea, demanda, esperando, atendieron",20,NEU
+2,"cirugia, salio cirugia, salio, consulta, cirugia ambulatoria",13,NEU
+3,"medico, especialista, medicos, clinica, pido",7,NEU
+4,"turno, saque, saque turno, turno web, web",14,NEU
+5,"estacionamiento, entrada, cerca, auto, cerca entrada",11,NEU
+6,"enfermeria, enfermeras, enfermeria tarde, turno horario, poner inyecciones",5,NEU
+7,"resultados, resultados laboratorio, analisis, laboratorio, semanas",14,NEU
+8,"farmacia, tarde, medicacion, abre, receta",12,NEU
+9,"edificio, remodelando, salas recuperacion, remodelando ala, norte",3,NEU
+10,"consultorios, cuanto, baja, planta baja, planta",7,NEU
+11,"cardiologia, turnos, sacar, sacar turno, sesiones kinesiologia",6,NEU
+12,"obra, obra social, social, obras sociales, sociales",7,NEU
+13,"vacuna, vacunatorio, enfermera, vacuna vacunatorio, enfermeria",6,NEU
+14,"estudio materiales, estudio, materiales, limpios, siempre",1,NEU
+-1,"sala espera, vacunatorio, sala, rapido, espera",14,POS
+0,"sangre doliera, orientaron, orientaron bien, explico paciencia, doliera",6,POS
+1,"espontanea, demanda espontanea, demanda, atendieron, pesar",12,POS
+2,"cirugia, cirugia ambulatoria, ambulatoria, tratamiento gracias, gracias",12,POS
+3,"excelente, medico, buena, doctor, atencion",17,POS
+4,"turno, turnos, turno celular, celular, web",11,POS
 5,"estacionamiento, facil llegar, buen, llegar, facil",7,POS
-6,"resultados, laboratorio, rapido, resultados laboratorio, analisis",5,POS
-7,"farmacia, farmacia hospital, agil entrega, amable gente, medicamentos gratis",4,POS
-8,"limpito, limpito impecable, perdi, perdi manana, limpio",3,POS
-9,"comodas, habitaciones, amplias, edificio, aire",7,POS
-10,"ordenado, ordenado sector, administrativo, sector, limpio",6,POS
-11,"vida papa, vida, salvarle, salvarle vida, medico salvarle",1,POS
-12,"habitaciones, banos, impecable limpieza, limpias, habitaciones banos",3,POS
-13,"social, obra social, obra, tramite obra, tramites obra",3,POS
+6,"enfermeras, enfermeria, genia, equipo enfermeria, equipo",11,POS
+7,"resultados, laboratorio, rapido, resultados laboratorio, analisis",6,POS
+8,"farmacia, farmacia hospital, agil entrega, dieron medicamentos, medicamentos gratis",4,POS
+9,"comodas, buena, edificio, salas, calefaccion",5,POS
+10,"consultorios, ordenado, ordenado sector, administrativo, limpio",7,POS
+11,"turno traumatologo, loteria, loteria conseguir, ganar, facil ganar",1,POS
+12,"obra, obra social, social, social ayudan, tramites obra",3,POS
+13,"vacunatorio vacunaron, vacunaron, vacunaron hija, manana dulce, hija cuidado",2,POS
+14,"limpios, siempre, siempre sonrisa, siempre limpios, banos siempre",5,POS
+-1,"banos, espera, camilla, admision, veinte",33,NEG
+0,"nadie, cobraron, respondieron, atender, mesa",32,NEG
+1,"espontanea, demanda espontanea, demanda, horas, espera demanda",17,NEG
+2,"cirugia, cirugia ambulatoria, ambulatoria, operacion, suspendieron",16,NEG
+3,"medico, medicos, doctor, medico demanda, residente",16,NEG
+4,"turno, sacar turno, sacar, turnos, telefono",11,NEG
+5,"ruedas, estacionamiento, estacionar, silla ruedas, silla",10,NEG
+6,"enfermeria, enfermeras, personal enfermeria, aparecian, personal",12,NEG
+7,"resultados, sacarme sangre, sangre, sacarme, veces",7,NEG
+8,"farmacia, farmacia hospital, hospital, medicacion, medicacion farmacia",7,NEG
+9,"aire, subir escalera, rotos, roto, acondicionado",14,NEG
+10,"consultorio, consultorio sucio, sucio, sucio entramos, suciedad sala",6,NEG
+11,"espera, tiempo espera, minutos, tiempo, kinesiologia",9,NEG
+12,"obra, obra social, social, cubria, social cubria",4,NEG
+13,"enfermera, vacunatorio, enfermera manana, via, turno brusca",5,NEG
+14,"rampas, restos algodon, restos, nadie limpiaba, ningun lado",7,NEG

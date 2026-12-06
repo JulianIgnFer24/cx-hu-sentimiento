@@ -76,7 +76,7 @@ class _Explainer:
                                device=model.device)
         base_id = tok.convert_tokens_to_ids(getattr(tok, f"{cfg()['ig']['baseline_token']}_token"))
         baseline = torch.where(special, ids, torch.full_like(ids, base_id))
-        a, b = (self.labels["NEG"], self.labels["POS"]) if target == "NEG-POS" else (self.labels["POS"], self.labels["NEG"])
+        a, b = (self.labels[c] for c in target.split("-"))  # "NEG-POS" = logit(NEG) − logit(POS)
         attr, delta = self.lig.attribute(
             ids, baselines=baseline, additional_forward_args=(mask, pos, a, b), n_steps=n_steps,
             internal_batch_size=cfg()["ig"]["internal_batch_size"], return_convergence_delta=True)

@@ -45,8 +45,10 @@ bertopic:
   # corrida con esta misma configuración (UMAP con random_state fijo => determinista); si se
   # cambia algo antes del Paso 6, revisar de nuevo results/etapa2/bertopic_topic_info.csv.
   fusiones:
-    - [1, 7, 9]     # tiempos de espera (atención rápida / guardia / horas y minutos)
-    - [14, 16]      # estacionamiento y accesos
+    - [6, 7]        # demanda espontánea y tiempos de espera
+    - [14, 17]      # estacionamiento y accesos
+    - [10, 12]      # trato y atención de los profesionales
+    - [3, 11]       # fragmentos sin tema claro
   outliers:
     estrategia: embeddings       # reduce_outliers por similitud con los temas
     # Umbral RELATIVO: un outlier se reasigna si su similitud con el tema más cercano es >= que

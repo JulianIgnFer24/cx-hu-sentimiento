@@ -1,0 +1,121 @@
+Loading weights:   0%|          | 0/665 [00:00<?, ?it/s]Loading weights:   0%|          | 1/665 [00:04<51:46,  4.68s/it]Loading weights:   0%|          | 2/665 [00:32<3:25:05, 18.56s/it]Loading weights:   1%|          | 5/665 [00:33<59:14,  5.39s/it]  Loading weights:   1%|          | 6/665 [00:33<44:56,  4.09s/it]Loading weights:   1%|          | 7/665 [00:34<33:45,  3.08s/it]Loading weights:   3%|▎         | 18/665 [00:34<06:30,  1.66it/s]Loading weights:   3%|▎         | 22/665 [00:34<04:50,  2.21it/s]Loading weights:   4%|▍         | 25/665 [00:34<03:57,  2.69it/s]Loading weights:   5%|▌         | 36/665 [00:34<01:46,  5.88it/s]Loading weights:   6%|▌         | 41/665 [00:35<01:25,  7.27it/s]Loading weights:   9%|▊         | 57/665 [00:35<00:40, 15.07it/s]Loading weights:  11%|█         | 74/665 [00:35<00:23, 25.15it/s]Loading weights:  13%|█▎        | 86/665 [00:35<00:17, 33.28it/s]Loading weights:  14%|█▍        | 96/665 [00:35<00:16, 34.50it/s]Loading weights:  16%|█▌        | 104/665 [00:35<00:14, 37.74it/s]Loading weights:  17%|█▋        | 111/665 [00:36<00:19, 28.94it/s]Loading weights:  19%|█▊        | 124/665 [00:36<00:14, 36.45it/s]Loading weights:  20%|█▉        | 130/665 [00:36<00:17, 31.20it/s]Loading weights:  21%|██        | 137/665 [00:37<00:14, 35.69it/s]Loading weights:  22%|██▏       | 143/665 [00:37<00:22, 23.52it/s]Loading weights:  23%|██▎       | 154/665 [00:37<00:15, 33.35it/s]Loading weights:  24%|██▍       | 160/665 [00:38<00:22, 22.00it/s]Loading weights:  26%|██▋       | 175/665 [00:38<00:19, 25.20it/s]Loading weights:  27%|██▋       | 180/665 [00:39<00:26, 18.24it/s]Loading weights:  28%|██▊       | 188/665 [00:39<00:21, 22.41it/s]Loading weights:  29%|██▉       | 192/665 [00:39<00:23, 19.79it/s]Loading weights:  29%|██▉       | 195/665 [00:40<00:37, 12.63it/s]Loading weights:  31%|███       | 203/665 [00:40<00:27, 16.83it/s]Loading weights:  31%|███       | 206/665 [00:40<00:26, 17.44it/s]Loading weights:  31%|███▏      | 209/665 [00:41<00:30, 15.15it/s]Loading weights:  32%|███▏      | 212/665 [00:41<00:44, 10.17it/s]Loading weights:  33%|███▎      | 222/665 [00:42<00:24, 18.05it/s]Loading weights:  34%|███▍      | 226/665 [00:42<00:25, 17.27it/s]Loading weights:  34%|███▍      | 229/665 [00:42<00:29, 14.61it/s]Loading weights:  37%|███▋      | 243/665 [00:42<00:17, 24.33it/s]Loading weights:  37%|███▋      | 247/665 [00:43<00:19, 21.17it/s]Loading weights:  39%|███▉      | 260/665 [00:43<00:13, 30.47it/s]Loading weights:  40%|███▉      | 264/665 [00:43<00:18, 21.53it/s]Loading weights:  42%|████▏     | 277/665 [00:44<00:12, 30.37it/s]Loading weights:  42%|████▏     | 281/665 [00:44<00:17, 22.58it/s]Loading weights:  44%|████▍     | 294/665 [00:44<00:11, 30.97it/s]Loading weights:  45%|████▍     | 298/665 [00:45<00:16, 22.68it/s]Loading weights:  46%|████▌     | 307/665 [00:45<00:12, 29.53it/s]Loading weights:  47%|████▋     | 312/665 [00:45<00:13, 25.24it/s]Loading weights:  48%|████▊     | 316/665 [00:45<00:15, 22.69it/s]Loading weights:  49%|████▉     | 328/665 [00:45<00:10, 31.49it/s]Loading weights:  50%|████▉     | 332/665 [00:46<00:13, 24.45it/s]Loading weights:  52%|█████▏    | 345/665 [00:46<00:09, 32.57it/s]Loading weights:  52%|█████▏    | 349/665 [00:46<00:13, 24.23it/s]Loading weights:  54%|█████▍    | 362/665 [00:47<00:12, 23.69it/s]Loading weights:  55%|█████▍    | 365/665 [00:47<00:15, 19.78it/s]Loading weights:  56%|█████▌    | 373/665 [00:47<00:11, 25.16it/s]Loading weights:  57%|█████▋    | 379/665 [00:48<00:11, 25.77it/s]Loading weights:  58%|█████▊    | 383/665 [00:48<00:15, 18.04it/s]Loading weights:  59%|█████▉    | 392/665 [00:48<00:11, 24.28it/s]Loading weights:  60%|█████▉    | 396/665 [00:49<00:11, 24.00it/s]Loading weights:  60%|██████    | 400/665 [00:49<00:14, 18.21it/s]Loading weights:  62%|██████▏   | 409/665 [00:49<00:11, 22.92it/s]Loading weights:  62%|██████▏   | 413/665 [00:49<00:11, 21.65it/s]Loading weights:  63%|██████▎   | 416/665 [00:50<00:15, 16.07it/s]Loading weights:  64%|██████▍   | 427/665 [00:50<00:11, 20.61it/s]Loading weights:  65%|██████▍   | 430/665 [00:51<00:14, 15.67it/s]Loading weights:  66%|██████▋   | 441/665 [00:51<00:10, 21.04it/s]Loading weights:  67%|██████▋   | 444/665 [00:52<00:16, 13.76it/s]Loading weights:  68%|██████▊   | 452/665 [00:52<00:10, 19.56it/s]Loading weights:  69%|██████▊   | 456/665 [00:52<00:17, 12.23it/s]Loading weights:  69%|██████▉   | 459/665 [00:53<00:16, 12.73it/s]Loading weights:  70%|██████▉   | 464/665 [00:53<00:13, 14.69it/s]Loading weights:  71%|███████   | 469/665 [00:53<00:14, 13.53it/s]Loading weights:  71%|███████   | 471/665 [00:54<00:19,  9.74it/s]Loading weights:  72%|███████▏  | 478/665 [00:54<00:13, 13.91it/s]Loading weights:  73%|███████▎  | 483/665 [00:55<00:15, 11.93it/s]Loading weights:  73%|███████▎  | 485/665 [00:55<00:19,  9.46it/s]Loading weights:  74%|███████▍  | 494/665 [00:55<00:10, 16.14it/s]Loading weights:  75%|███████▍  | 497/665 [00:55<00:10, 16.14it/s]Loading weights:  75%|███████▌  | 500/665 [00:56<00:12, 13.70it/s]Loading weights:  77%|███████▋  | 511/665 [00:56<00:07, 21.73it/s]Loading weights:  77%|███████▋  | 514/665 [00:56<00:08, 16.91it/s]Loading weights:  79%|███████▉  | 525/665 [00:57<00:05, 23.92it/s]Loading weights:  79%|███████▉  | 528/665 [00:57<00:07, 18.92it/s]Loading weights:  81%|████████  | 539/665 [00:57<00:04, 25.64it/s]Loading weights:  82%|████████▏ | 542/665 [00:58<00:06, 20.33it/s]Loading weights:  83%|████████▎ | 553/665 [00:58<00:04, 26.48it/s]Loading weights:  84%|████████▎ | 556/665 [00:58<00:05, 20.71it/s]Loading weights:  85%|████████▌ | 567/665 [00:58<00:03, 27.21it/s]Loading weights:  86%|████████▌ | 571/665 [00:59<00:04, 22.12it/s]Loading weights:  87%|████████▋ | 578/665 [00:59<00:03, 27.10it/s]Loading weights:  88%|████████▊ | 582/665 [00:59<00:03, 21.62it/s]Loading weights:  88%|████████▊ | 585/665 [01:00<00:04, 16.05it/s]Loading weights:  89%|████████▉ | 592/665 [01:00<00:03, 20.41it/s]Loading weights:  89%|████████▉ | 595/665 [01:00<00:04, 16.93it/s]Loading weights:  90%|████████▉ | 598/665 [01:01<00:07,  9.22it/s]Loading weights:  91%|█████████ | 606/665 [01:01<00:04, 14.47it/s]Loading weights:  92%|█████████▏| 609/665 [01:01<00:04, 12.15it/s]Loading weights:  92%|█████████▏| 612/665 [01:02<00:05,  9.31it/s]Loading weights:  93%|█████████▎| 620/665 [01:02<00:02, 15.09it/s]Loading weights:  94%|█████████▎| 623/665 [01:02<00:02, 14.14it/s]Loading weights:  94%|█████████▍| 626/665 [01:03<00:03, 11.65it/s]Loading weights:  96%|█████████▌| 637/665 [01:03<00:01, 19.14it/s]Loading weights:  96%|█████████▌| 640/665 [01:04<00:01, 15.03it/s]Loading weights:  98%|█████████▊| 651/665 [01:04<00:00, 22.07it/s]Loading weights:  98%|█████████▊| 654/665 [01:04<00:00, 17.97it/s]Loading weights: 100%|█████████▉| 662/665 [01:04<00:00, 24.15it/s]Loading weights: 100%|██████████| 665/665 [01:04<00:00, 10.24it/s]
+[transformers] [1mGemma4ForCausalLM LOAD REPORT[0m from: /home/julian/Documentos/juli/chamba/hu/CX-HU/models/gemma-4-e4b-it
+Key                                                                          | Status     |  | 
+-----------------------------------------------------------------------------+------------+--+-
+model.audio_tower.layers.{0...11}.lconv1d.linear_start.linear.weight         | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.q_proj.input_max                 | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.v_proj.input_max                 | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.norm_out.weight                            | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.ffw_layer_2.input_min        | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.q_norm.weight           | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.up_proj.linear.weight         | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.linear_end.input_min               | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.post_layer_norm.weight       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.k_proj.output_min                | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.v_proj.input_min        | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.linear_end.output_max              | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.pre_layer_norm.weight              | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.v_proj.input_max        | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.gate_proj.output_max          | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.ffw_layer_2.linear.weight    | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.down_proj.linear.weight       | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.post_feedforward_layernorm.weight | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.ffw_layer_1.output_max       | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.q_proj.linear.weight    | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.up_proj.input_max             | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.ffw_layer_1.output_min       | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.q_proj.input_max        | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.up_proj.output_min            | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.v_proj.output_min       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.v_proj.input_min                 | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.k_proj.output_max                | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.ffw_layer_1.input_min        | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.post_attention_layernorm.weight   | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.o_proj.linear.weight    | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.k_norm.weight           | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.ffw_layer_2.output_max       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.ffw_layer_2.output_min       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.depthwise_conv1d.weight            | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.post.output_min                  | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.q_proj.output_max                | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.per_dim_scale                    | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.v_proj.linear.weight             | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.k_proj.input_max                 | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.q_proj.output_max       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.post_layer_norm.weight       | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.down_proj.output_min          | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.o_proj.output_min       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.ffw_layer_1.output_min       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.v_proj.output_min                | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.linear_start.output_min            | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.k_proj.input_max        | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.pre_layer_norm.weight        | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.up_proj.input_min             | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.o_proj.input_min        | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.down_proj.input_max           | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.q_proj.input_min        | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.ffw_layer_1.input_max        | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.gate_proj.output_min          | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.gate_proj.input_max           | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.q_proj.output_min       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.post.input_min                   | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.conv_norm.weight                   | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.q_proj.input_min                 | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.gate_proj.linear.weight       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.ffw_layer_2.output_max       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.ffw_layer_1.output_max       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.k_proj.linear.weight             | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.v_proj.output_max                | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.post.linear.weight               | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.down_proj.input_min           | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.linear_start.input_max             | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.linear_end.input_max               | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.post.input_max                   | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.linear_end.output_min              | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.k_proj.output_max       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.ffw_layer_2.linear.weight    | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.k_proj.linear.weight    | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.up_proj.output_max            | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.ffw_layer_1.linear.weight    | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.post.output_max                  | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.v_proj.output_max       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.ffw_layer_1.input_min        | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.linear_start.input_min             | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.q_proj.linear.weight             | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.ffw_layer_2.input_min        | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.input_layernorm.weight            | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.ffw_layer_2.output_min       | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward2.ffw_layer_2.input_max        | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.norm_pre_attn.weight                       | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.v_proj.linear.weight    | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.ffw_layer_1.linear.weight    | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.ffw_layer_1.input_max        | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.ffw_layer_2.input_max        | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.k_proj.input_min                 | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.pre_feedforward_layernorm.weight  | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.feed_forward1.pre_layer_norm.weight        | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.linear_start.output_max            | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.o_proj.input_max        | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.down_proj.output_max          | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.k_proj.input_min        | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.o_proj.output_max       | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.mlp.gate_proj.input_min           | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.norm_post_attn.weight                      | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.q_proj.output_min                | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.self_attn.relative_k_proj.weight           | UNEXPECTED |  | 
+model.audio_tower.subsample_conv_projection.layer1.norm.weight               | UNEXPECTED |  | 
+model.audio_tower.subsample_conv_projection.layer1.conv.weight               | UNEXPECTED |  | 
+model.audio_tower.layers.{0...11}.lconv1d.linear_end.linear.weight           | UNEXPECTED |  | 
+model.vision_tower.encoder.layers.{0...15}.self_attn.k_proj.output_min       | UNEXPECTED |  | 
+model.vision_tower.patch_embedder.position_embedding_table                   | UNEXPECTED |  | 
+model.embed_vision.embedding_projection.weight                               | UNEXPECTED |  | 
+model.vision_tower.patch_embedder.input_proj.weight                          | UNEXPECTED |  | 
+model.audio_tower.subsample_conv_projection.input_proj_linear.weight         | UNEXPECTED |  | 
+model.audio_tower.output_proj.weight                                         | UNEXPECTED |  | 
+model.audio_tower.output_proj.bias                                           | UNEXPECTED |  | 
+model.audio_tower.subsample_conv_projection.layer0.norm.weight               | UNEXPECTED |  | 
+model.embed_audio.embedding_projection.weight                                | UNEXPECTED |  | 
+model.audio_tower.subsample_conv_projection.layer0.conv.weight               | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.

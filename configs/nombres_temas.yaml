@@ -5,17 +5,18 @@
 # revisado: false = propuesto por el asistente (Claude), FALTA revisión humana.
 # Los ids corresponden a la corrida con configs/temas.yaml actual (UMAP con random_state fijo).
 temas:
-  0:  {nombre: "Tiempos de espera", revisado: false}
-  1:  {nombre: "Atención médica", revisado: false}
-  2:  {nombre: "Turnos", revisado: false}
-  3:  {nombre: "Internación y comida", revisado: false, nota: "mezcla trámites de internación, comida y algo de limpieza"}
-  4:  {nombre: "Enfermería", revisado: false}
-  5:  {nombre: "Estacionamiento y accesos", revisado: false}
-  6:  {nombre: "Estudios y resultados", revisado: false}
-  7:  {nombre: "Farmacia y medicación", revisado: false}
-  8:  {nombre: "Fragmentos sin tema claro", revisado: false, nota: "frases sueltas con negación ('nadie aparece', 'después se corta'); candidato a descartar o reasignar"}
-  9:  {nombre: "Instalaciones y comodidad", revisado: false}
-  10: {nombre: "Administración y espacios comunes", revisado: false, nota: "tema mixto"}
-  11: {nombre: "Cuidado de familiares", revisado: false, nota: "lo agrupa la mención a familiares (mi papá, mi mamá); mezcla temas"}
-  12: {nombre: "Limpieza", revisado: false}
-  13: {nombre: "Obras sociales y cobertura", revisado: false}
+  0: {nombre: "Fragmentos sin tema claro", revisado: false, nota: "frases sueltas; candidato a descartar"}
+  1: {nombre: "Demanda espontánea y espera", revisado: false}
+  2: {nombre: "Cirugía ambulatoria e información", revisado: false, nota: "mezcla cirugía con explicaciones al paciente y algo de espera"}
+  3: {nombre: "Atención profesional", revisado: false, nota: "médicos, odontología y kinesiología"}
+  4: {nombre: "Turnos", revisado: false}
+  5: {nombre: "Estacionamiento y accesos", revisado: false}
+  6: {nombre: "Enfermería", revisado: false}
+  7: {nombre: "Estudios y resultados", revisado: false}
+  8: {nombre: "Farmacia y medicación", revisado: false}
+  9: {nombre: "Instalaciones y comodidad", revisado: false}
+  10: {nombre: "Consultorios y administración", revisado: false, nota: "tema mixto"}
+  11: {nombre: "Acceso a especialistas", revisado: false, nota: "mezcla espera, turnos y sesiones"}
+  12: {nombre: "Obras sociales y cobertura", revisado: false}
+  13: {nombre: "Vacunatorio y prácticas de enfermería", revisado: false}
+  14: {nombre: "Limpieza", revisado: false, nota: "incluye fragmentos ajenos"}
