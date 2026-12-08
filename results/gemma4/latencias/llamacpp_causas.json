@@ -1,0 +1,293 @@
+{
+ "motor": "llama.cpp (CUDA, sm_120) · GGUF Q4_K_M convertido desde models/gemma-4-e4b-it",
+ "n": 19,
+ "segundos_por_comentario": {
+  "media": 7.5,
+  "mediana": 6.9,
+  "min": 3.86,
+  "max": 16.89
+ },
+ "tokens_por_segundo_generacion": 94.6,
+ "tokens_por_segundo_aprox": 81.4,
+ "comentarios_con_reintento": 1,
+ "validos": 18,
+ "por_comentario": [
+  {
+   "i": 1,
+   "s": 7.14,
+   "int": 1,
+   "tok": 659,
+   "valido": true,
+   "menciones": [
+    [
+     "atencion_personal",
+     "POS"
+    ],
+    [
+     "limpieza_establecimiento",
+     "NEG"
+    ]
+   ],
+   "texto": "Me atendieron super bien, pero la limpieza del lugar estaba horrible"
+  },
+  {
+   "i": 2,
+   "s": 7.32,
+   "int": 1,
+   "tok": 672,
+   "valido": true,
+   "menciones": [
+    [
+     "tiempo_espera",
+     "NEG"
+    ],
+    [
+     "atencion_personal",
+     "POS"
+    ]
+   ],
+   "texto": "Esperé casi tres horas en la guardia para que me atiendan, pero el méd"
+  },
+  {
+   "i": 3,
+   "s": 4.02,
+   "int": 1,
+   "tok": 339,
+   "valido": true,
+   "menciones": [
+    [
+     "atencion_personal",
+     "POS"
+    ]
+   ],
+   "texto": "La enfermera de la noche fue un amor, siempre atenta cuando la llamaba"
+  },
+  {
+   "i": 4,
+   "s": 3.86,
+   "int": 1,
+   "tok": 348,
+   "valido": true,
+   "menciones": [
+    [
+     "limpieza_establecimiento",
+     "NEG"
+    ]
+   ],
+   "texto": "El baño de la habitación estaba sucio y no había papel en todo el día."
+  },
+  {
+   "i": 5,
+   "s": 3.9,
+   "int": 1,
+   "tok": 350,
+   "valido": true,
+   "menciones": [
+    [
+     "obtencion_cita",
+     "NEG"
+    ]
+   ],
+   "texto": "Conseguir un turno con traumatología es imposible, nunca atienden el t"
+  },
+  {
+   "i": 6,
+   "s": 8.13,
+   "int": 1,
+   "tok": 727,
+   "valido": true,
+   "menciones": [
+    [
+     "calidad_alimento",
+     "NEG"
+    ],
+    [
+     "tiempo_espera",
+     "NEG"
+    ]
+   ],
+   "texto": "La comida llegó fría y tardaron mucho en traerla."
+  },
+  {
+   "i": 7,
+   "s": 4.26,
+   "int": 1,
+   "tok": 382,
+   "valido": true,
+   "menciones": [
+    [
+     "atencion_personal",
+     "POS"
+    ]
+   ],
+   "texto": "Excelente atención en cardiología, el doctor me explicó todo con pacie"
+  },
+  {
+   "i": 8,
+   "s": 8.22,
+   "int": 1,
+   "tok": 757,
+   "valido": true,
+   "menciones": [
+    [
+     "atencion_personal",
+     "POS"
+    ],
+    [
+     "limpieza_establecimiento",
+     "NEG"
+    ]
+   ],
+   "texto": "La atencion fue excelente, la limpieza estaba muy mal"
+  },
+  {
+   "i": 9,
+   "s": 4.48,
+   "int": 1,
+   "tok": 403,
+   "valido": true,
+   "menciones": [
+    [
+     "limpieza_establecimiento",
+     "NEG"
+    ]
+   ],
+   "texto": "habia caca de perro en la sala de espera"
+  },
+  {
+   "i": 10,
+   "s": 5.11,
+   "int": 1,
+   "tok": 446,
+   "valido": true,
+   "menciones": [
+    [
+     "problemas_tecnicos_contenido",
+     "NEG"
+    ]
+   ],
+   "texto": "Teníamos otro genial pero mi móvil decide que el vídeo se suba mal par"
+  },
+  {
+   "i": 11,
+   "s": 6.02,
+   "int": 1,
+   "tok": 536,
+   "valido": true,
+   "menciones": [
+    [
+     "cuidados_piel",
+     "NEU"
+    ]
+   ],
+   "texto": "Cuidando mi cachete derecho para que ne salga un grano en el izquierdo"
+  },
+  {
+   "i": 12,
+   "s": 5.44,
+   "int": 1,
+   "tok": 487,
+   "valido": true,
+   "menciones": [
+    [
+     "atencion_personal",
+     "POS"
+    ]
+   ],
+   "texto": "@user definitivamente haberla fastidiado, es un tio super agradable y "
+  },
+  {
+   "i": 13,
+   "s": 6.32,
+   "int": 1,
+   "tok": 557,
+   "valido": true,
+   "menciones": [
+    [
+     "satisfaccion_general",
+     "NEG"
+    ]
+   ],
+   "texto": "lo he puntuado con 3.5 estrellas y me ha dolido bc tenía expectativas "
+  },
+  {
+   "i": 14,
+   "s": 6.93,
+   "int": 1,
+   "tok": 613,
+   "valido": true,
+   "menciones": [
+    [
+     "estado_salud_paciente",
+     "NEU"
+    ]
+   ],
+   "texto": "@user yo amenecí mal y estaba en el hospital u.u pero ya estoy regresa"
+  },
+  {
+   "i": 15,
+   "s": 9.34,
+   "int": 1,
+   "tok": 722,
+   "valido": true,
+   "menciones": [
+    [
+     "cambios_peso_corporal",
+     "NEU"
+    ]
+   ],
+   "texto": "recuerdo que hace 20 kilos decía \"csm, quiero engordar\" 20 kilos despu"
+  },
+  {
+   "i": 16,
+   "s": 10.74,
+   "int": 1,
+   "tok": 713,
+   "valido": true,
+   "menciones": [
+    [
+     "contenido_general",
+     "NEU"
+    ]
+   ],
+   "texto": "@user @user si para ti que le vaticina al club 2 o 3 años no son malas"
+  },
+  {
+   "i": 17,
+   "s": 16.66,
+   "int": 2,
+   "tok": 1529,
+   "valido": false,
+   "menciones": [],
+   "texto": "Vine en bici a un curso de mi chamba en San Isidro. Genial...!! Solo m"
+  },
+  {
+   "i": 18,
+   "s": 16.89,
+   "int": 1,
+   "tok": 669,
+   "valido": true,
+   "menciones": [
+    [
+     "contenido_general",
+     "NEU"
+    ]
+   ],
+   "texto": "El que se suba a mi auto sería feliz si le gusta la música pop a todo "
+  },
+  {
+   "i": 19,
+   "s": 8.13,
+   "int": 1,
+   "tok": 724,
+   "valido": true,
+   "menciones": [
+    [
+     "contenido_general",
+     "NEU"
+    ]
+   ],
+   "texto": "Y algunos escarchados me falta un rosado, un morado, un celeste, un vi"
+  }
+ ]
+}

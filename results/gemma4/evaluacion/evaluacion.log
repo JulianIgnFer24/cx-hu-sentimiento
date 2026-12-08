@@ -1,0 +1,271 @@
+=== causas 11:42:58
+[1/120] cardiff  aplica=False []
+[2/120] hospital aplica=True ['privacidad_conversaciones_personal']
+[3/120] cardiff  aplica=False []
+[4/120] cardiff  aplica=False []
+[5/120] hospital aplica=True ['medicacion_dispensada', 'seguimiento_de_errores']
+[6/120] hospital aplica=True ['calidad_explicacion_medica']
+[7/120] hospital aplica=True ['calidad_explicacion_medica']
+[8/120] cardiff  aplica=False []
+[9/120] cardiff  aplica=False []
+[10/120] cardiff  aplica=False []
+[11/120] cardiff  aplica=False []
+[12/120] cardiff  aplica=False []
+[13/120] cardiff  aplica=False []
+[14/120] cardiff  aplica=False []
+[15/120] cardiff  aplica=False []
+[16/120] hospital aplica=True ['gestion_turnos_citas', 'atencion_personal', 'tiempo_espera']
+[17/120] hospital aplica=True ['ambiente_instalaciones']
+[18/120] hospital aplica=True ['costo_y_cobertura_servicios']
+[19/120] hospital aplica=None []
+[20/120] hospital aplica=True ['ambiente_instalaciones', 'atencion_personal']
+[21/120] cardiff  aplica=False []
+[22/120] hospital aplica=True ['costo_y_cobertura_servicios']
+[23/120] hospital aplica=True ['ambiente_instalaciones']
+[24/120] cardiff  aplica=False []
+[25/120] cardiff  aplica=False []
+[26/120] cardiff  aplica=False []
+[27/120] cardiff  aplica=False []
+[28/120] hospital aplica=True ['ambiente_instalaciones']
+[29/120] hospital aplica=None []
+[30/120] cardiff  aplica=False []
+[31/120] hospital aplica=True ['atencion_personal', 'ambiente_instalaciones']
+[32/120] hospital aplica=True ['atencion_personal']
+[33/120] cardiff  aplica=False []
+[34/120] hospital aplica=True ['gestion_turnos_citas']
+[35/120] cardiff  aplica=False []
+[36/120] cardiff  aplica=False []
+[37/120] hospital aplica=True ['ubicacion_servicios_hospitalarios']
+[38/120] hospital aplica=None []
+[39/120] cardiff  aplica=False []
+[40/120] cardiff  aplica=True ['ambiente_instalaciones']
+[41/120] hospital aplica=True ['ambiente_instalaciones']
+[42/120] hospital aplica=None []
+[43/120] cardiff  aplica=False []
+[44/120] hospital aplica=True ['ambiente_instalaciones', 'calidad_alimentacion_servida']
+[45/120] cardiff  aplica=False []
+[46/120] cardiff  aplica=False []
+[47/120] hospital aplica=True ['atencion_personal']
+[48/120] cardiff  aplica=False []
+[49/120] cardiff  aplica=False []
+[50/120] hospital aplica=True ['gestion_turnos_citas']
+[51/120] hospital aplica=True ['tiempo_espera', 'atencion_personal']
+[52/120] hospital aplica=True ['atencion_personal']
+[53/120] cardiff  aplica=False []
+[54/120] cardiff  aplica=False []
+[55/120] cardiff  aplica=False []
+[56/120] hospital aplica=True ['ambiente_instalaciones']
+[57/120] cardiff  aplica=True ['claridad_instrucciones_proceso']
+[58/120] cardiff  aplica=False []
+[59/120] hospital aplica=True ['canal_entrega_resultados']
+[60/120] cardiff  aplica=False []
+[61/120] hospital aplica=True ['politica_visitas_familiares']
+[62/120] hospital aplica=True ['costo_y_cobertura_servicios']
+[63/120] cardiff  aplica=False []
+[64/120] cardiff  aplica=False []
+[65/120] cardiff  aplica=False []
+[66/120] cardiff  aplica=False []
+[67/120] cardiff  aplica=False []
+[68/120] hospital aplica=True ['ambiente_instalaciones']
+[69/120] cardiff  aplica=False []
+[70/120] cardiff  aplica=False []
+[71/120] hospital aplica=True ['gestion_turnos_citas']
+[72/120] cardiff  aplica=False []
+[73/120] cardiff  aplica=False []
+[74/120] cardiff  aplica=False []
+[75/120] hospital aplica=None []
+[76/120] cardiff  aplica=False []
+[77/120] hospital aplica=True ['gestion_turnos_citas']
+[78/120] cardiff  aplica=False []
+[79/120] hospital aplica=True ['politica_visitas_familiares']
+[80/120] cardiff  aplica=False []
+[81/120] cardiff  aplica=False []
+[82/120] cardiff  aplica=False []
+[83/120] hospital aplica=None []
+[84/120] cardiff  aplica=False []
+[85/120] hospital aplica=True ['ambiente_instalaciones']
+[86/120] cardiff  aplica=False []
+[87/120] hospital aplica=None []
+[88/120] hospital aplica=True ['atencion_personal']
+[89/120] hospital aplica=True ['atencion_personal']
+[90/120] hospital aplica=True ['ambiente_instalaciones']
+[91/120] cardiff  aplica=False []
+[92/120] hospital aplica=True ['tiempo_espera']
+[93/120] cardiff  aplica=None []
+[94/120] hospital aplica=None []
+[95/120] hospital aplica=True ['ambiente_instalaciones']
+[96/120] hospital aplica=None []
+[97/120] cardiff  aplica=False []
+[98/120] cardiff  aplica=False []
+[99/120] cardiff  aplica=False []
+[100/120] hospital aplica=None []
+[101/120] cardiff  aplica=True ['calidad_explicacion_medica']
+[102/120] hospital aplica=True ['atencion_personal']
+[103/120] hospital aplica=None []
+[104/120] hospital aplica=None []
+[105/120] hospital aplica=True ['claridad_instrucciones_proceso']
+[106/120] hospital aplica=None []
+[107/120] hospital aplica=None []
+[108/120] hospital aplica=True ['ubicacion_servicios_hospitalarios']
+[109/120] cardiff  aplica=False []
+[110/120] cardiff  aplica=False []
+[111/120] hospital aplica=True ['seguimiento_de_errores']
+[112/120] hospital aplica=True ['costo_y_cobertura_servicios']
+[113/120] hospital aplica=None []
+[114/120] hospital aplica=None []
+[115/120] cardiff  aplica=False []
+[116/120] hospital aplica=None []
+[117/120] hospital aplica=None []
+[118/120] hospital aplica=None []
+[119/120] hospital aplica=None []
+[120/120] cardiff  aplica=False []
+{
+ "umbral": 0.92,
+ "motor": "llama.cpp",
+ "cardiff": {
+  "n": 60,
+  "pasan_validacion": 59,
+  "en_revision": 1,
+  "reintentos_usados": 1,
+  "sobre_el_hospital": 3,
+  "no_aplica": 56,
+  "comentarios_con_menciones": 3,
+  "menciones": 3,
+  "origen": {
+   "existente": 2,
+   "nueva": 1,
+   "fusionada": 0
+  },
+  "coherencia_ig_causas": {
+   "n": 3,
+   "pct": 0.3333333333333333
+  }
+ },
+ "hospital_sintetico": {
+  "n": 60,
+  "pasan_validacion": 40,
+  "en_revision": 20,
+  "reintentos_usados": 21,
+  "sobre_el_hospital": 40,
+  "no_aplica": 0,
+  "comentarios_con_menciones": 40,
+  "menciones": 47,
+  "origen": {
+   "existente": 33,
+   "nueva": 13,
+   "fusionada": 1
+  },
+  "coherencia_ig_causas": {
+   "n": 40,
+   "pct": 0.875
+  },
+  "sentimiento_vs_generador": {
+   "accuracy": 0.95,
+   "f1_macro": 0.9499687304565354,
+   "matriz (filas esperado NEG/NEU/POS)": [
+    [
+     19,
+     1,
+     0
+    ],
+    [
+     2,
+     18,
+     0
+    ],
+    [
+     0,
+     0,
+     20
+    ]
+   ]
+  },
+  "aspectos": {
+   "esperados": 92,
+   "detectados_en_validos": 47,
+   "esperados_en_validos": 57,
+   "multi_aspecto_esperados": 32,
+   "multi_aspecto_detectados": 6,
+   "multi_polaridad_detectados": 3
+  }
+ },
+ "temas_finales": 14,
+ "temas": [
+  "ambiente_instalaciones",
+  "atencion_personal",
+  "calidad_alimentacion_servida",
+  "calidad_explicacion_medica",
+  "canal_entrega_resultados",
+  "claridad_instrucciones_proceso",
+  "costo_y_cobertura_servicios",
+  "gestion_turnos_citas",
+  "medicacion_dispensada",
+  "politica_visitas_familiares",
+  "privacidad_conversaciones_personal",
+  "seguimiento_de_errores",
+  "tiempo_espera",
+  "ubicacion_servicios_hospitalarios"
+ ],
+ "fusiones": 1,
+ "evidencia_siempre_literal": true
+}
+=== ig 11:58:02
+=== bootstrap 11:59:41
+{
+ "f1_macro_test": {
+  "ajustado": 0.7463925659899221,
+  "referencia": 0.729728611434087,
+  "sin_ajuste": 0.6714360575859236
+ },
+ "n_boot": 10000,
+ "diferencias": {
+  "ajustado-sin_ajuste": {
+   "diferencia": 0.07495650840399848,
+   "ic95": [
+    0.04990253886402094,
+    0.10103935754524034
+   ],
+   "excluye_cero": true
+  },
+  "ajustado-referencia": {
+   "diferencia": 0.016663954555835137,
+   "ic95": [
+    0.004434495757384494,
+    0.029031899766361887
+   ],
+   "excluye_cero": true
+  },
+  "referencia-sin_ajuste": {
+   "diferencia": 0.05829255384816334,
+   "ic95": [
+    0.034166045636289694,
+    0.08277197525281568
+   ],
+   "excluye_cero": true
+  }
+ }
+}
+=== fin 12:01:05
+=== ig 12:01:22
+{
+ "n": 100,
+ "k_frac": 0.2,
+ "caida_media_top": 0.3653037512302399,
+ "caida_media_azar": 0.16003839513869025,
+ "diferencia_media": 0.2052653560915496,
+ "ic95_diferencia": [
+  0.14225144754318172,
+  0.26815392523357867
+ ],
+ "pct_comentarios_top_mayor_que_azar": 0.62,
+ "delta_convergencia": {
+  "mediana": 1.2870314121246338,
+  "p90": 4.548930501937867,
+  "max": 15.954036712646484
+ }
+}
+=== ejemplos 12:11:41
+NEU [('La', -0.23), ('enfermera', -0.43), ('de', -0.03), ('la', 0.04), ('noche', 0.14), ('fue', 0.01), ('un', -0.04), ('amor,', 0.17), ('pero', -0.04), ('el', -0.15), ('baño', 0.0), ('de', -0.09), ('la', -0.05), ('habitación', -0.43), ('estaba', -0.09), ('sucio.', -3.5)]
+NEG [('Esperé', 1.86), ('casi', 0.11), ('tres', 0.17), ('horas', 0.66), ('en', 0.28), ('la', 0.08), ('guardia', 0.18), ('y', 0.19), ('nadie', -0.05), ('me', 0.13), ('explicó', -0.06), ('nada.', 0.02)]
+POS [('Excelente', 0.1), ('el', -0.21), ('trato', -0.89), ('del', -0.45), ('cardiólogo,', -0.77), ('me', -0.49), ('explicó', -0.59), ('todo', -0.19), ('con', -0.42), ('paciencia.', 0.6)]
+=== fin2 12:13:25

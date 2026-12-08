@@ -54,7 +54,7 @@ class Gemma4Sentiment:
         ids = C.encode_prompts(self.tok, [text])[0]
         return C.pad_batch([ids], self.tok.pad_token_id)[:2]
 
-    def integrated_gradients(self, text: str, target: int | None = None, n_steps: int = 32):
+    def integrated_gradients(self, text: str, target: int | None = None, n_steps: int = 32, internal_batch_size: int = 8):
         """Atribuciones por token con LayerIntegratedGradients sobre embed_tokens.
         Línea de base: los tokens del texto reemplazados por <pad>; la plantilla se conserva.
         Nota: Gemma 4 también suma embeddings por capa calculados desde los ids; esos no se
@@ -73,7 +73,7 @@ class Gemma4Sentiment:
         lm = C.lm_of(self.model)
         lig = LayerIntegratedGradients(lambda i, a: self.forward_logits(i, a), lm.model.embed_tokens)
         attr, delta = lig.attribute(ids, baselines=base_ids, additional_forward_args=(att,), target=target,
-                                    n_steps=n_steps, internal_batch_size=8, return_convergence_delta=True)
+                                    n_steps=n_steps, internal_batch_size=internal_batch_size, return_convergence_delta=True)
         a = attr.sum(-1)[0, start: start + len(txt_ids)].float().cpu().numpy()
         toks = self.tok.convert_ids_to_tokens(txt_ids)
         return {"pred": C.ID2LABEL[pred], "target": C.ID2LABEL[target], "tokens": toks,
@@ -147,6 +147,11 @@ def validar(salida: dict, comentario: str, cands: list[dict]) -> list[str]:
     """Validaciones en código del documento de la taxonomía (no dependen del LLM)."""
     errores, ids = [], {c["id"] for c in cands}
     norm = lambda s: re.sub(r"\s+", " ", s).strip()
+    sobre = salida.get("es_sobre_el_hospital")
+    if not isinstance(sobre, bool):
+        errores.append(f"es_sobre_el_hospital debe ser true o false: {sobre!r}")
+    elif not sobre and (salida.get("menciones") or not salida.get("motivo_no_aplica")):
+        errores.append("no es sobre el hospital pero trae menciones o no explica el motivo")
     for m in salida.get("menciones", []):
         if norm(m.get("evidencia", "")) not in norm(comentario):
             errores.append(f"evidencia no literal: {m.get('evidencia')!r}")
@@ -172,15 +177,18 @@ def validar(salida: dict, comentario: str, cands: list[dict]) -> list[str]:
     return errores
 
 
-def analizar(clf: Gemma4Sentiment, tax: TaxonomiaCausas, comentario: str, reintentos: int = 1) -> dict:
-    """Sentimiento (adaptador) + causas raíz (sin adaptador) con validación y fusión."""
+def analizar(clf: Gemma4Sentiment, tax: TaxonomiaCausas, comentario: str, reintentos: int = 1, generar=None) -> dict:
+    """Sentimiento (adaptador) + causas raíz (sin adaptador) con validación y fusión.
+    `generar(system, user) -> str` permite cambiar el motor de la generación de causas (p. ej. llama.cpp);
+    por defecto es el mismo modelo de transformers con el adaptador desactivado."""
+    generar = generar or clf.generar_sin_adaptador
     sent = clf.predict([comentario])[0]
     cands = tax.candidatas(comentario)
     vis = [{k: c[k] for k in ("id", "nombre", "definicion", "ejemplos")} for c in cands]
     user = (f"<causas_candidatas>\n{json.dumps(vis, ensure_ascii=False, indent=1)}\n</causas_candidatas>\n\n"
             f"<comentario>\n{comentario}\n</comentario>")
     for intento in range(reintentos + 1):
-        crudo = clf.generar_sin_adaptador(PROMPT_CAUSAS, user)
+        crudo = generar(PROMPT_CAUSAS, user)
         try:
             salida = json.loads(crudo[crudo.index("{"): crudo.rindex("}") + 1])
             errores = validar(salida, comentario, cands)
@@ -188,7 +196,10 @@ def analizar(clf: Gemma4Sentiment, tax: TaxonomiaCausas, comentario: str, reinte
             salida, errores = None, [f"JSON inválido: {e}"]
         if not errores:
             break
+    sobre = (salida or {}).get("es_sobre_el_hospital") if not errores else None
     res = {"comentario": comentario, "sentimiento": sent, "sentimiento_llm": (salida or {}).get("sentimiento_general"),
+           # None = no se pudo decidir (la respuesta no pasó la validación); se trata como que aplica
+           "es_sobre_el_hospital": sobre, "motivo_no_aplica": (salida or {}).get("motivo_no_aplica") if sobre is False else None,
            "menciones": [], "revision": errores, "intentos": intento + 1}
     for m in (salida or {}).get("menciones", []) if not errores else []:
         if m["decision"] == "existente":
@@ -197,7 +208,8 @@ def analizar(clf: Gemma4Sentiment, tax: TaxonomiaCausas, comentario: str, reinte
         else:
             cid, como, sim = tax.incorporar(m["causa_nueva"], m["evidencia"])
         res["menciones"].append({"causa": cid, "polaridad": m["polaridad"], "evidencia": m["evidencia"],
-                                 "origen": como, "similitud": sim, "confianza": m.get("confianza")})
+                                 "origen": como, "similitud": sim, "confianza": m.get("confianza"),
+                                 "nombre_propuesto": (m.get("causa_nueva") or {}).get("nombre")})
     return res
 
 

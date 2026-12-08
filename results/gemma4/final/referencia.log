@@ -1,0 +1,12 @@
+    época 1 · loss 0.4331 · val F1 0.7210 · 187s
+    época 2 · loss 0.2344 · val F1 0.7139 · 380s
+    época 3 · loss 0.1124 · val F1 0.7191 · 557s
+referencia seed 42: val 0.7210 (época 1) · test 0.7129
+    época 1 · loss 0.4000 · val F1 0.7040 · 171s
+    época 2 · loss 0.2290 · val F1 0.7111 · 343s
+    época 3 · loss 0.0925 · val F1 0.6912 · 521s
+referencia seed 43: val 0.7111 (época 2) · test 0.7404
+    época 1 · loss 0.4301 · val F1 0.6876 · 177s
+    época 2 · loss 0.2316 · val F1 0.7195 · 354s
+    época 3 · loss 0.0947 · val F1 0.7335 · 532s
+referencia seed 44: val 0.7335 (época 3) · test 0.7359

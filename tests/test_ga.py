@@ -3,7 +3,9 @@ import math
 import random
 
 from cxhu.ga import GAConfig, GeneticAlgorithm, SearchSpace, crossover, mutate
-from cxhu.search_space import robertuito_space
+from pathlib import Path
+
+import yaml
 
 SPACE = SearchSpace.from_config({
     "lr": {"kind": "float", "low": 1e-5, "high": 1e-3, "log": True},
@@ -34,8 +36,9 @@ def test_operators_respect_ranges():
         _in_range(mutate(child, SPACE, 1.0, 0.5, rng), SPACE)
 
 
-def test_robertuito_space_ranges():
-    space = robertuito_space()
+def test_gemma4_space_ranges():
+    cfg = yaml.safe_load((Path(__file__).resolve().parents[1] / "gemma4" / "config.yaml").read_text())
+    space = SearchSpace.from_config(cfg["search_space"])
     rng = random.Random(1)
     for _ in range(500):
         g = mutate(space.sample(rng), space, 0.5, 0.2, rng)

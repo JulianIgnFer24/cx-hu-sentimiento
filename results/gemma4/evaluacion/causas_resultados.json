@@ -1,0 +1,3791 @@
+[
+ {
+  "grupo": "cardiff",
+  "texto": "Estoy demasiado perdida con todas las colaboraciones de los chicos en los eventos de año nuevo",
+  "res": {
+   "comentario": "Estoy demasiado perdida con todas las colaboraciones de los chicos en los eventos de año nuevo",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9727419018745422,
+     "NEU": 0.02725040726363659,
+     "POS": 7.66231278248597e-06
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario trata sobre colaboraciones en eventos de año nuevo y no menciona ningún aspecto relacionado con la atención, servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 30,
+  "texto": "Los médicos hablan entre ellos en el pasillo sobre los pacientes y se escucha todo. Falta privacidad en serio.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "privacidad",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Los médicos hablan entre ellos en el pasillo sobre los pacientes y se escucha todo. Falta privacidad en serio.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9990419745445251,
+     "NEU": 0.0009578421013429761,
+     "POS": 1.543448746588183e-07
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "privacidad_conversaciones_personal",
+     "polaridad": "NEG",
+     "evidencia": "Los médicos hablan entre ellos en el pasillo sobre los pacientes y se escucha todo.",
+     "origen": "nueva",
+     "similitud": 0.0,
+     "confianza": "alta",
+     "nombre_propuesto": "privacidad_conversaciones_personal"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user ¿Solo te preocupa el número de followers? Me lo imaginaba... jaja 😂 Ellos mismos piden que haga quedada",
+  "res": {
+   "comentario": "@user ¿Solo te preocupa el número de followers? Me lo imaginaba... jaja 😂 Ellos mismos piden que haga quedada",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.022381039336323738,
+     "NEU": 0.8474275469779968,
+     "POS": 0.13019141554832458
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una conversación social sobre redes sociales y no menciona ningún aspecto relacionado con la atención, servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user @user @user... ¡¡Vaya manera de empezar!! Un gran anticipo de lo que nos espera por delante esta tarde",
+  "res": {
+   "comentario": "@user @user @user... ¡¡Vaya manera de empezar!! Un gran anticipo de lo que nos espera por delante esta tarde",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.00010300152644049376,
+     "NEU": 0.03333473950624466,
+     "POS": 0.9665622115135193
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un saludo o un mensaje general sin relación con la experiencia o servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 37,
+  "texto": "Salí de la guardia con una receta que decía una cosa y la farmacia me dio otra. Nadie se hizo cargo.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "farmacia",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Salí de la guardia con una receta que decía una cosa y la farmacia me dio otra. Nadie se hizo cargo.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.993992269039154,
+     "NEU": 0.006007270887494087,
+     "POS": 4.4905397089678445e-07
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "medicacion_dispensada",
+     "polaridad": "NEG",
+     "evidencia": "Salí de la guardia con una receta que decía una cosa y la farmacia me dio otra.",
+     "origen": "nueva",
+     "similitud": 0.8489270210266113,
+     "confianza": "alta",
+     "nombre_propuesto": "medicacion_dispensada"
+    },
+    {
+     "causa": "seguimiento_de_errores",
+     "polaridad": "NEG",
+     "evidencia": "Nadie se hizo cargo.",
+     "origen": "nueva",
+     "similitud": 0.8547062873840332,
+     "confianza": "alta",
+     "nombre_propuesto": "seguimiento_de_errores"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 13,
+  "texto": "El médico de guardia nos explicó qué le pasaba a mi papá y qué iban a hacer. Muy claro y humano.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "trato de médicos",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "El médico de guardia nos explicó qué le pasaba a mi papá y qué iban a hacer. Muy claro y humano.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0007514125318266451,
+     "NEU": 0.01023315079510212,
+     "POS": 0.9890154004096985
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "calidad_explicacion_medica",
+     "polaridad": "POS",
+     "evidencia": "El médico de guardia nos explicó qué le pasaba a mi papá y qué iban a hacer. Muy claro y humano.",
+     "origen": "nueva",
+     "similitud": 0.88273686170578,
+     "confianza": "alta",
+     "nombre_propuesto": "calidad_explicacion_medica"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 5,
+  "texto": "El doctor de cardiología nos explicó todo con paciencia y con dibujitos. Muy agradecida.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "trato de médicos",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "El doctor de cardiología nos explicó todo con paciencia y con dibujitos. Muy agradecida.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0008977280231192708,
+     "NEU": 0.005319250747561455,
+     "POS": 0.9937830567359924
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "calidad_explicacion_medica",
+     "polaridad": "POS",
+     "evidencia": "El doctor de cardiología nos explicó todo con paciencia y con dibujitos.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user @user obvio. Pero sin postre al final, mucha obesidad",
+  "res": {
+   "comentario": "@user @user obvio. Pero sin postre al final, mucha obesidad",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9888273477554321,
+     "NEU": 0.011110296472907066,
+     "POS": 6.241584196686745e-05
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una opinión general sobre la dieta o alimentación, sin hacer referencia a ningún servicio, personal o instalación del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user A mi me operan el lunes las 4 y leer esto es muy poco alentador Que sigas mejor",
+  "res": {
+   "comentario": "@user A mi me operan el lunes las 4 y leer esto es muy poco alentador Que sigas mejor",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9393017292022705,
+     "NEU": 0.05962163582444191,
+     "POS": 0.0010766563937067986
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje de ánimo y no contiene ninguna opinión o experiencia sobre el hospital o sus servicios.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Y si estoy loco vas a vivir en un manicomio conmigo",
+  "res": {
+   "comentario": "Y si estoy loco vas a vivir en un manicomio conmigo",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9629683494567871,
+     "NEU": 0.0368928462266922,
+     "POS": 0.0001388248783769086
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una expresión personal y no hace referencia a ninguna experiencia, servicio o aspecto del Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user yo es que durante el verano y con la matricula hecha he cambiado de opinion. Quiero dar psicologia pero toca FP de infor",
+  "res": {
+   "comentario": "@user yo es que durante el verano y con la matricula hecha he cambiado de opinion. Quiero dar psicologia pero toca FP de infor",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.25723206996917725,
+     "NEU": 0.7422444820404053,
+     "POS": 0.0005234690033830702
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario trata sobre decisiones académicas personales (cambio de carrera y estudios) y no menciona ningún servicio, aspecto o experiencia relacionada con el Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user jajajaja con tanta tecnología las pilas salen caras por lo menos te ahorraste en regalos!",
+  "res": {
+   "comentario": "@user jajajaja con tanta tecnología las pilas salen caras por lo menos te ahorraste en regalos!",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.12674415111541748,
+     "NEU": 0.8253950476646423,
+     "POS": 0.04786083102226257
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje general sobre tecnología y regalos, sin ninguna relación con la experiencia o servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Por siempre estarás en los mejores y peores momentos de mi vida, porque en esos precisos momentos siempre estabas, para mi",
+  "res": {
+   "comentario": "Por siempre estarás en los mejores y peores momentos de mi vida, porque en esos precisos momentos siempre estabas, para mi",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0017080707475543022,
+     "NEU": 0.440864622592926,
+     "POS": 0.5574273467063904
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje de afecto personal y no contiene ninguna opinión o experiencia relacionada con el hospital o sus servicios.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user no puedo meterme con el IX porque su diseño es precioso y porque lo que jugué antes de perderme y dejarlo me encantó",
+  "res": {
+   "comentario": "@user no puedo meterme con el IX porque su diseño es precioso y porque lo que jugué antes de perderme y dejarlo me encantó",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.002263254253193736,
+     "NEU": 0.01609744504094124,
+     "POS": 0.9816392660140991
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario trata sobre un videojuego y no menciona ninguna experiencia o servicio relacionado con el hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user charita que ya no canto igual",
+  "res": {
+   "comentario": "@user charita que ya no canto igual",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9911830425262451,
+     "NEU": 0.008793369866907597,
+     "POS": 2.3673850591876544e-05
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje personal dirigido a una persona y no contiene ninguna opinión o experiencia relacionada con los servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 46,
+  "texto": "Me dieron el turno para la semana que viene por teléfono, me atendieron bien, pero la espera en la línea fue larga.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "obtención de turnos",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "tiempo de espera telefónico",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Me dieron el turno para la semana que viene por teléfono, me atendieron bien, pero la espera en la línea fue larga.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.02593989484012127,
+     "NEU": 0.9319875240325928,
+     "POS": 0.042072657495737076
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "gestion_turnos_citas",
+     "polaridad": "NEU",
+     "evidencia": "Me dieron el turno para la semana que viene por teléfono",
+     "origen": "nueva",
+     "similitud": 0.862601637840271,
+     "confianza": "alta",
+     "nombre_propuesto": "gestion_turnos_citas"
+    },
+    {
+     "causa": "atencion_personal",
+     "polaridad": "POS",
+     "evidencia": "me atendieron bien",
+     "origen": "nueva",
+     "similitud": 0.8869854211807251,
+     "confianza": "alta",
+     "nombre_propuesto": "atencion_personal"
+    },
+    {
+     "causa": "tiempo_espera",
+     "polaridad": "NEG",
+     "evidencia": "la espera en la línea fue larga",
+     "origen": "nueva",
+     "similitud": 0.864382266998291,
+     "confianza": "alta",
+     "nombre_propuesto": "tiempo_espera"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 14,
+  "texto": "Se escuchaban gritos en el pasillo toda la noche, así no se puede descansar nada.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "ruido",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Se escuchaban gritos en el pasillo toda la noche, así no se puede descansar nada.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9993025064468384,
+     "NEU": 0.0006964346393942833,
+     "POS": 1.0546787052589934e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "NEG",
+     "evidencia": "Se escuchaban gritos en el pasillo toda la noche",
+     "origen": "nueva",
+     "similitud": 0.8737527132034302,
+     "confianza": "alta",
+     "nombre_propuesto": "ambiente_instalaciones"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 48,
+  "texto": "Lo peor es que me hicieron pagar un estudio que decían cubría la obra social. Me sentí estafado.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "cobertura de obra social y cobros",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Lo peor es que me hicieron pagar un estudio que decían cubría la obra social. Me sentí estafado.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9998036026954651,
+     "NEU": 0.0001960157824214548,
+     "POS": 3.4604249776748475e-07
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "costo_y_cobertura_servicios",
+     "polaridad": "NEG",
+     "evidencia": "me hicieron pagar un estudio que decían cubría la obra social. Me sentí estafado.",
+     "origen": "nueva",
+     "similitud": 0.8806334733963013,
+     "confianza": "alta",
+     "nombre_propuesto": "costo_y_cobertura_servicios"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 10,
+  "texto": "Resultados de la ecografía en dos días y bien explicados. Gracias al equipo de diagnóstico.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "estudios y resultados",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Resultados de la ecografía en dos días y bien explicados. Gracias al equipo de diagnóstico.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0006832679500803351,
+     "NEU": 0.0037924719508737326,
+     "POS": 0.9955242872238159
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 45,
+  "texto": "Se corta la luz a veces y la guardia queda a oscuras. Igual la médica fue muy atenta cuando me atendió.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "infraestructura",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "trato de médicos",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Se corta la luz a veces y la guardia queda a oscuras. Igual la médica fue muy atenta cuando me atendió.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.07862140983343124,
+     "NEU": 0.9140588641166687,
+     "POS": 0.007319628726691008
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "NEG",
+     "evidencia": "Se corta la luz a veces y la guardia queda a oscuras.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    },
+    {
+     "causa": "atencion_personal",
+     "polaridad": "POS",
+     "evidencia": "la médica fue muy atenta cuando me atendió.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": false
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user Ahora, la alternativa es incoherente e igual de inviable a día de hoy. En eso creo que estamos de acuerdo",
+  "res": {
+   "comentario": "@user Ahora, la alternativa es incoherente e igual de inviable a día de hoy. En eso creo que estamos de acuerdo",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9678006768226624,
+     "NEU": 0.032179638743400574,
+     "POS": 1.9584715118980967e-05
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una opinión sobre una alternativa o situación general y no menciona ningún servicio, aspecto o experiencia relacionada con el Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 36,
+  "texto": "El cobro del coseguro me lo explicaron con calma en caja y me dieron todo por escrito. Ojalá todos fueran así.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "cobros",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "administración y recepción",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "El cobro del coseguro me lo explicaron con calma en caja y me dieron todo por escrito. Ojalá todos fueran así.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.001164739951491356,
+     "NEU": 0.019988495856523514,
+     "POS": 0.9788467288017273
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "costo_y_cobertura_servicios",
+     "polaridad": "POS",
+     "evidencia": "El cobro del coseguro me lo explicaron con calma en caja y me dieron todo por escrito.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 39,
+  "texto": "mi suegra estuvo 6 dias internada y no le cambiaron la ropa de cama ni una vez. asqueroso",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "limpieza",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "mi suegra estuvo 6 dias internada y no le cambiaron la ropa de cama ni una vez. asqueroso",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9995636343955994,
+     "NEU": 0.0004346770001575351,
+     "POS": 1.6328251604136312e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "NEG",
+     "evidencia": "no le cambiaron la ropa de cama ni una vez. asqueroso",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Las remuneraciones económicas son lo que todos esperan, pero un \"me encanta lo que has hecho\", lo vale todo. El cliente es primero.",
+  "res": {
+   "comentario": "Las remuneraciones económicas son lo que todos esperan, pero un \"me encanta lo que has hecho\", lo vale todo. El cliente es primero.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0006010063225403428,
+     "NEU": 0.19342254102230072,
+     "POS": 0.8059764504432678
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje motivacional o de negocios que no hace referencia a ninguna experiencia, servicio o aspecto del Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user Fue tu cumpleaños ayer? Ni te había visto activo, jeje. Feliz cumple atrasado",
+  "res": {
+   "comentario": "@user Fue tu cumpleaños ayer? Ni te había visto activo, jeje. Feliz cumple atrasado",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.007976094260811806,
+     "NEU": 0.6293114423751831,
+     "POS": 0.36271247267723083
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un saludo personal y no contiene ninguna opinión o experiencia relacionada con el hospital o sus servicios.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user Anda que no nos hemos subido ahí tu y yo en el paseo nuevo,  en fiestas de semana grande  ...",
+  "res": {
+   "comentario": "@user Anda que no nos hemos subido ahí tu y yo en el paseo nuevo,  en fiestas de semana grande  ...",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.0869520977139473,
+     "NEU": 0.9094985723495483,
+     "POS": 0.00354931503534317
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una conversación personal sobre un paseo y no contiene ninguna opinión o experiencia relacionada con el hospital o sus servicios.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "- Todo lo que quiero por navidad eres tú. - Enserio? - La verdad quiero un iPhone 7 Pero como eres gratis que se puede hacer",
+  "res": {
+   "comentario": "- Todo lo que quiero por navidad eres tú. - Enserio? - La verdad quiero un iPhone 7 Pero como eres gratis que se puede hacer",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.26696282625198364,
+     "NEU": 0.7241896390914917,
+     "POS": 0.008847514167428017
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una conversación personal sobre regalos navideños y tecnología, sin ninguna relación con los servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 47,
+  "texto": "Los ascensores nuevos son muy rápidos y están limpios. Se nota que hicieron obras.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "infraestructura y ascensores",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "limpieza",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Los ascensores nuevos son muy rápidos y están limpios. Se nota que hicieron obras.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.00031881933682598174,
+     "NEU": 0.008711340837180614,
+     "POS": 0.9909698367118835
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "POS",
+     "evidencia": "Los ascensores nuevos son muy rápidos y están limpios.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 34,
+  "texto": "Llegué a las 7 de la mañana para una extracción y me hicieron esperar hasta las 11, sin ninguna explicación.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "tiempo de espera",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Llegué a las 7 de la mañana para una extracción y me hicieron esperar hasta las 11, sin ninguna explicación.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9967489242553711,
+     "NEU": 0.0032490098383277655,
+     "POS": 1.9641518065327546e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user jaja tienes talento para componer canciones eh si terminas la letra me la pasas,me gustaría escucharla",
+  "res": {
+   "comentario": "@user jaja tienes talento para componer canciones eh si terminas la letra me la pasas,me gustaría escucharla",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0003503478365018964,
+     "NEU": 0.006622391287237406,
+     "POS": 0.9930272698402405
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una interacción social sobre la composición de canciones y no hace referencia a ningún servicio, aspecto o experiencia relacionada con el Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 2,
+  "texto": "Las chicas de enfermería son un amor, siempre con buena onda. La habitación limpia todos los días y se nota que se preocupan.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "trato de enfermería",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "limpieza",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Las chicas de enfermería son un amor, siempre con buena onda. La habitación limpia todos los días y se nota que se preocupan.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0012833642540499568,
+     "NEU": 0.00282274023629725,
+     "POS": 0.9958938360214233
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "atencion_personal",
+     "polaridad": "POS",
+     "evidencia": "Las chicas de enfermería son un amor, siempre con buena onda.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    },
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "POS",
+     "evidencia": "La habitación limpia todos los días y se nota que se preocupan.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 41,
+  "texto": "Excelente cirugía y el médico me llamó el mismo día para ver cómo estaba. Atención de primera.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "trato de médicos",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Excelente cirugía y el médico me llamó el mismo día para ver cómo estaba. Atención de primera.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0004930182476527989,
+     "NEU": 0.001894909655675292,
+     "POS": 0.9976121187210083
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "atencion_personal",
+     "polaridad": "POS",
+     "evidencia": "Excelente cirugía y el médico me llamó el mismo día para ver cómo estaba. Atención de primera.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Era más grande de lo que parece.",
+  "res": {
+   "comentario": "Era más grande de lo que parece.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.004875519312918186,
+     "NEU": 0.9865168333053589,
+     "POS": 0.008607663214206696
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una descripción general de un tamaño y no hace referencia a ninguna experiencia, servicio o aspecto del Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 3,
+  "texto": "Quería saber si para ginecología se puede pedir turno por la web o hay que ir personalmente al hospital.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "obtención de turnos",
+    "polaridad": "NEU"
+   }
+  ],
+  "res": {
+   "comentario": "Quería saber si para ginecología se puede pedir turno por la web o hay que ir personalmente al hospital.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 2.558288542786613e-05,
+     "NEU": 0.9997249245643616,
+     "POS": 0.00024946057237684727
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "gestion_turnos_citas",
+     "polaridad": "NEU",
+     "evidencia": "Quería saber si para ginecología se puede pedir turno por la web o hay que ir personalmente al hospital.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Despertar con la noticia de esta terrible tragedia . Dios los tenga en su gloria campeones , sabiduría y resignación para las familias",
+  "res": {
+   "comentario": "Despertar con la noticia de esta terrible tragedia . Dios los tenga en su gloria campeones , sabiduría y resignación para las familias",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9747375845909119,
+     "NEU": 0.02499309927225113,
+     "POS": 0.0002692918060347438
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje de condolencias y no contiene ninguna opinión o experiencia relacionada con los servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user salud y forma cuesta 2mil la clase o si no en el sport center también dan",
+  "res": {
+   "comentario": "@user salud y forma cuesta 2mil la clase o si no en el sport center también dan",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.002089493675157428,
+     "NEU": 0.9972155094146729,
+     "POS": 0.0006949881208129227
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario trata sobre costos de clases en gimnasios y centros deportivos, sin hacer referencia a ningún servicio o aspecto del Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 18,
+  "texto": "Consulta: ¿los estudios de sangre se retiran por el laboratorio del primer piso o en la planta baja? Gracias.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "estudios y resultados",
+    "polaridad": "NEU"
+   }
+  ],
+  "res": {
+   "comentario": "Consulta: ¿los estudios de sangre se retiran por el laboratorio del primer piso o en la planta baja? Gracias.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 3.4190266887890175e-05,
+     "NEU": 0.9997461438179016,
+     "POS": 0.00021964323241263628
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ubicacion_servicios_hospitalarios",
+     "polaridad": "NEU",
+     "evidencia": "Consulta: ¿los estudios de sangre se retiran por el laboratorio del primer piso o en la planta baja? Gracias.",
+     "origen": "nueva",
+     "similitud": 0.900650143623352,
+     "confianza": "alta",
+     "nombre_propuesto": "ubicacion_servicios_hospitalarios"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 59,
+  "texto": "Llegué con mi hija con fiebre a las 3 am y no había ni un médico en pediatría. Nos mandaron a esperar sin decirnos cuánto.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "tiempo de espera en guardia",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Llegué con mi hija con fiebre a las 3 am y no había ni un médico en pediatría. Nos mandaron a esperar sin decirnos cuánto.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9967723488807678,
+     "NEU": 0.003226169850677252,
+     "POS": 1.4349892580867163e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Ayer lloré viendo a @user en el snap que playada",
+  "res": {
+   "comentario": "Ayer lloré viendo a @user en el snap que playada",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.49592500925064087,
+     "NEU": 0.29815420508384705,
+     "POS": 0.20592083036899567
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje personal y no contiene ninguna opinión o experiencia relacionada con el hospital o sus servicios.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Hoy, en las desventuras de Albert  Sin agua que salga de ningún grifo en el piso. Ha decidido que no sale hasta nuevo aviso",
+  "res": {
+   "comentario": "Hoy, en las desventuras de Albert  Sin agua que salga de ningún grifo en el piso. Ha decidido que no sale hasta nuevo aviso",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.45964866876602173,
+     "NEU": 0.5399059653282166,
+     "POS": 0.0004453905567061156
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "NEG",
+     "evidencia": "Sin agua que salga de ningún grifo en el piso. Ha decidido que no sale hasta nuevo aviso",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": false
+ },
+ {
+  "grupo": "hospital",
+  "id": 11,
+  "texto": "ascensor roto otra vez, esperé 20 min con mi madre en silla de ruedas",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "infraestructura y ascensores",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "ascensor roto otra vez, esperé 20 min con mi madre en silla de ruedas",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9989666938781738,
+     "NEU": 0.0010320330038666725,
+     "POS": 1.333262389380252e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "NEG",
+     "evidencia": "ascensor roto otra vez, esperé 20 min con mi madre en silla de ruedas",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "media",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 31,
+  "texto": "Me sacaron la vía y las enfermeras me cuidaron toda la noche, ni se quejaron cuando llamé varias veces.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "trato de enfermería",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Me sacaron la vía y las enfermeras me cuidaron toda la noche, ni se quejaron cuando llamé varias veces.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.018903560936450958,
+     "NEU": 0.08130727708339691,
+     "POS": 0.8997890949249268
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Necesito seguir a mas cuentas camren shippers y fans de las armonías. Me recomendais alguna?",
+  "res": {
+   "comentario": "Necesito seguir a mas cuentas camren shippers y fans de las armonías. Me recomendais alguna?",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 6.692524766549468e-05,
+     "NEU": 0.9654825925827026,
+     "POS": 0.03445054963231087
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una solicitud de recomendaciones de cuentas de redes sociales sobre temas de entretenimiento y no tiene ninguna relación con los servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 28,
+  "texto": "Se me cayó la bandeja de la comida en el pasillo y nadie vino a limpiar. La comida igual llegó fría.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "limpieza",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "comida de internación",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Se me cayó la bandeja de la comida en el pasillo y nadie vino a limpiar. La comida igual llegó fría.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9985841512680054,
+     "NEU": 0.0014136848039925098,
+     "POS": 2.0969330307707423e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "NEG",
+     "evidencia": "Se me cayó la bandeja de la comida en el pasillo y nadie vino a limpiar.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "media",
+     "nombre_propuesto": null
+    },
+    {
+     "causa": "calidad_alimentacion_servida",
+     "polaridad": "NEG",
+     "evidencia": "La comida igual llegó fría.",
+     "origen": "nueva",
+     "similitud": 0.9062021970748901,
+     "confianza": "alta",
+     "nombre_propuesto": "calidad_alimentacion_servida"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user @user pues si eso haré.. y lo sigo haciendo  ya que haga lo que quiera. No pasa nada.",
+  "res": {
+   "comentario": "@user @user pues si eso haré.. y lo sigo haciendo  ya que haga lo que quiera. No pasa nada.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.0026887916028499603,
+     "NEU": 0.9039880633354187,
+     "POS": 0.09332313388586044
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una respuesta personal y no contiene ninguna opinión o experiencia relacionada con los servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Vale entiendo, no he estado rápido en la bajada, pero hay es donde habría que haber entrado    @ivanovlaguna",
+  "res": {
+   "comentario": "Vale entiendo, no he estado rápido en la bajada, pero hay es donde habría que haber entrado    @ivanovlaguna",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.24684417247772217,
+     "NEU": 0.7507418990135193,
+     "POS": 0.002413949929177761
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una respuesta o un comentario personal dirigido a un usuario específico y no contiene ninguna opinión o experiencia sobre los servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 58,
+  "texto": "Muy buena atención de la trabajadora social, nos ayudó con los trámites de la obra social sin vueltas.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "administración y trámites",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "cobertura de obra social",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Muy buena atención de la trabajadora social, nos ayudó con los trámites de la obra social sin vueltas.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0003932992403861135,
+     "NEU": 0.002470536157488823,
+     "POS": 0.997136116027832
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "atencion_personal",
+     "polaridad": "POS",
+     "evidencia": "Muy buena atención de la trabajadora social, nos ayudó con los trámites de la obra social sin vueltas.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "No quiero ir a trabajar #domingodechorreo \"descripción gráfica\"",
+  "res": {
+   "comentario": "No quiero ir a trabajar #domingodechorreo \"descripción gráfica\"",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.8107560873031616,
+     "NEU": 0.18015967309474945,
+     "POS": 0.00908415112644434
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una expresión personal sobre el deseo de no ir a trabajar un domingo y no contiene ninguna mención o valoración sobre los servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user Asegúrate de que no es cuestión de tu dispositivo o conexión a internet. Si es es así, envíanos un mail a info@wuolah.com",
+  "res": {
+   "comentario": "@user Asegúrate de que no es cuestión de tu dispositivo o conexión a internet. Si es es así, envíanos un mail a info@wuolah.com",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.0037756962701678276,
+     "NEU": 0.9924485683441162,
+     "POS": 0.0037756962701678276
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje de soporte técnico o informativo general y no contiene ninguna opinión o experiencia sobre los servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 25,
+  "texto": "El turno que me dieron por la web era para la semana que viene y cuando fui me dijeron que ese médico ya no atiende. Un desastre.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "obtención de turnos",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "El turno que me dieron por la web era para la semana que viene y cuando fui me dijeron que ese médico ya no atiende. Un desastre.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9995176792144775,
+     "NEU": 0.0004815373395103961,
+     "POS": 8.339541750501667e-07
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "gestion_turnos_citas",
+     "polaridad": "NEG",
+     "evidencia": "El turno que me dieron por la web era para la semana que viene y cuando fui me dijeron que ese médico ya no atiende. Un desastre.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 27,
+  "texto": "Tuve que esperar unas cuatro horas en guardia, pero cuando me atendieron el médico fue muy bueno.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "tiempo de espera en guardia",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "trato de médicos",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Tuve que esperar unas cuatro horas en guardia, pero cuando me atendieron el médico fue muy bueno.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.017109641805291176,
+     "NEU": 0.8407140970230103,
+     "POS": 0.14217634499073029
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "tiempo_espera",
+     "polaridad": "NEG",
+     "evidencia": "Tuve que esperar unas cuatro horas en guardia",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    },
+    {
+     "causa": "atencion_personal",
+     "polaridad": "POS",
+     "evidencia": "cuando me atendieron el médico fue muy bueno",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": false
+ },
+ {
+  "grupo": "hospital",
+  "id": 38,
+  "texto": "Nos dieron el alta rápido y el equipo de enfermería nos enseñó cómo cuidar la herida. Todo muy bien.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "trato de enfermería",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Nos dieron el alta rápido y el equipo de enfermería nos enseñó cómo cuidar la herida. Todo muy bien.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0005888830637559295,
+     "NEU": 0.0157371386885643,
+     "POS": 0.9836739301681519
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "atencion_personal",
+     "polaridad": "POS",
+     "evidencia": "el equipo de enfermería nos enseñó cómo cuidar la herida. Todo muy bien.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user de fijoooo. Y luego juntos olvidamos que fuimos a Palmares",
+  "res": {
+   "comentario": "@user de fijoooo. Y luego juntos olvidamos que fuimos a Palmares",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.08148664981126785,
+     "NEU": 0.9053295254707336,
+     "POS": 0.013183764182031155
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje personal o social que no hace referencia alguna a la experiencia, servicios o instalaciones del Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "La voz de camionera es real",
+  "res": {
+   "comentario": "La voz de camionera es real",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.0011704007629305124,
+     "NEU": 0.9468469023704529,
+     "POS": 0.05198274925351143
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje suelto sin relación con la experiencia o servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "La gente coreando en Río \"ole ole ole ole, delpo! Delpo!\" Eres local @user, saca ventaja de eso y da lo mejor. Pero ojalá pierdas",
+  "res": {
+   "comentario": "La gente coreando en Río \"ole ole ole ole, delpo! Delpo!\" Eres local @user, saca ventaja de eso y da lo mejor. Pero ojalá pierdas",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.5285348892211914,
+     "NEU": 0.4374810457229614,
+     "POS": 0.033984068781137466
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una interacción social o un mensaje de ánimo/deseo dirigido a otra persona y no contiene ninguna opinión o experiencia relacionada con los servicios, instalaciones o personal del Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 26,
+  "texto": "aire acondicionado perfecto en sala de espera, con este calor se agradece un montón",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "infraestructura y aire acondicionado",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "aire acondicionado perfecto en sala de espera, con este calor se agradece un montón",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0018184249056503177,
+     "NEU": 0.005364133510738611,
+     "POS": 0.9928174018859863
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "POS",
+     "evidencia": "aire acondicionado perfecto en sala de espera",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user tanto en T1 como en T4 las instrucciones son confusas y hay que acabar llamando",
+  "res": {
+   "comentario": "@user tanto en T1 como en T4 las instrucciones son confusas y hay que acabar llamando",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9974154233932495,
+     "NEU": 0.0025802645832300186,
+     "POS": 4.224838903610362e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "claridad_instrucciones_proceso",
+     "polaridad": "NEG",
+     "evidencia": "tanto en T1 como en T4 las instrucciones son confusas y hay que acabar llamando",
+     "origen": "nueva",
+     "similitud": 0.8868788480758667,
+     "confianza": "alta",
+     "nombre_propuesto": "claridad_instrucciones_proceso"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user thanks weapon bonico,♡ sí, ya estoy en el aeropuerto y fíjate tú ni me da pena. Anoche el calor fue HORROROSO no he dormido ná.",
+  "res": {
+   "comentario": "@user thanks weapon bonico,♡ sí, ya estoy en el aeropuerto y fíjate tú ni me da pena. Anoche el calor fue HORROROSO no he dormido ná.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9328773021697998,
+     "NEU": 0.06577255576848984,
+     "POS": 0.0013501869980245829
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un saludo personal y no contiene ninguna opinión o experiencia relacionada con los servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 33,
+  "texto": "dan los resultados por la app y llegan rapido, nada de ir hasta el hospital. muy practico",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "estudios y resultados",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "dan los resultados por la app y llegan rapido, nada de ir hasta el hospital. muy practico",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.00028857734287157655,
+     "NEU": 0.005954034626483917,
+     "POS": 0.9937573671340942
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "canal_entrega_resultados",
+     "polaridad": "POS",
+     "evidencia": "dan los resultados por la app y llegan rapido, nada de ir hasta el hospital. muy practico",
+     "origen": "nueva",
+     "similitud": 0.8665196895599365,
+     "confianza": "alta",
+     "nombre_propuesto": "canal_entrega_resultados"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user que delicia, si estuviera más cerca fijo le llego con el tupper. Pero 200 km me separan de su pozol",
+  "res": {
+   "comentario": "@user que delicia, si estuviera más cerca fijo le llego con el tupper. Pero 200 km me separan de su pozol",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.005584036000072956,
+     "NEU": 0.08507905155420303,
+     "POS": 0.9093369841575623
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un saludo o mensaje personal que no contiene ninguna opinión o experiencia relacionada con los servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 15,
+  "texto": "Está bueno que en terapia intensiva dejen entrar a dos familiares por vez, con horarios bien claros.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "horarios de visita",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Está bueno que en terapia intensiva dejen entrar a dos familiares por vez, con horarios bien claros.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.00029581799753941596,
+     "NEU": 0.041548486799001694,
+     "POS": 0.9581556916236877
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "politica_visitas_familiares",
+     "polaridad": "POS",
+     "evidencia": "Está bueno que en terapia intensiva dejen entrar a dos familiares por vez, con horarios bien claros.",
+     "origen": "nueva",
+     "similitud": 0.8908959031105042,
+     "confianza": "alta",
+     "nombre_propuesto": "politica_visitas_familiares"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 23,
+  "texto": "¿Alguien sabe si el hospital atiende con la obra social provincial o solo con prepagas? Necesito saber antes de ir.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "cobertura de obra social",
+    "polaridad": "NEU"
+   }
+  ],
+  "res": {
+   "comentario": "¿Alguien sabe si el hospital atiende con la obra social provincial o solo con prepagas? Necesito saber antes de ir.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.00012591228005476296,
+     "NEU": 0.9996548891067505,
+     "POS": 0.00021911314979661256
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "costo_y_cobertura_servicios",
+     "polaridad": "NEU",
+     "evidencia": "¿Alguien sabe si el hospital atiende con la obra social provincial o solo con prepagas?",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user yo no tengo tiempo para esas cosas ahora mismo",
+  "res": {
+   "comentario": "@user yo no tengo tiempo para esas cosas ahora mismo",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.20397426187992096,
+     "NEU": 0.795835554599762,
+     "POS": 0.00019018484454136342
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una respuesta general y no contiene ninguna opinión o experiencia relacionada con los servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user ...nada queda de ese Canal N que informaba la verdad cuando todos los medios estaban vendidos, que pena",
+  "res": {
+   "comentario": "@user ...nada queda de ese Canal N que informaba la verdad cuando todos los medios estaban vendidos, que pena",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9950136542320251,
+     "NEU": 0.004965608939528465,
+     "POS": 2.0812705770367756e-05
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una opinión sobre un canal de noticias y no hace referencia a ninguna experiencia o servicio del Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Pero qué rico es dormir hasta las 9'41 am , te sientes tan vago",
+  "res": {
+   "comentario": "Pero qué rico es dormir hasta las 9'41 am , te sientes tan vago",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.045188792049884796,
+     "NEU": 0.12417198717594147,
+     "POS": 0.8306392431259155
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una expresión personal sobre el disfrute de dormir hasta tarde y no hace referencia a ningún servicio, instalación o aspecto del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": ".@user es eso: para no pagar precios AB y luego quejarme de la mala proyección (de bodrios), siempre me queda elegir otras pantallas",
+  "res": {
+   "comentario": ".@user es eso: para no pagar precios AB y luego quejarme de la mala proyección (de bodrios), siempre me queda elegir otras pantallas",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9765231013298035,
+     "NEU": 0.023284779861569405,
+     "POS": 0.00019206124125048518
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario trata sobre la elección de pantallas y precios de bodrios, sin ninguna relación con los servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user has hecho predicción de las vascas? Hay enlace?",
+  "res": {
+   "comentario": "@user has hecho predicción de las vascas? Hay enlace?",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.0003566260274965316,
+     "NEU": 0.9987103939056396,
+     "POS": 0.0009330908069387078
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una pregunta general sobre predicciones y enlaces, sin ninguna relación con la experiencia o servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 4,
+  "texto": "pesimo el baño del piso 3, sin papel y con olor insoportable",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "baños",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "pesimo el baño del piso 3, sin papel y con olor insoportable",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9997568726539612,
+     "NEU": 0.00024224833759944886,
+     "POS": 8.189822437998373e-07
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "NEG",
+     "evidencia": "pesimo el baño del piso 3, sin papel y con olor insoportable",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user opaaaaa 🤔 ahora jugas fútbol? 🤔 jajaja diay no tenía forma de saberlo o coordinarlo",
+  "res": {
+   "comentario": "@user opaaaaa 🤔 ahora jugas fútbol? 🤔 jajaja diay no tenía forma de saberlo o coordinarlo",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.004726567305624485,
+     "NEU": 0.9435171484947205,
+     "POS": 0.05175629258155823
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una conversación personal sobre un tema ajeno a los servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user sería genial...Tengo q ir cotizando mis órganos por q si es cierto voy si o si, queda sentenciado! #LinkinParkenPeru2017",
+  "res": {
+   "comentario": "@user sería genial...Tengo q ir cotizando mis órganos por q si es cierto voy si o si, queda sentenciado! #LinkinParkenPeru2017",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.17598603665828705,
+     "NEU": 0.7400814890861511,
+     "POS": 0.08393258601427078
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una referencia a un evento musical y no contiene ninguna opinión o experiencia relacionada con los servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 7,
+  "texto": "no hay forma de sacar turno por telefono, llame como 200 veces y siempre comunicando",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "obtención de turnos",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "no hay forma de sacar turno por telefono, llame como 200 veces y siempre comunicando",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9916248917579651,
+     "NEU": 0.008349163457751274,
+     "POS": 2.5962413928937167e-05
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "gestion_turnos_citas",
+     "polaridad": "NEG",
+     "evidencia": "no hay forma de sacar turno por telefono, llame como 200 veces y siempre comunicando",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Me afeité hace dos días y no me puedo arrepentir más. Ahora aprece que tengo 5 años, y no me toman en serio",
+  "res": {
+   "comentario": "Me afeité hace dos días y no me puedo arrepentir más. Ahora aprece que tengo 5 años, y no me toman en serio",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9588126540184021,
+     "NEU": 0.040877532213926315,
+     "POS": 0.00030971693922765553
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una reflexión personal sobre la apariencia física y la percepción social, sin hacer referencia a ningún servicio, personal o aspecto del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user pero que bonita eres jdr",
+  "res": {
+   "comentario": "@user pero que bonita eres jdr",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.005012535024434328,
+     "NEU": 0.004447675310075283,
+     "POS": 0.9905397891998291
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un saludo o un mensaje personal y no contiene ninguna opinión o experiencia relacionada con los servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "BIEEEN !! Video terminado   Lo tendréis el Lunes a las 18:30h http",
+  "res": {
+   "comentario": "BIEEEN !! Video terminado   Lo tendréis el Lunes a las 18:30h http",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.00019161507952958345,
+     "NEU": 0.025553710758686066,
+     "POS": 0.9742546081542969
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un anuncio sobre la finalización de un video y una fecha/hora, sin ninguna referencia a los servicios, instalaciones o personal del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 55,
+  "texto": "Me atendieron súper rápido en el laboratorio, saqué turno por la web sin problema y en 10 minutos estaba afuera.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "obtención de turnos",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "tiempo de espera en laboratorio",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Me atendieron súper rápido en el laboratorio, saqué turno por la web sin problema y en 10 minutos estaba afuera.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0004790452658198774,
+     "NEU": 0.0038267066702246666,
+     "POS": 0.9956942796707153
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas",
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user solo rt #QueremosERDLalas930pm no des corazón plis",
+  "res": {
+   "comentario": "@user solo rt #QueremosERDLalas930pm no des corazón plis",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.1163407638669014,
+     "NEU": 0.8744843006134033,
+     "POS": 0.009174914099276066
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje de redes sociales o un saludo sin relación con la experiencia o servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 32,
+  "texto": "Llamé a la mañana para pedir turno de traumatología y me dieron para dentro de un mes. No sé si es lo normal.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "obtención de turnos",
+    "polaridad": "NEU"
+   }
+  ],
+  "res": {
+   "comentario": "Llamé a la mañana para pedir turno de traumatología y me dieron para dentro de un mes. No sé si es lo normal.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.8854182958602905,
+     "NEU": 0.11456366628408432,
+     "POS": 1.808665183489211e-05
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "gestion_turnos_citas",
+     "polaridad": "NEU",
+     "evidencia": "Llamé a la mañana para pedir turno de traumatología y me dieron para dentro de un mes.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": false
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user La sensación térmica va de la mano de la humedad, a más humedad peor y más bochorno, la cosa estaba seca en ese momento!",
+  "res": {
+   "comentario": "@user La sensación térmica va de la mano de la humedad, a más humedad peor y más bochorno, la cosa estaba seca en ese momento!",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.7762603163719177,
+     "NEU": 0.2220606654882431,
+     "POS": 0.0016791055677458644
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario trata sobre condiciones climáticas (sensación térmica y humedad) y no hace referencia a ningún servicio, instalación o aspecto del Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 52,
+  "texto": "Lo bueno: la visita de los domingos es más amplia y dejan entrar a los chicos. Gracias por pensar en las familias.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "horarios de visita",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Lo bueno: la visita de los domingos es más amplia y dejan entrar a los chicos. Gracias por pensar en las familias.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0011242962209507823,
+     "NEU": 0.013894867151975632,
+     "POS": 0.9849808216094971
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "politica_visitas_familiares",
+     "polaridad": "POS",
+     "evidencia": "la visita de los domingos es más amplia y dejan entrar a los chicos. Gracias por pensar en las familias.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Feliz año 2017 Bendiciones para este nuevo año.",
+  "res": {
+   "comentario": "Feliz año 2017 Bendiciones para este nuevo año.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0004760718729812652,
+     "NEU": 0.19218936562538147,
+     "POS": 0.8073345422744751
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un saludo de buenos deseos para el año nuevo y no contiene ninguna opinión o experiencia relacionada con el hospital o sus servicios.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user muchísimas gracias!!! Un fuerte abrazo",
+  "res": {
+   "comentario": "@user muchísimas gracias!!! Un fuerte abrazo",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0009646849357523024,
+     "NEU": 0.013577492907643318,
+     "POS": 0.9854577779769897
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un saludo general y no contiene ninguna opinión o experiencia sobre el hospital o sus servicios.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Hoy hace una semana de la II Cadena Humana al Refugio Elorrieta, y hoy estrenamos el vídeo oficial!! Comparte  http",
+  "res": {
+   "comentario": "Hoy hace una semana de la II Cadena Humana al Refugio Elorrieta, y hoy estrenamos el vídeo oficial!! Comparte  http",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.00019418068404775113,
+     "NEU": 0.34110841155052185,
+     "POS": 0.6586974263191223
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje de difusión de contenido externo y no contiene ninguna opinión o experiencia relacionada con los servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 8,
+  "texto": "Retiré la medicación en la farmacia en cinco minutos, rapidísimo. Cuando vuelva lo hago de nuevo.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "farmacia",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Retiré la medicación en la farmacia en cinco minutos, rapidísimo. Cuando vuelva lo hago de nuevo.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.000746525009162724,
+     "NEU": 0.011633708141744137,
+     "POS": 0.9876197576522827
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user @user @user @user @user @user @user @user Vamos mal, no... peor",
+  "res": {
+   "comentario": "@user @user @user @user @user @user @user @user Vamos mal, no... peor",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9981991648674011,
+     "NEU": 0.0017943978309631348,
+     "POS": 6.479118383140303e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una expresión de desánimo o malestar general sin hacer referencia a ningún servicio, aspecto o experiencia dentro del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 20,
+  "texto": "limpieza de cuarto malísima, piso pegajoso",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "limpieza",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "limpieza de cuarto malísima, piso pegajoso",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9997566342353821,
+     "NEU": 0.0002420081291347742,
+     "POS": 1.3184746876504505e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "NEG",
+     "evidencia": "limpieza de cuarto malísima, piso pegajoso",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user Ya, ya. El edificio A sí, el edificio B no. Facilísimo de articular",
+  "res": {
+   "comentario": "@user Ya, ya. El edificio A sí, el edificio B no. Facilísimo de articular",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0020096316002309322,
+     "NEU": 0.4207468628883362,
+     "POS": 0.577243447303772
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una respuesta a una conversación previa sobre la articulación de edificios y no contiene ninguna opinión o experiencia sobre los servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 35,
+  "texto": "El hospital está bien ubicado y tiene estacionamiento para bicis en la entrada, aunque el acceso de autos es un lío.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "estacionamiento",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "acceso y ubicación",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "El hospital está bien ubicado y tiene estacionamiento para bicis en la entrada, aunque el acceso de autos es un lío.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.05920623987913132,
+     "NEU": 0.9340285062789917,
+     "POS": 0.006765276193618774
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 44,
+  "texto": "Las enfermeras del turno de la mañana son excelentes, siempre atentas y con buena predisposición.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "trato de enfermería",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Las enfermeras del turno de la mañana son excelentes, siempre atentas y con buena predisposición.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0007923248340375721,
+     "NEU": 0.001606111996807158,
+     "POS": 0.9976015686988831
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "atencion_personal",
+     "polaridad": "POS",
+     "evidencia": "Las enfermeras del turno de la mañana son excelentes, siempre atentas y con buena predisposición.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 24,
+  "texto": "la doctora de pediatria fue muy paciente con mi nena, le hablo con carino y le explico todo. mil gracias",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "trato de médicos",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "la doctora de pediatria fue muy paciente con mi nena, le hablo con carino y le explico todo. mil gracias",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0011321194469928741,
+     "NEU": 0.0028852284885942936,
+     "POS": 0.9959826469421387
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "atencion_personal",
+     "polaridad": "POS",
+     "evidencia": "la doctora de pediatria fue muy paciente con mi nena, le hablo con carino y le explico todo",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "media",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 56,
+  "texto": "El baño de la sala de espera está cerrado con llave y nadie tiene la llave. Lo usamos en el de la cafetería.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "baños",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "El baño de la sala de espera está cerrado con llave y nadie tiene la llave. Lo usamos en el de la cafetería.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.4879617989063263,
+     "NEU": 0.5117610692977905,
+     "POS": 0.00027716875774785876
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "NEG",
+     "evidencia": "El baño de la sala de espera está cerrado con llave y nadie tiene la llave. Lo usamos en el de la cafetería.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": false
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user @user yo también tuve los libros de AMP y no me convecieron :/, yo pasé los exámenes pero gracias a los exámenes viejos",
+  "res": {
+   "comentario": "@user @user yo también tuve los libros de AMP y no me convecieron :/, yo pasé los exámenes pero gracias a los exámenes viejos",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.979484498500824,
+     "NEU": 0.020424822345376015,
+     "POS": 9.072547982214019e-05
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario trata sobre libros de estudio y exámenes, sin hacer referencia alguna a la experiencia o servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 17,
+  "texto": "Tenía turno a las 9 y el médico me atendió recién a las 12:30 sin avisar nada. Cero respeto por el tiempo de uno.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "puntualidad",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Tenía turno a las 9 y el médico me atendió recién a las 12:30 sin avisar nada. Cero respeto por el tiempo de uno.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9988884329795837,
+     "NEU": 0.001110515440814197,
+     "POS": 1.1265966577411746e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "tiempo_espera",
+     "polaridad": "NEG",
+     "evidencia": "Tenía turno a las 9 y el médico me atendió recién a las 12:30 sin avisar nada.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "los rts de Leila son los mejores",
+  "res": {
+   "comentario": "los rts de Leila son los mejores",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.00021253230806905776,
+     "NEU": 0.0015839803963899612,
+     "POS": 0.9982035160064697
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 22,
+  "texto": "Hace tres días la silla de la sala de espera está floja, pero por lo demás la atención fue buena.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "infraestructura",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "trato de personal",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Hace tres días la silla de la sala de espera está floja, pero por lo demás la atención fue buena.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.09349265694618225,
+     "NEU": 0.8969591856002808,
+     "POS": 0.009548180736601353
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas",
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 29,
+  "texto": "Muy buena la señalización nueva",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "señalización",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "Muy buena la señalización nueva",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.00018075401021633297,
+     "NEU": 0.0026378738693892956,
+     "POS": 0.9971814155578613
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ambiente_instalaciones",
+     "polaridad": "POS",
+     "evidencia": "Muy buena la señalización nueva",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 9,
+  "texto": "Me cobraron un copago que la obra social tendría que cubrir. Fui tres veces a reclamar en recepción y nadie resuelve nada.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "cobertura de obra social y cobros",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "administración y recepción",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Me cobraron un copago que la obra social tendría que cubrir. Fui tres veces a reclamar en recepción y nadie resuelve nada.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9993570446968079,
+     "NEU": 0.0006424484890885651,
+     "POS": 4.198593046567112e-07
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Así que si sabéis algunas botas baratas, que no sean brillantes en plan plástico cutre, veganas y tochas, de València o por internet,",
+  "res": {
+   "comentario": "Así que si sabéis algunas botas baratas, que no sean brillantes en plan plástico cutre, veganas y tochas, de València o por internet,",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.03199943155050278,
+     "NEU": 0.9411979913711548,
+     "POS": 0.02680259570479393
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una solicitud de recomendaciones de compra de botas y no tiene ninguna relación con los servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user @user responsabilidad a los que han de responder, me da igual partido, color... Mi calle da asco es lo único que se",
+  "res": {
+   "comentario": "@user @user responsabilidad a los que han de responder, me da igual partido, color... Mi calle da asco es lo único que se",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.995017945766449,
+     "NEU": 0.004963926039636135,
+     "POS": 1.8101432942785323e-05
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una expresión de descontento general sobre la limpieza de la calle del usuario y no hace referencia a ningún servicio, instalación o aspecto del Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user @user lo dice para hacernos sentir mejor u.u jaja...Pero bueno eres más joven tienes mucho por ver y hacer . Éxitos!",
+  "res": {
+   "comentario": "@user @user lo dice para hacernos sentir mejor u.u jaja...Pero bueno eres más joven tienes mucho por ver y hacer . Éxitos!",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.005527227185666561,
+     "NEU": 0.1590741127729416,
+     "POS": 0.8353986740112305
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje de ánimo y no contiene ninguna opinión o experiencia relacionada con el hospital o sus servicios.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 54,
+  "texto": "El médico fue muy cortés pero la consulta duró 3 minutos. No sé si es lo habitual.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "trato de médicos",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "tiempo de consulta",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "El médico fue muy cortés pero la consulta duró 3 minutos. No sé si es lo habitual.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.2914692163467407,
+     "NEU": 0.7078721523284912,
+     "POS": 0.0006585912778973579
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "decisión 'nueva' inconsistente"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user ke paso????? Xq yano saldran dspues del noticiero 24 horas xqqqqqqqq!!!!!!!!!! Nadie nos da una elicacion",
+  "res": {
+   "comentario": "@user ke paso????? Xq yano saldran dspues del noticiero 24 horas xqqqqqqqq!!!!!!!!!! Nadie nos da una elicacion",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9881467223167419,
+     "NEU": 0.011846400797367096,
+     "POS": 6.77692287354148e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "calidad_explicacion_medica",
+     "polaridad": "NEG",
+     "evidencia": "Nadie nos da una elicacion",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": false
+ },
+ {
+  "grupo": "hospital",
+  "id": 49,
+  "texto": "El personal de seguridad nos orientó cuando llegamos perdidos y nos acompañó hasta el piso. Gracias.",
+  "sentimiento_esperado": "POS",
+  "aspectos_esperados": [
+   {
+    "aspecto": "seguridad",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "El personal de seguridad nos orientó cuando llegamos perdidos y nos acompañó hasta el piso. Gracias.",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.0020755664445459843,
+     "NEU": 0.015587355010211468,
+     "POS": 0.9823371171951294
+    }
+   },
+   "sentimiento_llm": "POS",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "atencion_personal",
+     "polaridad": "POS",
+     "evidencia": "El personal de seguridad nos orientó cuando llegamos perdidos y nos acompañó hasta el piso. Gracias.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 42,
+  "texto": "tardé 40 min en que me atendieran en ventanilla y la chica ni levantó la vista. ya es la tercera vez",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "administración y recepción",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "tiempo de espera",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "tardé 40 min en que me atendieran en ventanilla y la chica ni levantó la vista. ya es la tercera vez",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9995063543319702,
+     "NEU": 0.0004926305846311152,
+     "POS": 1.0122663525180542e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas",
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 19,
+  "texto": "Admisión me atendió rápido y amable, pero había una cola enorme y tardé una hora en llegar a la ventanilla.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "administración y recepción",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "tiempo de espera en admisión",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Admisión me atendió rápido y amable, pero había una cola enorme y tardé una hora en llegar a la ventanilla.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.23082329332828522,
+     "NEU": 0.765393853187561,
+     "POS": 0.003782854415476322
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas",
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 21,
+  "texto": "Me operaron de la rodilla. La kinesióloga fue buena pero las sesiones cambian siempre de horario y nadie avisa.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "atención de kinesiología",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "puntualidad",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Me operaron de la rodilla. La kinesióloga fue buena pero las sesiones cambian siempre de horario y nadie avisa.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.3804957866668701,
+     "NEU": 0.6187422275543213,
+     "POS": 0.0007620467222295702
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "claridad_instrucciones_proceso",
+     "polaridad": "NEG",
+     "evidencia": "las sesiones cambian siempre de horario y nadie avisa",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": false
+ },
+ {
+  "grupo": "hospital",
+  "id": 1,
+  "texto": "Llegué a la guardia a las 20 y recién me vieron a las 2 de la mañana. Nadie te dice nada, vas preguntando y te mandan de una ventanilla a otra.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "tiempo de espera en guardia",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Llegué a la guardia a las 20 y recién me vieron a las 2 de la mañana. Nadie te dice nada, vas preguntando y te mandan de una ventanilla a otra.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9974181652069092,
+     "NEU": 0.0025804194156080484,
+     "POS": 1.4487192174783559e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas",
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 53,
+  "texto": "Turno con cardiología pedido hace dos meses, me lo cancelaron por teléfono el día anterior. Ni un aviso por mail.",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "obtención de turnos",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "Turno con cardiología pedido hace dos meses, me lo cancelaron por teléfono el día anterior. Ni un aviso por mail.",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9839524626731873,
+     "NEU": 0.01603955216705799,
+     "POS": 8.026752766454592e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 43,
+  "texto": "Tengo que volver para un control, el hospital queda cerca de casa pero no tengo idea de los horarios de atención de la farmacia.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "farmacia",
+    "polaridad": "NEU"
+   }
+  ],
+  "res": {
+   "comentario": "Tengo que volver para un control, el hospital queda cerca de casa pero no tengo idea de los horarios de atención de la farmacia.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.038562677800655365,
+     "NEU": 0.9610909223556519,
+     "POS": 0.0003464898036327213
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "ubicacion_servicios_hospitalarios",
+     "polaridad": "NEU",
+     "evidencia": "no tengo idea de los horarios de atención de la farmacia",
+     "origen": "fusionada",
+     "similitud": 0.9394528269767761,
+     "confianza": "alta",
+     "nombre_propuesto": "horarios_servicios_hospitalarios"
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user hay cosas del hilo con las que discrepo. Como me sigues hace poco, te aviso de que yo hago rt a lo interesante, coincida o no",
+  "res": {
+   "comentario": "@user hay cosas del hilo con las que discrepo. Como me sigues hace poco, te aviso de que yo hago rt a lo interesante, coincida o no",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.0040995171293616295,
+     "NEU": 0.991800844669342,
+     "POS": 0.0040995171293616295
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es una interacción social o una declaración sobre la actividad en redes sociales y no contiene ninguna opinión o experiencia relacionada con los servicios o instalaciones del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user los años no pasan en vano",
+  "res": {
+   "comentario": "@user los años no pasan en vano",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.00011594191892072558,
+     "NEU": 0.3509535491466522,
+     "POS": 0.6489304900169373
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje de ánimo o reflexión personal y no hace referencia a ninguna experiencia, servicio o aspecto del Hospital Universitario.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 16,
+  "texto": "me desaparecio el celular de la habitacion. avise a seguridad y no hicieron nada",
+  "sentimiento_esperado": "NEG",
+  "aspectos_esperados": [
+   {
+    "aspecto": "seguridad",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "me desaparecio el celular de la habitacion. avise a seguridad y no hicieron nada",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9982136487960815,
+     "NEU": 0.0017848967108875513,
+     "POS": 1.3923244068791973e-06
+    }
+   },
+   "sentimiento_llm": "NEG",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "seguimiento_de_errores",
+     "polaridad": "NEG",
+     "evidencia": "avise a seguridad y no hicieron nada",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 2
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 57,
+  "texto": "Dejé el dato de contacto de mi hermana por si hace falta. Quería saber si la cama de acompañante tiene costo.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "NEU"
+   },
+   {
+    "aspecto": "cobros",
+    "polaridad": "NEU"
+   }
+  ],
+  "res": {
+   "comentario": "Dejé el dato de contacto de mi hermana por si hace falta. Quería saber si la cama de acompañante tiene costo.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.00023476974456571043,
+     "NEU": 0.9990102052688599,
+     "POS": 0.0007549821748398244
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": true,
+   "motivo_no_aplica": null,
+   "menciones": [
+    {
+     "causa": "costo_y_cobertura_servicios",
+     "polaridad": "NEU",
+     "evidencia": "Quería saber si la cama de acompañante tiene costo.",
+     "origen": "existente",
+     "similitud": null,
+     "confianza": "alta",
+     "nombre_propuesto": null
+    }
+   ],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": true
+ },
+ {
+  "grupo": "hospital",
+  "id": 6,
+  "texto": "La comida es lo que es, de hospital, nada del otro mundo. Pero la enfermera fue re amable al traerla todos los días.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "comida de internación",
+    "polaridad": "NEU"
+   },
+   {
+    "aspecto": "trato de enfermería",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "La comida es lo que es, de hospital, nada del otro mundo. Pero la enfermera fue re amable al traerla todos los días.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.038125913590192795,
+     "NEU": 0.9388379454612732,
+     "POS": 0.023036137223243713
+    }
+   },
+   "sentimiento_llm": null,
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "JSON inválido: Expecting ',' delimiter: line 140 column 10 (char 5222)"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 60,
+  "texto": "La habitación tiene buena vista y la cama es cómoda, pero el ruido de la calle entra igual con la ventana cerrada.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "infraestructura",
+    "polaridad": "POS"
+   },
+   {
+    "aspecto": "ruido",
+    "polaridad": "NEG"
+   }
+  ],
+  "res": {
+   "comentario": "La habitación tiene buena vista y la cama es cómoda, pero el ruido de la calle entra igual con la ventana cerrada.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.16866151988506317,
+     "NEU": 0.8277429938316345,
+     "POS": 0.003595470916479826
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas",
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user @user @user Mucha suerte en esta nueva aventura a @userjd. Escucharemos atentos",
+  "res": {
+   "comentario": "@user @user @user Mucha suerte en esta nueva aventura a @userjd. Escucharemos atentos",
+   "sentimiento": {
+    "label": "POS",
+    "probs": {
+     "NEG": 0.00024529185611754656,
+     "NEU": 0.12601491808891296,
+     "POS": 0.8737397789955139
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un mensaje de buenos deseos y no contiene ninguna opinión o experiencia relacionada con los servicios del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 40,
+  "texto": "Pregunta: el ingreso por guardia es por la calle lateral o por la entrada principal? Gracias de antemano.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "señalización",
+    "polaridad": "NEU"
+   }
+  ],
+  "res": {
+   "comentario": "Pregunta: el ingreso por guardia es por la calle lateral o por la entrada principal? Gracias de antemano.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 5.952037463430315e-05,
+     "NEU": 0.9997472167015076,
+     "POS": 0.00019333031377755105
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 50,
+  "texto": "Estuvimos 3 días en habitación compartida. Todo normal, algunas cosas para mejorar, nada grave.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "infraestructura",
+    "polaridad": "NEU"
+   }
+  ],
+  "res": {
+   "comentario": "Estuvimos 3 días en habitación compartida. Todo normal, algunas cosas para mejorar, nada grave.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.007541723549365997,
+     "NEU": 0.9732900857925415,
+     "POS": 0.019168205559253693
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 12,
+  "texto": "vine por primera vez, hay que dejar el auto en la playa del costado pero no vi ningún cartel con el precio, no se si se paga",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "estacionamiento",
+    "polaridad": "NEU"
+   },
+   {
+    "aspecto": "señalización",
+    "polaridad": "NEU"
+   }
+  ],
+  "res": {
+   "comentario": "vine por primera vez, hay que dejar el auto en la playa del costado pero no vi ningún cartel con el precio, no se si se paga",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.5705942511558533,
+     "NEU": 0.42933905124664307,
+     "POS": 6.671316077699885e-05
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "evaluacion_candidatas no cubre exactamente las candidatas"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "hospital",
+  "id": 51,
+  "texto": "No nos avisaron que el médico de mi papá estaba de licencia, nos enteramos al llegar. Igual nos derivaron rápido a otro.",
+  "sentimiento_esperado": "NEU",
+  "aspectos_esperados": [
+   {
+    "aspecto": "información al paciente",
+    "polaridad": "NEG"
+   },
+   {
+    "aspecto": "trato de médicos",
+    "polaridad": "POS"
+   }
+  ],
+  "res": {
+   "comentario": "No nos avisaron que el médico de mi papá estaba de licencia, nos enteramos al llegar. Igual nos derivaron rápido a otro.",
+   "sentimiento": {
+    "label": "NEU",
+    "probs": {
+     "NEG": 0.23507116734981537,
+     "NEU": 0.7599995136260986,
+     "POS": 0.004929302725940943
+    }
+   },
+   "sentimiento_llm": null,
+   "es_sobre_el_hospital": null,
+   "motivo_no_aplica": null,
+   "menciones": [],
+   "revision": [
+    "JSON inválido: Expecting ',' delimiter: line 145 column 10 (char 5394)"
+   ],
+   "intentos": 2
+  },
+  "coherencia": null
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Chicxs nunca idealicéis demasiado a una persona, que luego os da mg en facebook y rompéis un espejo de la emoción",
+  "res": {
+   "comentario": "Chicxs nunca idealicéis demasiado a una persona, que luego os da mg en facebook y rompéis un espejo de la emoción",
+   "sentimiento": {
+    "label": "NEG",
+    "probs": {
+     "NEG": 0.9562921524047852,
+     "NEU": 0.043648477643728256,
+     "POS": 5.9442678320920095e-05
+    }
+   },
+   "sentimiento_llm": "NEU",
+   "es_sobre_el_hospital": false,
+   "motivo_no_aplica": "El comentario es un consejo de vida personal y no hace referencia a ninguna experiencia o servicio del hospital.",
+   "menciones": [],
+   "revision": [],
+   "intentos": 1
+  },
+  "coherencia": null
+ }
+]

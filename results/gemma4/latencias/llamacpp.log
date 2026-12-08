@@ -1,0 +1,33 @@
+[1/19]   7.1 s · 1 intento(s) · 659 tokens · ok · [('atencion_personal', 'POS'), ('limpieza_establecimiento', 'NEG')]
+[2/19]   7.3 s · 1 intento(s) · 672 tokens · ok · [('tiempo_espera', 'NEG'), ('atencion_personal', 'POS')]
+[3/19]   4.0 s · 1 intento(s) · 339 tokens · ok · [('atencion_personal', 'POS')]
+[4/19]   3.9 s · 1 intento(s) · 348 tokens · ok · [('limpieza_establecimiento', 'NEG')]
+[5/19]   3.9 s · 1 intento(s) · 350 tokens · ok · [('obtencion_cita', 'NEG')]
+[6/19]   8.1 s · 1 intento(s) · 727 tokens · ok · [('calidad_alimento', 'NEG'), ('tiempo_espera', 'NEG')]
+[7/19]   4.3 s · 1 intento(s) · 382 tokens · ok · [('atencion_personal', 'POS')]
+[8/19]   8.2 s · 1 intento(s) · 757 tokens · ok · [('atencion_personal', 'POS'), ('limpieza_establecimiento', 'NEG')]
+[9/19]   4.5 s · 1 intento(s) · 403 tokens · ok · [('limpieza_establecimiento', 'NEG')]
+[10/19]   5.1 s · 1 intento(s) · 446 tokens · ok · [('problemas_tecnicos_contenido', 'NEG')]
+[11/19]   6.0 s · 1 intento(s) · 536 tokens · ok · [('cuidados_piel', 'NEU')]
+[12/19]   5.4 s · 1 intento(s) · 487 tokens · ok · [('atencion_personal', 'POS')]
+[13/19]   6.3 s · 1 intento(s) · 557 tokens · ok · [('satisfaccion_general', 'NEG')]
+[14/19]   6.9 s · 1 intento(s) · 613 tokens · ok · [('estado_salud_paciente', 'NEU')]
+[15/19]   9.3 s · 1 intento(s) · 722 tokens · ok · [('cambios_peso_corporal', 'NEU')]
+[16/19]  10.7 s · 1 intento(s) · 713 tokens · ok · [('contenido_general', 'NEU')]
+[17/19]  16.7 s · 2 intento(s) · 1529 tokens · revisión · []
+[18/19]  16.9 s · 1 intento(s) · 669 tokens · ok · [('contenido_general', 'NEU')]
+[19/19]   8.1 s · 1 intento(s) · 724 tokens · ok · [('contenido_general', 'NEU')]
+{
+ "motor": "llama.cpp (CUDA, sm_120) · GGUF Q4_K_M convertido desde models/gemma-4-e4b-it",
+ "n": 19,
+ "segundos_por_comentario": {
+  "media": 7.5,
+  "mediana": 6.9,
+  "min": 3.86,
+  "max": 16.89
+ },
+ "tokens_por_segundo_generacion": 94.6,
+ "tokens_por_segundo_aprox": 81.4,
+ "comentarios_con_reintento": 1,
+ "validos": 18
+}

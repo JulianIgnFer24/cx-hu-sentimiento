@@ -1,0 +1,167 @@
+[
+ {
+  "id": "privacidad_conversaciones_personal",
+  "nombre": "Privacidad conversaciones personal",
+  "definicion": "Se refiere a la privacidad de las conversaciones mantenidas por el personal sanitario en áreas comunes del hospital.",
+  "ejemplos": [
+   "Los médicos hablan entre ellos en el pasillo sobre los pacientes y se escucha todo."
+  ],
+  "frecuencia": 1,
+  "alias": []
+ },
+ {
+  "id": "medicacion_dispensada",
+  "nombre": "Medicacion dispensada",
+  "definicion": "Se refiere a la correcta dispensación, información o discrepancia de medicamentos en la farmacia hospitalaria.",
+  "ejemplos": [
+   "Salí de la guardia con una receta que decía una cosa y la farmacia me dio otra."
+  ],
+  "frecuencia": 1,
+  "alias": []
+ },
+ {
+  "id": "seguimiento_de_errores",
+  "nombre": "Seguimiento de errores",
+  "definicion": "Se refiere a la falta de seguimiento, atención o responsabilidad del personal ante problemas o discrepancias detectadas por el paciente.",
+  "ejemplos": [
+   "Nadie se hizo cargo.",
+   "avise a seguridad y no hicieron nada"
+  ],
+  "frecuencia": 2,
+  "alias": []
+ },
+ {
+  "id": "calidad_explicacion_medica",
+  "nombre": "Calidad explicacion medica",
+  "definicion": "Se refiere a la claridad, profundidad y trato recibido durante las explicaciones médicas sobre el estado del paciente o el tratamiento.",
+  "ejemplos": [
+   "El médico de guardia nos explicó qué le pasaba a mi papá y qué iban a hacer. Muy claro y humano.",
+   "El doctor de cardiología nos explicó todo con paciencia y con dibujitos.",
+   "Nadie nos da una elicacion"
+  ],
+  "frecuencia": 3,
+  "alias": []
+ },
+ {
+  "id": "gestion_turnos_citas",
+  "nombre": "Gestion turnos citas",
+  "definicion": "Se refiere a la facilidad, método o proceso para obtener y confirmar citas médicas o turnos.",
+  "ejemplos": [
+   "Me dieron el turno para la semana que viene por teléfono",
+   "Quería saber si para ginecología se puede pedir turno por la web o hay que ir personalmente al hospital.",
+   "El turno que me dieron por la web era para la semana que viene y cuando fui me dijeron que ese médico ya no atiende. Un desastre.",
+   "no hay forma de sacar turno por telefono, llame como 200 veces y siempre comunicando",
+   "Llamé a la mañana para pedir turno de traumatología y me dieron para dentro de un mes."
+  ],
+  "frecuencia": 5,
+  "alias": []
+ },
+ {
+  "id": "atencion_personal",
+  "nombre": "Atencion personal",
+  "definicion": "Se refiere a la calidad general del trato, amabilidad y profesionalismo recibido por parte del personal sanitario.",
+  "ejemplos": [
+   "me atendieron bien",
+   "la médica fue muy atenta cuando me atendió.",
+   "Las chicas de enfermería son un amor, siempre con buena onda.",
+   "Excelente cirugía y el médico me llamó el mismo día para ver cómo estaba. Atención de primera.",
+   "Muy buena atención de la trabajadora social, nos ayudó con los trámites de la obra social sin vueltas."
+  ],
+  "frecuencia": 10,
+  "alias": []
+ },
+ {
+  "id": "tiempo_espera",
+  "nombre": "Tiempo espera",
+  "definicion": "Se refiere al tiempo que el paciente debe aguardar en diferentes puntos del proceso asistencial, como salas de espera o líneas telefónicas.",
+  "ejemplos": [
+   "la espera en la línea fue larga",
+   "Tuve que esperar unas cuatro horas en guardia",
+   "Tenía turno a las 9 y el médico me atendió recién a las 12:30 sin avisar nada."
+  ],
+  "frecuencia": 3,
+  "alias": []
+ },
+ {
+  "id": "ambiente_instalaciones",
+  "nombre": "Ambiente instalaciones",
+  "definicion": "Se refiere a las condiciones generales del entorno físico del hospital, incluyendo niveles de ruido, limpieza o comodidad.",
+  "ejemplos": [
+   "Se escuchaban gritos en el pasillo toda la noche",
+   "Se corta la luz a veces y la guardia queda a oscuras.",
+   "no le cambiaron la ropa de cama ni una vez. asqueroso",
+   "Los ascensores nuevos son muy rápidos y están limpios.",
+   "La habitación limpia todos los días y se nota que se preocupan."
+  ],
+  "frecuencia": 13,
+  "alias": []
+ },
+ {
+  "id": "costo_y_cobertura_servicios",
+  "nombre": "Costo y cobertura servicios",
+  "definicion": "Se refiere a la claridad, transparencia y facturación de los costos de los servicios médicos y su cobertura por parte de seguros o obras sociales.",
+  "ejemplos": [
+   "me hicieron pagar un estudio que decían cubría la obra social. Me sentí estafado.",
+   "El cobro del coseguro me lo explicaron con calma en caja y me dieron todo por escrito.",
+   "¿Alguien sabe si el hospital atiende con la obra social provincial o solo con prepagas?",
+   "Quería saber si la cama de acompañante tiene costo."
+  ],
+  "frecuencia": 4,
+  "alias": []
+ },
+ {
+  "id": "ubicacion_servicios_hospitalarios",
+  "nombre": "Ubicacion servicios hospitalarios",
+  "definicion": "Se refiere a la información o consulta sobre la localización física de diferentes servicios o áreas dentro del hospital.",
+  "ejemplos": [
+   "Consulta: ¿los estudios de sangre se retiran por el laboratorio del primer piso o en la planta baja? Gracias.",
+   "no tengo idea de los horarios de atención de la farmacia"
+  ],
+  "frecuencia": 2,
+  "alias": [
+   "horarios_servicios_hospitalarios"
+  ]
+ },
+ {
+  "id": "calidad_alimentacion_servida",
+  "nombre": "Calidad alimentacion servida",
+  "definicion": "Se refiere a la temperatura, sabor y presentación de los alimentos proporcionados al paciente durante su estancia o tratamiento.",
+  "ejemplos": [
+   "La comida igual llegó fría."
+  ],
+  "frecuencia": 1,
+  "alias": []
+ },
+ {
+  "id": "claridad_instrucciones_proceso",
+  "nombre": "Claridad instrucciones proceso",
+  "definicion": "Se refiere a la comprensión y claridad de los pasos, indicaciones o procedimientos que deben seguir los pacientes o familiares en el hospital.",
+  "ejemplos": [
+   "tanto en T1 como en T4 las instrucciones son confusas y hay que acabar llamando",
+   "las sesiones cambian siempre de horario y nadie avisa"
+  ],
+  "frecuencia": 2,
+  "alias": []
+ },
+ {
+  "id": "canal_entrega_resultados",
+  "nombre": "Canal entrega resultados",
+  "definicion": "Se refiere a la facilidad, método o plataforma utilizada para que el paciente acceda a sus resultados de estudios médicos.",
+  "ejemplos": [
+   "dan los resultados por la app y llegan rapido, nada de ir hasta el hospital. muy practico"
+  ],
+  "frecuencia": 1,
+  "alias": []
+ },
+ {
+  "id": "politica_visitas_familiares",
+  "nombre": "Politica visitas familiares",
+  "definicion": "Se refiere a las normas, horarios y condiciones establecidas por el hospital para el ingreso y acompañamiento de familiares de pacientes.",
+  "ejemplos": [
+   "Está bueno que en terapia intensiva dejen entrar a dos familiares por vez, con horarios bien claros.",
+   "la visita de los domingos es más amplia y dejan entrar a los chicos. Gracias por pensar en las familias."
+  ],
+  "frecuencia": 2,
+  "alias": []
+ }
+]

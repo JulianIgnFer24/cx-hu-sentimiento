@@ -1,33 +1,70 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CX-HU · Comentarios de pacientes</title><link rel="icon" href="data:,"><link rel="stylesheet" href="app.css"></head>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voz del paciente · Hospital Universitario</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/app.css?v=6">
+  <script>
+    // Tema antes de pintar, para no parpadear
+    try { const t = localStorage.getItem('cxhu-tema'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    try { if (localStorage.getItem('cxhu-menu') === 'compacto') document.documentElement.classList.add('menu-compacto'); } catch (e) {}
+  </script>
+</head>
 <body>
-<header><h1>CX-HU <span>Comentarios de pacientes</span></h1>
-  <nav role="tablist"><button role="tab" id="t-modelo" aria-controls="modelo">Probar el modelo</button><button role="tab" id="t-tablero" aria-controls="tablero">Tablero</button></nav>
-  <p id="estado" role="status"></p></header>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-panel" viewBox="0 0 24 24"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-4H4zM14 4v4h6V4z"/></symbol>
+    <symbol id="i-lista" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+    <symbol id="i-opinar" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></symbol>
+    <symbol id="i-temas" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4M3 17l9 4 9-4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-plegar" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-luna" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1-1 1.8.8-.5 1.4c-3 .4-7-3.6-6.6-6.6l1.4-.5.8 1.8z"/></symbol>
+    <symbol id="i-volver" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+  </svg>
 
-<main id="modelo" role="tabpanel" aria-labelledby="t-modelo">
-  <form id="form"><label for="texto">Escribí un comentario</label>
-    <textarea id="texto" rows="4" maxlength="1000" placeholder="Por ejemplo: la enfermera fue un amor, pero esperé dos horas"></textarea>
-    <div class="fila"><button class="primario" id="analizar" disabled>Analizar</button><span class="tenue">Ctrl + Enter</span></div>
-    <p id="error" class="error" role="alert"></p>
-    <div class="ejemplos" id="ejemplos"><span class="tenue">Ejemplos:</span></div></form>
-  <section id="resultado" aria-live="polite"></section>
-</main>
+  <div class="app">
+    <aside class="lateral" id="lateral" aria-label="Menú principal">
+      <div class="marca">
+        <span class="marca-sello" aria-hidden="true">HU</span>
+        <span class="marca-texto"><strong>Voz del paciente</strong><small>Hospital Universitario</small></span>
+      </div>
+      <nav>
+        <a href="#/panel" data-ruta="panel"><svg><use href="#i-panel"/></svg><span>Panel</span></a>
+        <a href="#/comentarios" data-ruta="comentarios"><svg><use href="#i-lista"/></svg><span>Comentarios</span></a>
+        <a href="#/temas" data-ruta="temas"><svg><use href="#i-temas"/></svg><span>Temas</span></a>
+        <a href="#/opinar" data-ruta="opinar"><svg><use href="#i-opinar"/></svg><span>Dejar una opinión</span></a>
+      </nav>
+      <div class="lateral-pie">
+        <div class="modelo-estado" id="modelo-estado" title="Estado del modelo de análisis">
+          <span class="punto"></span><span class="txt">Conectando…</span>
+        </div>
+        <button class="btn-plegar" id="btn-plegar" type="button" aria-label="Plegar menú">
+          <svg><use href="#i-plegar"/></svg><span>Plegar menú</span>
+        </button>
+      </div>
+    </aside>
+    <div class="velo" id="velo" hidden></div>
 
-<main id="tablero" role="tabpanel" aria-labelledby="t-tablero" hidden>
-  <p class="aviso" id="aviso" hidden><b>Datos sintéticos.</b> Son 431 comentarios inventados para probar el sistema, no opiniones reales de pacientes. El tema asignado coincide con la referencia en cerca del 60 % de los comentarios.</p>
-  <div class="filtros" id="filtros">
-    <input type="search" id="buscar" placeholder="Buscar en el texto" aria-label="Buscar en el texto">
-    <div class="grupo" role="group" aria-label="Tipo de comentario" id="f-tipo"></div>
-    <label>Confianza <select id="f-conf"><option value="">Toda</option><option value="alta">Alta (80 % o más)</option><option value="baja">Baja (menos de 80 %)</option></select></label>
-    <label id="l-modo" hidden>Con <select id="f-modo"><option value="o">alguno de los temas</option><option value="y">todos los temas</option></select></label>
-    <button id="limpiar">Limpiar filtros</button></div>
-  <div class="kpis" id="kpis"></div>
-  <div class="dos"><section class="panel"><h2>Temas por tipo</h2><p class="tenue">Elegí uno o más temas para filtrar. Un comentario puede tener varios.</p>
-      <div class="leyenda"><span class="NEG">Negativo</span><span class="NEU">Neutro</span><span class="POS">Positivo</span></div><div id="temas"></div></section>
-    <section class="panel"><div class="fila entre"><h2 id="n-lista"></h2><button id="csv">Descargar CSV</button></div>
-      <div class="chips" id="activos"></div><ul id="lista"></ul><button id="mas" hidden>Mostrar más</button></section></div>
-</main>
-<div id="tip" role="tooltip" hidden></div>
-<script src="app.js"></script></body></html>
+    <div class="principal">
+      <header class="barra">
+        <button class="btn-icono solo-movil" id="btn-menu" type="button" aria-label="Abrir menú"><svg><use href="#i-menu"/></svg></button>
+        <h1 id="titulo">Panel</h1>
+        <div class="barra-acciones">
+          <button class="btn-icono" id="btn-tema" type="button" aria-label="Cambiar a modo oscuro">
+            <svg class="ico-luna"><use href="#i-luna"/></svg><svg class="ico-sol"><use href="#i-sol"/></svg>
+          </button>
+        </div>
+      </header>
+      <main id="vista" tabindex="-1"></main>
+    </div>
+  </div>
+  <div class="tooltip" id="tooltip" role="status" hidden></div>
+  <script src="/static/app.js?v=6"></script>
+</body>
+</html>

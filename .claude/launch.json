@@ -4,14 +4,16 @@
   {
    "name": "cxhu-app",
    "runtimeExecutable": "uv",
-   "runtimeArgs": [
-    "run",
-    "--directory",
-    "/home/julian/Documentos/juli/chamba/hu/CX-HU",
-    "python",
-    "app/servidor.py"
-   ],
-   "port": 8765
+   "runtimeArgs": ["run", "--no-sync", "--directory", "/home/julian/Documentos/juli/chamba/hu/CX-HU",
+                   "uvicorn", "app.main:app", "--host", "127.0.0.1", "--port", "8770"],
+   "port": 8770
+  },
+  {
+   "name": "cxhu-app-sin-modelo",
+   "runtimeExecutable": "env",
+   "runtimeArgs": ["CXHU_SIN_MODELO=1", "uv", "run", "--no-sync", "--directory", "/home/julian/Documentos/juli/chamba/hu/CX-HU",
+                   "uvicorn", "app.main:app", "--host", "127.0.0.1", "--port", "8770"],
+   "port": 8770
   }
  ]
 }

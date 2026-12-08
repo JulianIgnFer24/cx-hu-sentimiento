@@ -1,0 +1,302 @@
+[
+ {
+  "grupo": "hospital",
+  "texto": "Me atendieron super bien, pero la limpieza del lugar estaba horrible",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "atencion_personal",
+   "limpieza_establecimiento"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "hospital",
+  "texto": "Esperé casi tres horas en la guardia para que me atiendan, pero el médico que me vio fue muy claro y paciente.",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "tiempo_espera",
+   "atencion_personal"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "hospital",
+  "texto": "La enfermera de la noche fue un amor, siempre atenta cuando la llamaba.",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "atencion_personal"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "hospital",
+  "texto": "El baño de la habitación estaba sucio y no había papel en todo el día.",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "limpieza_establecimiento"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "hospital",
+  "texto": "Conseguir un turno con traumatología es imposible, nunca atienden el teléfono.",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "obtencion_cita"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "hospital",
+  "texto": "La comida llegó fría y tardaron mucho en traerla.",
+  "es_sobre_el_hospital": null,
+  "motivo": null,
+  "menciones": [],
+  "revision": [
+   "evaluacion_candidatas no cubre exactamente las candidatas",
+   "evaluacion_candidatas no cubre exactamente las candidatas"
+  ]
+ },
+ {
+  "grupo": "hospital",
+  "texto": "Excelente atención en cardiología, el doctor me explicó todo con paciencia.",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "atencion_personal"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "hospital",
+  "texto": "La atencion fue excelente, la limpieza estaba muy mal",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "atencion_personal",
+   "limpieza_establecimiento"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "hospital",
+  "texto": "habia caca de perro en la sala de espera",
+  "es_sobre_el_hospital": null,
+  "motivo": null,
+  "menciones": [],
+  "revision": [
+   "evaluacion_candidatas no cubre exactamente las candidatas"
+  ]
+ },
+ {
+  "grupo": "hospital",
+  "texto": "La comida llegó fría y tardaron mucho en traerla, pero la enfermera fue muy amable.",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "calidad_alimentacion",
+   "tiempo_espera",
+   "atencion_personal"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user Qué estupendo. Y... ¿cómo os lo encargo?  ¿Es la estupendísima versión de Barce..?",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es una conversación informal y no contiene ninguna opinión o experiencia sobre los servicios o instalaciones del hospital.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Si Cofal o Zepol necesitan influenciadores en digital, hoy, después del pichazo que me pegué, yo podría ser uno.",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario no contiene ninguna opinión o experiencia relacionada con los servicios, instalaciones o personal del hospital.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Siento que se va hacer difícil acostumbrarme a la vida con responsabilidades.",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es una reflexión personal sobre la adaptación a nuevas responsabilidades y no menciona ningún aspecto relacionado con el hospital o sus servicios.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "2h y 31m para que acabe tu descarga  Me cago en mi puta vida.",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario se refiere a la duración de una descarga de datos y no tiene relación con ningún servicio o aspecto del Hospital Universitario.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Ayer descubrí que no soy amargada, en realidad soy preocupada.",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es una reflexión personal sobre la autopercepción y no hace referencia a ningún servicio, aspecto o experiencia relacionada con el hospital.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user no se valora el potencial del español como lengua informativa en internet, negocio que se le escapa entre los dedos a España.",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es una opinión sobre el potencial del idioma español en internet y no hace referencia a ningún servicio, aspecto o experiencia relacionada con el Hospital Universitario.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Me encanta estar de noche en la IC. Lo único malo es que no puedo salir cuando mis amigos salen",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario expresa una preferencia personal sobre el horario de estancia en la Unidad de Cuidados Intensivos (IC) y no hace ninguna valoración sobre los servicios, instalaciones o personal del hospital.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user @user Ah. mucho más por supuesto! solo que lo incluyo. Me habías entendido mal",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es una respuesta conversacional entre usuarios y no contiene ninguna opinión o experiencia sobre el hospital o sus servicios.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user A Ud. parece que sí, porque la educación que TODO MUNDO recibe por lo visto le choca de sobremanera.",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es una opinión general sobre la educación de las personas y no hace referencia a ningún servicio, aspecto o experiencia dentro del hospital.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user @user Muy bueno Chiquilla: No hay que tirar piedras al techo del vecino si el tuyo es de cristal. Feliz Noche, Pili.",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es un saludo personal y no contiene ninguna opinión o experiencia relacionada con el hospital o sus servicios.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Me encanta estar así de feliz...ojalá y esto toda la vida!!! Buenisimas noches  Gracias, te amo @user 😙😘",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es un mensaje de felicitación y afecto personal, sin ninguna referencia a la experiencia o servicios del hospital.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Ya me encuentro mucho mejor.",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es un saludo o una actualización de estado personal sin hacer referencia a la experiencia o servicios del hospital.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Toda mi familia va a estar dormida en mi graduación",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es un mensaje personal sobre un evento familiar y no hace referencia a ningún servicio, aspecto o experiencia relacionada con el hospital.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "Hora de seguir soñando muy bonito",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es un saludo o un mensaje de buenos deseos sin relación con la experiencia en el hospital.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "cardiff",
+  "texto": "@user @user las mismas y por idénticas razones que yo puedo tener",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es una respuesta directa a otro usuario y no contiene ninguna opinión o experiencia sobre el hospital o sus servicios.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "borde",
+  "texto": "hola",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es un saludo genérico y no contiene ninguna opinión o experiencia relacionada con el hospital o sus servicios.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "borde",
+  "texto": "prueba",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es una palabra aislada sin contenido temático relacionado con el hospital o sus servicios.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "borde",
+  "texto": "Turno para el martes a las 10 en traumatología",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "obtencion_cita"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "borde",
+  "texto": "¿A qué hora abre la farmacia del hospital?",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "horario_servicio"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "borde",
+  "texto": "Gracias por todo",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "atencion_personal"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "borde",
+  "texto": "Compro dólares, escribime al privado",
+  "es_sobre_el_hospital": false,
+  "motivo": "El comentario es una solicitud de compra de divisas y no tiene relación con ningún servicio o aspecto del hospital.",
+  "menciones": [],
+  "revision": []
+ },
+ {
+  "grupo": "borde",
+  "texto": "El médico de mi obra social no atiende los viernes",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "horario_servicio"
+  ],
+  "revision": []
+ },
+ {
+  "grupo": "borde",
+  "texto": "Mi hijo estuvo internado en neo y lo cuidaron muy bien",
+  "es_sobre_el_hospital": true,
+  "motivo": null,
+  "menciones": [
+   "atencion_personal"
+  ],
+  "revision": []
+ }
+]

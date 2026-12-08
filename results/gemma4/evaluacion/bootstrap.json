@@ -1,0 +1,34 @@
+{
+ "f1_macro_test": {
+  "ajustado": 0.7463925659899221,
+  "referencia": 0.729728611434087,
+  "sin_ajuste": 0.6714360575859236
+ },
+ "n_boot": 10000,
+ "diferencias": {
+  "ajustado-sin_ajuste": {
+   "diferencia": 0.07495650840399848,
+   "ic95": [
+    0.04990253886402094,
+    0.10103935754524034
+   ],
+   "excluye_cero": true
+  },
+  "ajustado-referencia": {
+   "diferencia": 0.016663954555835137,
+   "ic95": [
+    0.004434495757384494,
+    0.029031899766361887
+   ],
+   "excluye_cero": true
+  },
+  "referencia-sin_ajuste": {
+   "diferencia": 0.05829255384816334,
+   "ic95": [
+    0.034166045636289694,
+    0.08277197525281568
+   ],
+   "excluye_cero": true
+  }
+ }
+}

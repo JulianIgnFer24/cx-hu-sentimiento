@@ -6,6 +6,7 @@ También guarda los logits de test de Gemma sin ajuste, para el bootstrap paread
 """
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -26,16 +27,22 @@ def main() -> None:
     tok, base = C.load_tokenizer(), C.load_base_model()
     train, val, test = C.load_split("train"), C.load_split("validation"), C.load_split("test")
 
-    np.save(OUT / "logits_test_base.npy", C.class_logits(base, tok, test.text.tolist()))
+    if not (OUT / "logits_test_base.npy").exists():
+        np.save(OUT / "logits_test_base.npy", C.class_logits(base, tok, test.text.tolist()))
     res = {"hp": hp, "corridas": []}
     for seed in CFG["fijos"]["seeds_final"]:
         d = ADAPTERS / f"seed{seed}"
+        hecho = OUT / f"referencia_seed{seed}.json"
+        if hecho.exists():  # reanudable: la semilla ya se entrenó y midió
+            res["corridas"].append(json.loads(hecho.read_text()))
+            continue
         r = train_eval(base, tok, hp, seed, int(CFG["fijos"]["epocas_final"]), train, val, out_dir=d)
         m = PeftModel.from_pretrained(base, str(d)).eval()
         Lt = C.class_logits(m, tok, test.text.tolist())
         r["test"] = C.metrics(test.label, Lt)
         np.save(OUT / f"logits_test_referencia_seed{seed}.npy", Lt)
         m.unload()
+        C.save_json(r, hecho)
         res["corridas"].append(r)
         print(f"referencia seed {seed}: val {r['val']['f1_macro']:.4f} (época {r['mejor_epoca']}) · test {r['test']['f1_macro']:.4f}", flush=True)
     C.save_json(res, OUT / "referencia.json")

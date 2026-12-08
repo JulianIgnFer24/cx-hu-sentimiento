@@ -1,0 +1,93 @@
+{
+ "hp": {
+  "learning_rate": 0.0002,
+  "r": 16,
+  "alpha_ratio": 2.0,
+  "lora_dropout": 0.05,
+  "modulos": "ambos",
+  "warmup_ratio": 0.05,
+  "weight_decay": 0.0,
+  "batch_efectivo": 32
+ },
+ "seed": 44,
+ "historial": [
+  {
+   "epoca": 1,
+   "loss": 0.4301077637983405,
+   "val_f1_macro": 0.6875763125763127,
+   "val_accuracy": 0.7191358024691358,
+   "segundos": 177.4
+  },
+  {
+   "epoca": 2,
+   "loss": 0.23161822401958962,
+   "val_f1_macro": 0.7194826076345521,
+   "val_accuracy": 0.7191358024691358,
+   "segundos": 354.1
+  },
+  {
+   "epoca": 3,
+   "loss": 0.09474646483102571,
+   "val_f1_macro": 0.7334531580673046,
+   "val_accuracy": 0.7314814814814815,
+   "segundos": 532.1
+  }
+ ],
+ "mejor_epoca": 3,
+ "val": {
+  "f1_macro": 0.7334531580673046,
+  "accuracy": 0.7314814814814815,
+  "f1_por_clase": {
+   "NEG": 0.7641509433962265,
+   "NEU": 0.64,
+   "POS": 0.7962085308056872
+  },
+  "matriz_confusion": [
+   [
+    81,
+    25,
+    2
+   ],
+   [
+    19,
+    72,
+    17
+   ],
+   [
+    4,
+    20,
+    84
+   ]
+  ],
+  "epoca": 3
+ },
+ "parametros_entrenables": 34881536,
+ "pico_vram_gb": 10.37,
+ "segundos": 533.1,
+ "test": {
+  "f1_macro": 0.7359266321459433,
+  "accuracy": 0.735632183908046,
+  "f1_por_clase": {
+   "NEG": 0.7848537005163512,
+   "NEU": 0.62778730703259,
+   "POS": 0.7951388888888888
+  },
+  "matriz_confusion": [
+   [
+    228,
+    54,
+    8
+   ],
+   [
+    58,
+    183,
+    49
+   ],
+   [
+    5,
+    56,
+    229
+   ]
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "revisados": 43,
+ "hospital": 40,
+ "causas_correctas_hospital": {
+  "si": 37,
+  "parcial": 2,
+  "no": 1
+ },
+ "falta_alguna_hospital": {
+  "no": 37,
+  "si": 3
+ },
+ "polaridades_correctas_hospital": {
+  "si": 40
+ },
+ "menciones_hospital": 47,
+ "nombres_nuevos": {
+  "na": 32,
+  "si": 11
+ },
+ "cardiff_falsos_positivos": 3
+}

@@ -1,0 +1,17 @@
+{
+ "n": 100,
+ "k_frac": 0.2,
+ "caida_media_top": 0.3653037512302399,
+ "caida_media_azar": 0.16003839513869025,
+ "diferencia_media": 0.2052653560915496,
+ "ic95_diferencia": [
+  0.14225144754318172,
+  0.26815392523357867
+ ],
+ "pct_comentarios_top_mayor_que_azar": 0.62,
+ "delta_convergencia": {
+  "mediana": 1.2870314121246338,
+  "p90": 4.548930501937867,
+  "max": 15.954036712646484
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "umbral": 0.92,
+ "motor": "llama.cpp",
+ "cardiff": {
+  "n": 60,
+  "pasan_validacion": 59,
+  "en_revision": 1,
+  "reintentos_usados": 1,
+  "sobre_el_hospital": 3,
+  "no_aplica": 56,
+  "comentarios_con_menciones": 3,
+  "menciones": 3,
+  "origen": {
+   "existente": 2,
+   "nueva": 1,
+   "fusionada": 0
+  },
+  "coherencia_ig_causas": {
+   "n": 3,
+   "pct": 0.3333333333333333
+  }
+ },
+ "hospital_sintetico": {
+  "n": 60,
+  "pasan_validacion": 40,
+  "en_revision": 20,
+  "reintentos_usados": 21,
+  "sobre_el_hospital": 40,
+  "no_aplica": 0,
+  "comentarios_con_menciones": 40,
+  "menciones": 47,
+  "origen": {
+   "existente": 33,
+   "nueva": 13,
+   "fusionada": 1
+  },
+  "coherencia_ig_causas": {
+   "n": 40,
+   "pct": 0.875
+  },
+  "sentimiento_vs_generador": {
+   "accuracy": 0.95,
+   "f1_macro": 0.9499687304565354,
+   "matriz (filas esperado NEG/NEU/POS)": [
+    [
+     19,
+     1,
+     0
+    ],
+    [
+     2,
+     18,
+     0
+    ],
+    [
+     0,
+     0,
+     20
+    ]
+   ]
+  },
+  "aspectos": {
+   "esperados": 92,
+   "detectados_en_validos": 47,
+   "esperados_en_validos": 57,
+   "multi_aspecto_esperados": 32,
+   "multi_aspecto_detectados": 6,
+   "multi_polaridad_detectados": 3
+  }
+ },
+ "temas_finales": 14,
+ "temas": [
+  "ambiente_instalaciones",
+  "atencion_personal",
+  "calidad_alimentacion_servida",
+  "calidad_explicacion_medica",
+  "canal_entrega_resultados",
+  "claridad_instrucciones_proceso",
+  "costo_y_cobertura_servicios",
+  "gestion_turnos_citas",
+  "medicacion_dispensada",
+  "politica_visitas_familiares",
+  "privacidad_conversaciones_personal",
+  "seguimiento_de_errores",
+  "tiempo_espera",
+  "ubicacion_servicios_hospitalarios"
+ ],
+ "fusiones": 1,
+ "evidencia_siempre_literal": true
+}
