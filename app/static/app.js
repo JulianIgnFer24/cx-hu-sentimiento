@@ -322,7 +322,9 @@ function cuerpoAnalisis(c) {
         <p>${esc(m.definicion)}</p>
         <p style="font-size:12.5px">${ORIGEN[m.origen] || m.origen}${m.confianza ? ` · confianza ${m.confianza}` : ''}</p></div></div>`).join('')
     : `<p class="aviso">${c.estado === 'revision' ? 'La respuesta del modelo no pasó las validaciones, así que no se asignaron temas. Queda para revisar a mano.' : 'El comentario no menciona un aspecto concreto del servicio.'}</p>`;
-  return menciones + (c.observaciones.length ? `<p class="aviso" style="margin-top:14px">Lo que encontró la validación:</p><ul class="obs">${c.observaciones.map((o) => `<li>${esc(o)}</li>`).join('')}</ul>` : '');
+  return menciones + (c.observaciones.length ? `<p class="aviso" style="margin-top:14px">Lo que encontró la validación:</p><ul class="obs">${c.observaciones.map((o) => `<li>${esc(o)}</li>`).join('')}</ul>` : '')
+    + (c.respuesta_modelo ? `<details class="crudo"><summary>Ver la respuesta del modelo</summary><pre>${esc(c.respuesta_modelo)}</pre></details>` : '')
+    + (['revision', 'error'].includes(c.estado) ? `<div style="margin-top:14px"><button class="btn btn-secundario" id="btn-reanalizar">Reanalizar</button></div>` : '');
 }
 
 async function vistaComentario(id) {
@@ -350,6 +352,16 @@ async function vistaComentario(id) {
       </aside>
     </div>`;
   $('#btn-ig')?.addEventListener('click', () => explicar(id));
+  $('#btn-reanalizar')?.addEventListener('click', async (ev) => {
+    ev.target.disabled = true;
+    try {
+      await api(`/comentarios/${id}/reanalizar`, { method: 'POST' });
+      vistaComentario(id);
+    } catch (e) {
+      ev.target.disabled = false;
+      ev.target.insertAdjacentHTML('afterend', `<p class="aviso">No se pudo: ${esc(e.message)}.</p>`);
+    }
+  });
   if (!analizado) temporizador = setTimeout(() => { if (location.hash === '#/comentario/' + id) vistaComentario(id); }, 3000);
 }
 
@@ -434,6 +446,48 @@ async function esperarAnalisis(id, caja, btn) {
     <p style="margin-top:12px"><a class="enlace" href="#/comentario/${id}">Ver el detalle</a></p></div>`;
 }
 
+async function vistaEnlace() {
+  const mio = turno;
+  vista.innerHTML = `<section class="bloque enlace">
+      <h2>Link para recibir opiniones desde afuera</h2>
+      <p class="bajada">Genera un link que abre solo el formulario para escribir y enviar un comentario. Quien lo abra no ve el panel ni ningún dato.
+        Los comentarios llegan por el canal «Formulario web» y se analizan como los demás.</p>
+      <div id="enlace-cuerpo"><div class="progreso"><span class="giro"></span>Consultando…</div></div>
+      <p class="enlace-nota">El link funciona mientras esta computadora y el panel estén encendidos, y cambia cada vez que se genera.
+        Pasa por un túnel de Cloudflare: sirve para demos, no para datos reales de pacientes.</p>
+    </section>`;
+  const cuerpo = $('#enlace-cuerpo');
+  const pintar = (e) => {
+    if (mio !== turno) return;
+    if (e.estado === 'activo') {
+      cuerpo.innerHTML = `<div class="enlace-url"><input id="enlace-url" readonly value="${esc(e.url)}" aria-label="Link público">
+          <button class="btn" id="btn-copiar" type="button">Copiar</button></div>
+        <p class="enlace-nota" style="margin-top:8px">Si recién lo generaste y no abre, esperá un minuto: Cloudflare tarda un poco en publicarlo.</p>
+        <div class="enlace-acciones"><a class="btn btn-secundario" href="${esc(e.url)}" target="_blank" rel="noopener">Abrir</a>
+          <button class="btn btn-secundario" id="btn-detener" type="button">Desactivar link</button></div>`;
+      $('#btn-copiar').onclick = async () => {
+        const inp = $('#enlace-url'); inp.select();
+        try { await navigator.clipboard.writeText(inp.value); } catch (err) { document.execCommand('copy'); }
+        $('#btn-copiar').textContent = '¡Copiado!'; setTimeout(() => { const b = $('#btn-copiar'); if (b) b.textContent = 'Copiar'; }, 1800);
+      };
+      $('#btn-detener').onclick = accion('DELETE');
+    } else if (e.estado === 'iniciando') {
+      cuerpo.innerHTML = '<div class="progreso"><span class="giro"></span>Generando el link (unos segundos)…</div>';
+      temporizador = setTimeout(() => api('/enlace').then(pintar).catch(fallo), 1500);
+    } else {
+      cuerpo.innerHTML = `${e.estado === 'error' ? `<p class="aviso">${esc(e.error)}</p>` : ''}
+        <button class="btn" id="btn-generar" type="button">Generar link</button>`;
+      $('#btn-generar').onclick = accion('POST');
+    }
+  };
+  const fallo = (err) => { if (mio === turno) cuerpo.innerHTML = `<p class="aviso">No se pudo: ${esc(err.message)}.</p>`; };
+  const accion = (metodo) => async (ev) => {
+    ev.target.disabled = true;
+    try { pintar(await api('/enlace', { method: metodo })); } catch (err) { fallo(err); }
+  };
+  pintar(await api('/enlace'));
+}
+
 async function vistaTemas() {
   const mio = turno;
   const ts = await api('/temas');
@@ -463,7 +517,7 @@ async function vistaTemas() {
 /* ------------------------------------------------------------------ rutas */
 const RUTAS = {
   panel: ['Panel', vistaPanel], comentarios: ['Comentarios', vistaComentarios], comentario: ['Comentario', null],
-  temas: ['Temas', vistaTemas], opinar: ['Dejar una opinión', vistaOpinar],
+  temas: ['Temas', vistaTemas], opinar: ['Dejar una opinión', vistaOpinar], enlace: ['Link público', vistaEnlace],
 };
 async function enrutar() {
   clearTimeout(temporizador);

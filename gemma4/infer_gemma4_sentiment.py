@@ -143,6 +143,33 @@ class TaxonomiaCausas:
         C.save_json(self.causas, self.path)
 
 
+def normalizar(salida: dict, cands: list[dict]) -> dict:
+    """Corrige errores de forma del LLM antes de validar, sin cambiar sus decisiones:
+    - acepta la causa por id, por nombre o con espacios en vez de guiones bajos;
+    - descarta de `evaluacion_candidatas` las causas que no estaban entre las candidatas o repetidas;
+    - completa como `aplica: false` las candidatas que el modelo no evaluó.
+    Lo que sigue siendo inconsistente (p. ej. elegir una causa marcada como que no aplica) lo rechaza `validar`."""
+    clave = lambda s: re.sub(r"[\s_]+", "_", str(s or "").strip().lower())
+    a_id = {}
+    for c in cands:
+        a_id[clave(c["id"])] = c["id"]
+        a_id[clave(c["nombre"])] = c["id"]
+    for m in salida.get("menciones", []) or []:
+        if not isinstance(m, dict):
+            continue
+        if m.get("causa_id") is not None:
+            m["causa_id"] = a_id.get(clave(m["causa_id"]), m["causa_id"])
+        vistas, ev = set(), []
+        for e in m.get("evaluacion_candidatas") or []:
+            cid = a_id.get(clave(e.get("causa_id"))) if isinstance(e, dict) else None
+            if cid and cid not in vistas:
+                vistas.add(cid)
+                ev.append({**e, "causa_id": cid})
+        ev += [{"causa_id": c["id"], "aplica": False, "completada": True} for c in cands if c["id"] not in vistas]
+        m["evaluacion_candidatas"] = ev
+    return salida
+
+
 def validar(salida: dict, comentario: str, cands: list[dict]) -> list[str]:
     """Validaciones en código del documento de la taxonomía (no dependen del LLM)."""
     errores, ids = [], {c["id"] for c in cands}
@@ -190,7 +217,7 @@ def analizar(clf: Gemma4Sentiment, tax: TaxonomiaCausas, comentario: str, reinte
     for intento in range(reintentos + 1):
         crudo = generar(PROMPT_CAUSAS, user)
         try:
-            salida = json.loads(crudo[crudo.index("{"): crudo.rindex("}") + 1])
+            salida = normalizar(json.loads(crudo[crudo.index("{"): crudo.rindex("}") + 1]), cands)
             errores = validar(salida, comentario, cands)
         except Exception as e:  # noqa: BLE001
             salida, errores = None, [f"JSON inválido: {e}"]
@@ -200,7 +227,9 @@ def analizar(clf: Gemma4Sentiment, tax: TaxonomiaCausas, comentario: str, reinte
     res = {"comentario": comentario, "sentimiento": sent, "sentimiento_llm": (salida or {}).get("sentimiento_general"),
            # None = no se pudo decidir (la respuesta no pasó la validación); se trata como que aplica
            "es_sobre_el_hospital": sobre, "motivo_no_aplica": (salida or {}).get("motivo_no_aplica") if sobre is False else None,
-           "menciones": [], "revision": errores, "intentos": intento + 1}
+           "menciones": [], "revision": errores, "intentos": intento + 1,
+           # respuesta tal cual la devolvió el modelo en el último intento, para revisar a mano
+           "respuesta_modelo": crudo if errores else None}
     for m in (salida or {}).get("menciones", []) if not errores else []:
         if m["decision"] == "existente":
             cid, como, sim = m["causa_id"], "existente", None

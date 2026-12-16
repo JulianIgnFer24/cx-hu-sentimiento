@@ -1,0 +1,53 @@
+{
+ "logits": [
+  "<b>No se elimina ninguna capa ni se agrega una cabeza nueva.</b> El prompt (instrucción + tweet) pasa por las 42 capas de Gemma como siempre. En la última posición sale un vector de 2.560 números (el estado oculto).",
+  "Normalmente ese vector se multiplica por la cabeza de lenguaje (<i>lm_head</i>): una matriz con una fila por token del vocabulario, que da 262K logits, uno por cada palabra posible.",
+  "Nosotros usamos solo <b>3 filas</b> de esa matriz: las de los tokens <i>Negative</i>, <i>Neutral</i> y <i>Positive</i>. Eso da 3 logits, y el <b>softmax se aplica solo sobre esos 3</b>, así que las tres probabilidades suman 1. Es lo mismo que hacer el softmax sobre todo el vocabulario y renormalizar entre esas tres palabras.",
+  "La clase elegida es la de mayor probabilidad. No se genera texto: es una sola pasada hacia adelante (94 ms por comentario).",
+  "En el entrenamiento sí se usa el vocabulario completo: la pérdida es entropía cruzada sobre la palabra de la etiqueta y el token de fin de turno."
+ ],
+ "qlora": [
+  "<b>El ahorro de QLoRA es de memoria, no de velocidad.</b> Usar 4 bits no hace más rápido cada paso: los pesos se descuantizan a 16 bits en el momento de multiplicar, lo que incluso agrega un poco de trabajo frente a LoRA. El ahorro de tiempo frente a entrenar todo el modelo viene de entrenar solo 103 M parámetros en vez de 8.000 M, y de poder hacerlo en una sola GPU.",
+  "Detalles por si preguntan: los pesos se guardan en <b>NormalFloat 4</b> (16 niveles pensados para pesos con distribución normal), con <b>doble cuantización</b> (también se comprimen las escalas de cada bloque) y un <b>optimizador paginado</b> (AdamW de 8 bits que pasa a la RAM en los picos de memoria).",
+  "Solo se cuantizan las capas lineales (~4.000 M parámetros). Las tablas de embeddings (~3.500 M) quedan en 16 bits; por eso el modelo sin adaptador ocupa 9,4 GB y no una cuarta parte de 16.",
+  "Adaptador en el MLP de las 42 capas (gate, up y down), r = 64, α = 256."
+ ],
+ "genes": [
+  "<b>Learning rate:</b> el tamaño del paso con que se corrigen A y B en cada actualización. Muy alto, el entrenamiento se vuelve inestable; muy bajo, no llega a aprender en pocas épocas. Se busca en escala logarítmica y durante el entrenamiento sigue un programa coseno (sube y después baja).",
+  "<b>Rango r:</b> el ancho interno de las matrices A y B del adaptador. Cuanto mayor, más formas distintas de corregir al modelo puede aprender, y más parámetros entrena (r = 64 → 103 M).",
+  "<b>α / r:</b> cuánto pesa la corrección: al peso original se le suma (α / r)·B·A. Con 4, la corrección se multiplica por 4.",
+  "<b>Dropout LoRA:</b> durante el entrenamiento apaga al azar ese porcentaje de las entradas del adaptador, para que no dependa de unas pocas y sobreajuste menos.",
+  "<b>Módulos:</b> en qué capas lineales se pone el adaptador: en la atención (q, k, v, o), en el MLP (gate, up, down) o en ambas.",
+  "<b>Warmup:</b> la fracción inicial del entrenamiento en la que el learning rate sube de 0 hasta su valor, para no dar pasos bruscos cuando el adaptador recién empieza.",
+  "<b>Weight decay:</b> en cada paso empuja un poco los pesos entrenables hacia cero. Es una regularización: evita que crezcan sin control y ayuda contra el sobreajuste.",
+  "<b>Lote efectivo:</b> cuántos ejemplos se promedian antes de actualizar los pesos. La GPU procesa de a 16 y acumula los gradientes: 64 = 4 tandas de 16. Un lote más grande da un gradiente menos ruidoso, pero menos actualizaciones por época."
+ ],
+ "pasos": [
+  "<b>¿Cuándo propone Gemma un tema nuevo?</b> Por cada aspecto del comentario evalúa una por una todas las candidatas y marca si aplica o no. Una candidata aplica si su definición cubre el aspecto, aunque use otras palabras (sinónimos, regionalismos, errores de tipeo) y sin importar la polaridad. <b>Solo si ninguna aplica</b> propone un tema nuevo; antes tiene que preguntarse si no es un caso particular de alguna candidata.",
+  "El tema nuevo debe tener nombre en snake_case de 1 a 4 palabras, neutro (sin «demora» ni «excelente»), con una generalidad parecida a la de las candidatas, una definición de una oración y una justificación de por qué las candidatas cercanas no aplican. El código lo verifica: si marcó alguna candidata como aplicable, la decisión «nueva» es inconsistente y se reintenta.",
+  "<b>¿Por qué?</b> La taxonomía no está fija: crece con los comentarios reales. Y Gemma solo ve hasta 16 candidatas, no la taxonomía entera, así que el tema podría existir sin estar entre ellas. Por eso existe el paso 4: el tema nuevo se compara con e5 contra todos los existentes y, si la similitud es ≥ 0,92, se une al más parecido; si no, se agrega a la taxonomía."
+ ],
+ "prompt": [
+  "<b>No: este prompt lo recibe solo el modelo sin adaptador.</b> Son dos llamadas distintas por comentario.",
+  "<b>Con adaptador (sentimiento):</b> un system prompt corto, el mismo del entrenamiento: «Clasificá el sentimiento del texto. Respondé solo con una palabra: Positive, Negative o Neutral», más el tweet. Es el que muestra la diapositiva de clasificar leyendo un solo token.",
+  "<b>Sin adaptador (causas):</b> este prompt largo, más las candidatas y el comentario. En la aplicación esta parte corre en llama.cpp con el modelo base, sin adaptador.",
+  "El adaptador se entrenó solo para elegir entre tres palabras. Para seguir instrucciones largas y generar el JSON se usa el modelo original, con el adaptador apagado."
+ ],
+ "perdida": [
+  "<b>¿Con qué época nos quedamos?</b> No hay una época fija. Cada modelo se entrenó 3 épocas y se guardó la de <b>mejor F1 macro en validación</b>, elegida por separado para cada semilla. El test no participa en la elección.",
+  "<b>Semilla 42:</b> val. 0,710 / <b>0,723</b> / 0,701 → época 2 · test 0,753.",
+  "<b>Semilla 43:</b> val. 0,721 / 0,728 / <b>0,730</b> → época 3 · test 0,745.",
+  "<b>Semilla 44:</b> val. 0,714 / 0,708 / <b>0,719</b> → época 3 · test 0,741.",
+  "El <b>0,746</b> del F1 final es el promedio de esos tres tests. La aplicación usa el adaptador de la <b>semilla 43, época 3</b> (la de mejor validación).",
+  "<b>¿No contradice el sobreajuste?</b> No. La pérdida mide si acierta y también cuán seguro está; desde la época 2 el modelo se vuelve demasiado confiado y la pérdida de validación sube. El F1 solo cuenta aciertos y casi no cambia entre épocas (diferencias de 1 o 2 centésimas, dentro del ruido entre semillas).",
+  "Elegimos por F1 porque es la métrica que reportamos. Con early stopping por pérdida nos habríamos quedado en la época 1: un modelo con confianzas mejor calibradas, pero algo menos preciso."
+ ],
+ "ig": [
+  "<b>Idea clave:</b> un único número, <b>α</b>, de 0 a 1, multiplica el embedding de <b>todas</b> las palabras a la vez: α = 0 es el comentario vacío, α = 1 el completo. Se sube en 32 pasos. (Exactamente: <i>relleno + α × (palabra − relleno)</i>, con el embedding de &lt;pad&gt; como relleno; la instrucción del prompt no se toca.)",
+  "<b>Ejemplo:</b> «horas» = [0,8 · −0,4]. Con α = 0,25 entra [0,2 · −0,1]; con α = 0,5, [0,4 · −0,2]; con α = 1, [0,8 · −0,4]. Todas las palabras llevan el mismo α; las frases intermedias no se leen como texto, son números a mitad de camino.",
+  "<b>Pasos:</b> (1) frase real y frase vacía; (2) α toma 32 valores; (3) en cada uno, la frase mezclada pasa por Gemma y se calcula el gradiente de la clase elegida respecto de cada palabra; (4) se promedian los 32 gradientes; (5) aporte = (palabra − relleno) × gradiente promedio, sumado en los 2.560 números; (6) positivo empuja hacia la clase (fondo de color), negativo en contra (borde punteado).",
+  "<b>¿Cómo se «empuja» cada palabra?</b> No se toca ninguna palabra por separado: llega una sola frase por paso. El gradiente es una <b>derivada</b> (cuánto cambiaría la nota si la palabra se moviera un poquito) y sale con <b>backpropagation</b>, la cuenta del entrenamiento: una ida y una vuelta dan el gradiente de todas las palabras juntas.",
+  "<b>¿Por qué recorrer de 0 a 1?</b> Con la frase completa el modelo ya está 99,8 % seguro y los gradientes son casi cero (saturación); el empujón se ve mientras todavía decide.",
+  "<b>¿Por qué es una estimación?</b> Los embeddings por capa de Gemma 4 no se escalan con α, así que los aportes no suman exacto el cambio total: se usan para ordenar palabras. Captum reparte los 32 α con Gauss-Legendre, no con Riemann como dice la fórmula de la diapositiva."
+ ]
+}

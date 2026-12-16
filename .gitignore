@@ -23,3 +23,6 @@ db/install.log
 .env
 .claude/settings.local.json
 third_party/
+
+# Registros de la app (tienen IPs de visitantes)
+logs/

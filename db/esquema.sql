@@ -86,6 +86,8 @@ CREATE TABLE IF NOT EXISTS analisis (
     -- FALSE = "No aplica": se guarda el sentimiento pero no cuenta en el panel ni genera temas.
     aplica           BOOLEAN          NULL,
     motivo_no_aplica VARCHAR(300)     NULL,
+    -- Respuesta cruda del LLM de temas cuando no pasó la validación (para revisarla a mano).
+    respuesta_modelo MEDIUMTEXT       NULL,
     analizado_en    DATETIME          NOT NULL DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (id),
     UNIQUE KEY uq_analisis (comentario_id, modelo_id),
@@ -105,6 +107,9 @@ CREATE TABLE IF NOT EXISTS analisis_probabilidad (
     CONSTRAINT fk_prob_sentimiento FOREIGN KEY (sentimiento_id) REFERENCES sentimiento (id),
     CONSTRAINT ck_prob CHECK (probabilidad BETWEEN 0 AND 1)
 ) ENGINE=InnoDB;
+
+-- Bases creadas antes de agregar la columna.
+ALTER TABLE analisis ADD COLUMN IF NOT EXISTS respuesta_modelo MEDIUMTEXT NULL AFTER motivo_no_aplica;
 
 -- Problemas que encontró la validación en código (el comentario queda en estado 'revision').
 CREATE TABLE IF NOT EXISTS analisis_observacion (

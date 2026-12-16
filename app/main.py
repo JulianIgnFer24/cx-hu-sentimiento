@@ -8,20 +8,23 @@ CXHU_SIN_MODELO=1 levanta la API sin cargar Gemma (los comentarios quedan pendie
 from __future__ import annotations
 
 import os
+import re
 from contextlib import asynccontextmanager
 from datetime import date, timedelta
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from . import db
 from .analizador import Analizador
+from .enlace import Enlace
 
 STATIC = Path(__file__).resolve().parent / "static"
 analizador = Analizador()
+enlace = Enlace()
 
 
 @asynccontextmanager
@@ -29,6 +32,7 @@ async def ciclo(_app):
     if os.getenv("CXHU_SIN_MODELO") != "1":
         analizador.iniciar()
     yield
+    enlace.detener()
 
 
 app = FastAPI(title="CX-HU", lifespan=ciclo)
@@ -63,6 +67,31 @@ BASE = """FROM comentario c
 
 
 # ------------------------------------------------------------------------------------- API
+
+def solo_local(req: Request) -> None:
+    """El link público solo se maneja desde el panel abierto en esta computadora."""
+    origen = req.headers.get("origin", "")
+    if (req.client and req.client.host not in ("127.0.0.1", "::1")) or (
+            origen and not re.match(r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$", origen)):
+        raise HTTPException(403, "Solo desde el panel en esta computadora.")
+
+
+@app.get("/api/enlace")
+def enlace_estado():
+    return enlace.info()
+
+
+@app.post("/api/enlace")
+def enlace_generar(req: Request):
+    solo_local(req)
+    return enlace.iniciar()
+
+
+@app.delete("/api/enlace")
+def enlace_detener(req: Request):
+    solo_local(req)
+    return enlace.detener()
+
 
 @app.get("/api/estado")
 def estado():
@@ -146,7 +175,7 @@ def comentarios(desde: date | None = None, hasta: date | None = None, canal: str
 def comentario(cid: int):
     c = db.fila(f"""SELECT c.id, c.texto, c.recibido_en, c.estado, ca.codigo canal, ca.nombre canal_nombre,
                            s.codigo sentimiento, a.id analisis_id, a.analizado_en, a.duracion_ms, a.intentos,
-                           a.aplica, a.motivo_no_aplica
+                           a.aplica, a.motivo_no_aplica, a.respuesta_modelo
                     {BASE} WHERE c.id = %s""", (cid,))
     if not c:
         raise HTTPException(404, "No existe ese comentario")
@@ -181,6 +210,19 @@ def crear(n: NuevoComentario):
         cid = db.insertar_comentario(texto, n.canal)
     except ValueError as e:
         raise HTTPException(422, str(e)) from e
+    analizador.encolar(cid)
+    return {"id": cid, "estado": "pendiente"}
+
+
+@app.post("/api/comentarios/{cid}/reanalizar", status_code=202)
+def reanalizar(cid: int, req: Request):
+    solo_local(req)
+    c = db.fila("SELECT estado FROM comentario WHERE id = %s", (cid,))
+    if not c:
+        raise HTTPException(404, "No existe ese comentario")
+    if c["estado"] in ("pendiente", "procesando"):
+        raise HTTPException(409, "El comentario ya se está analizando")
+    db.marcar_estado(cid, "pendiente")
     analizador.encolar(cid)
     return {"id": cid, "estado": "pendiente"}
 

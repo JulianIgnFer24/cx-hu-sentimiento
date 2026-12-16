@@ -66,7 +66,13 @@ class Analizador:
         for cid in db.pendientes():
             self.cola.put(cid)
         while True:
-            cid = self.cola.get()
+            try:
+                cid = self.cola.get(timeout=10)
+            except queue.Empty:
+                # Comentarios que entraron por otro proceso (p. ej. el formulario público, app/publico.py).
+                for p in db.pendientes():
+                    self.cola.put(p)
+                continue
             self.actual = cid
             try:
                 self._procesar(cid)

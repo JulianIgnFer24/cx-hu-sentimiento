@@ -93,10 +93,11 @@ def guardar_analisis(comentario_id: int, modelo_id: int, res: dict, taxonomia: l
     with conexion() as con, con.cursor() as cur:
         cur.execute("DELETE FROM analisis WHERE comentario_id = %s AND modelo_id = %s", (comentario_id, modelo_id))
         cur.execute("""INSERT INTO analisis (comentario_id, modelo_id, sentimiento_id, intentos, duracion_ms,
-                                             aplica, motivo_no_aplica)
-                       VALUES (%s, %s, %s, %s, %s, %s, %s)""",
+                                             aplica, motivo_no_aplica, respuesta_modelo)
+                       VALUES (%s, %s, %s, %s, %s, %s, %s, %s)""",
                     (comentario_id, modelo_id, sent[res["sentimiento"]["label"]], res.get("intentos", 1), duracion_ms,
-                     res.get("es_sobre_el_hospital"), (res.get("motivo_no_aplica") or None) and res["motivo_no_aplica"][:300]))
+                     res.get("es_sobre_el_hospital"), (res.get("motivo_no_aplica") or None) and res["motivo_no_aplica"][:300],
+                     res.get("respuesta_modelo")))
         aid = cur.lastrowid
         cur.executemany("INSERT INTO analisis_probabilidad (analisis_id, sentimiento_id, probabilidad) VALUES (%s, %s, %s)",
                         [(aid, sent[k], round(v, 5)) for k, v in res["sentimiento"]["probs"].items()])
